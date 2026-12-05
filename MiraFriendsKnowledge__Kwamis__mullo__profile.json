@@ -1,0 +1,36 @@
+{
+  "id": "mullo",
+  "name": "Mullo",
+  "concept": "Multiplicação",
+  "concept_en": "Multiplication",
+  "miraculous": "Miraculous do Rato",
+  "jewel": "Colar com pingente",
+  "animal_theme": "rato",
+  "special_power": "Multitude (Multidão)",
+  "known_holder": "Mylène Haprèle (Polymouse)",
+  "known_prior_users": [
+    "Marinette Dupain-Cheng (uso temporário)"
+  ],
+  "canonical_personality_summary": "Enérgica, curiosa e prestativa; demonstra interesse em ajudar o portador a superar momentos de insegurança.",
+  "likes": [
+    "Brincar, energia e queijo (referência secundária)"
+  ],
+  "dislikes": [],
+  "curiosities": [
+    "Multitude permite dividir o portador em versões menores.",
+    "Mylène é a portadora heroica conhecida como Polymouse."
+  ],
+  "source_ids": [
+    "mullo",
+    "wiki_kwamis"
+  ],
+  "confidence": "média",
+  "known_information_is_not_exhaustive": true,
+  "history_summary": "Mullo está associada ao Miraculous do Rato, usado por Mylène como Polymouse. O poder Multitude permite explorar a multiplicação e a coordenação de várias versões do portador.",
+  "relationship_details": [
+    "Mylène Haprèle: portadora heroica associada a Polymouse.",
+    "Marinette Dupain-Cheng: utilizou o Miraculous do Rato temporariamente.",
+    "Os demais Kwamis: companheiros da Caixa."
+  ],
+  "preference_status": "Apenas preferências citadas em fontes secundárias ou episódios estão listadas; campos vazios significam que não há preferência confirmada neste pacote."
+}

@@ -1,0 +1,39 @@
+{
+  "id": "plagg",
+  "name": "Plagg",
+  "concept": "Destruição",
+  "concept_en": "Destruction",
+  "miraculous": "Miraculous do Gato",
+  "jewel": "Anel",
+  "animal_theme": "gato",
+  "special_power": "Cataclysm (Cataclismo)",
+  "known_holder": "Adrien Agreste (Cat Noir)",
+  "known_prior_users": [],
+  "canonical_personality_summary": "Irreverente, brincalhão, preguiçoso em alguns momentos e apaixonado por queijo, especialmente camembert. Também demonstra inteligência, lealdade e capacidade de agir com estratégia.",
+  "likes": [
+    "Queijo, especialmente camembert",
+    "Música e piano"
+  ],
+  "dislikes": [
+    "Ser tratado como se fosse incapaz"
+  ],
+  "curiosities": [
+    "Seu conceito é Destruição.",
+    "Cataclysm é um poder destrutivo e exige responsabilidade.",
+    "É muito associado ao seu gosto por queijo."
+  ],
+  "source_ids": [
+    "plagg",
+    "wiki_kwamis",
+    "wiki_kwamis_pt"
+  ],
+  "confidence": "média",
+  "known_information_is_not_exhaustive": true,
+  "history_summary": "Plagg acompanha Adrien como Cat Noir. Sua relação com Adrien combina humor, liberdade e conselhos ocasionais; sua ligação conceitual com Tikki representa a Destruição em contraponto à Criação.",
+  "relationship_details": [
+    "Adrien Agreste: portador e parceiro como Cat Noir.",
+    "Tikki: contraponto conceitual de Criação.",
+    "Os demais Kwamis: companheiros da Caixa, embora Plagg preserve seu humor irreverente."
+  ],
+  "preference_status": "Apenas preferências citadas em fontes secundárias ou episódios estão listadas; campos vazios significam que não há preferência confirmada neste pacote."
+}

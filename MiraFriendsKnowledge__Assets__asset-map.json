@@ -1,0 +1,386 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Mapa de arquivos de imagem fornecidos pelo usuário. Os caminhos são relativos à raiz do projeto.",
+  "kwamis": [
+    {
+      "kwami_id": "tikki",
+      "miraculous_asset_id": "joaninha",
+      "kwami_image": "assets/miraculous/joaninha/kwami.png",
+      "miraculous_symbol": "assets/miraculous/joaninha/symbol.png",
+      "wallpaper": "assets/miraculous/joaninha/wallpaper.jpg",
+      "decorations": [
+        "assets/miraculous/joaninha/decor-1.jpg",
+        "assets/miraculous/joaninha/decor-2.jpg"
+      ],
+      "food_reference": "assets/kwami/food/joaninha.png",
+      "available_files": [
+        "assets/miraculous/joaninha/kwami.png",
+        "assets/miraculous/joaninha/symbol.png",
+        "assets/miraculous/joaninha/wallpaper.jpg",
+        "assets/miraculous/joaninha/decor-1.jpg",
+        "assets/miraculous/joaninha/decor-2.jpg",
+        "assets/kwami/food/joaninha.png"
+      ]
+    },
+    {
+      "kwami_id": "plagg",
+      "miraculous_asset_id": "gato",
+      "kwami_image": "assets/miraculous/gato/kwami.png",
+      "miraculous_symbol": "assets/miraculous/gato/symbol.png",
+      "wallpaper": "assets/miraculous/gato/wallpaper.jpg",
+      "decorations": [
+        "assets/miraculous/gato/decor-1.jpg",
+        "assets/miraculous/gato/decor-2.jpg"
+      ],
+      "food_reference": "assets/kwami/food/gato.png",
+      "available_files": [
+        "assets/miraculous/gato/kwami.png",
+        "assets/miraculous/gato/symbol.png",
+        "assets/miraculous/gato/wallpaper.jpg",
+        "assets/miraculous/gato/decor-1.jpg",
+        "assets/miraculous/gato/decor-2.jpg",
+        "assets/kwami/food/gato.png"
+      ]
+    },
+    {
+      "kwami_id": "trixx",
+      "miraculous_asset_id": "raposa",
+      "kwami_image": "assets/miraculous/raposa/kwami.png",
+      "miraculous_symbol": "assets/miraculous/raposa/symbol.png",
+      "wallpaper": "assets/miraculous/raposa/wallpaper.jpg",
+      "decorations": [
+        "assets/miraculous/raposa/decor-1.jpg",
+        "assets/miraculous/raposa/decor-2.jpg"
+      ],
+      "food_reference": "assets/kwami/food/raposa.png",
+      "available_files": [
+        "assets/miraculous/raposa/kwami.png",
+        "assets/miraculous/raposa/symbol.png",
+        "assets/miraculous/raposa/wallpaper.jpg",
+        "assets/miraculous/raposa/decor-1.jpg",
+        "assets/miraculous/raposa/decor-2.jpg",
+        "assets/kwami/food/raposa.png"
+      ]
+    },
+    {
+      "kwami_id": "wayzz",
+      "miraculous_asset_id": "tartaruga",
+      "kwami_image": "assets/miraculous/tartaruga/kwami.png",
+      "miraculous_symbol": "assets/miraculous/tartaruga/symbol.png",
+      "wallpaper": "assets/miraculous/tartaruga/wallpaper.jpg",
+      "decorations": [
+        "assets/miraculous/tartaruga/decor-1.jpg",
+        "assets/miraculous/tartaruga/decor-2.jpg"
+      ],
+      "food_reference": "assets/kwami/food/tartaruga.png",
+      "available_files": [
+        "assets/miraculous/tartaruga/kwami.png",
+        "assets/miraculous/tartaruga/symbol.png",
+        "assets/miraculous/tartaruga/wallpaper.jpg",
+        "assets/miraculous/tartaruga/decor-1.jpg",
+        "assets/miraculous/tartaruga/decor-2.jpg",
+        "assets/kwami/food/tartaruga.png"
+      ]
+    },
+    {
+      "kwami_id": "nooroo",
+      "miraculous_asset_id": "borboleta",
+      "kwami_image": "assets/miraculous/borboleta/kwami.png",
+      "miraculous_symbol": "assets/miraculous/borboleta/symbol.png",
+      "wallpaper": "assets/miraculous/borboleta/wallpaper.jpg",
+      "decorations": [
+        "assets/miraculous/borboleta/decor-1.jpg",
+        "assets/miraculous/borboleta/decor-2.jpg"
+      ],
+      "food_reference": "assets/kwami/food/borboleta.png",
+      "available_files": [
+        "assets/miraculous/borboleta/kwami.png",
+        "assets/miraculous/borboleta/symbol.png",
+        "assets/miraculous/borboleta/wallpaper.jpg",
+        "assets/miraculous/borboleta/decor-1.jpg",
+        "assets/miraculous/borboleta/decor-2.jpg",
+        "assets/kwami/food/borboleta.png"
+      ]
+    },
+    {
+      "kwami_id": "duusu",
+      "miraculous_asset_id": "pavao",
+      "kwami_image": "assets/miraculous/pavao/kwami.png",
+      "miraculous_symbol": "assets/miraculous/pavao/symbol.png",
+      "wallpaper": "assets/miraculous/pavao/wallpaper.jpg",
+      "decorations": [
+        "assets/miraculous/pavao/decor-1.jpg",
+        "assets/miraculous/pavao/decor-2.jpg"
+      ],
+      "food_reference": "assets/kwami/food/pavao.png",
+      "available_files": [
+        "assets/miraculous/pavao/kwami.png",
+        "assets/miraculous/pavao/symbol.png",
+        "assets/miraculous/pavao/wallpaper.jpg",
+        "assets/miraculous/pavao/decor-1.jpg",
+        "assets/miraculous/pavao/decor-2.jpg",
+        "assets/kwami/food/pavao.png"
+      ]
+    },
+    {
+      "kwami_id": "pollen",
+      "miraculous_asset_id": "abelha",
+      "kwami_image": "assets/miraculous/abelha/kwami.png",
+      "miraculous_symbol": "assets/miraculous/abelha/symbol.png",
+      "wallpaper": "assets/miraculous/abelha/wallpaper.jpg",
+      "decorations": [
+        "assets/miraculous/abelha/decor-1.jpg",
+        "assets/miraculous/abelha/decor-2.jpg"
+      ],
+      "food_reference": "assets/kwami/food/abelha.png",
+      "available_files": [
+        "assets/miraculous/abelha/kwami.png",
+        "assets/miraculous/abelha/symbol.png",
+        "assets/miraculous/abelha/wallpaper.jpg",
+        "assets/miraculous/abelha/decor-1.jpg",
+        "assets/miraculous/abelha/decor-2.jpg",
+        "assets/kwami/food/abelha.png"
+      ]
+    },
+    {
+      "kwami_id": "sass",
+      "miraculous_asset_id": "serpente",
+      "kwami_image": "assets/miraculous/serpente/kwami.png",
+      "miraculous_symbol": "assets/miraculous/serpente/symbol.png",
+      "wallpaper": "assets/miraculous/serpente/wallpaper.jpg",
+      "decorations": [
+        "assets/miraculous/serpente/decor-1.jpg",
+        "assets/miraculous/serpente/decor-2.jpg"
+      ],
+      "food_reference": "assets/kwami/food/serpente.png",
+      "available_files": [
+        "assets/miraculous/serpente/kwami.png",
+        "assets/miraculous/serpente/symbol.png",
+        "assets/miraculous/serpente/wallpaper.jpg",
+        "assets/miraculous/serpente/decor-1.jpg",
+        "assets/miraculous/serpente/decor-2.jpg",
+        "assets/kwami/food/serpente.png"
+      ]
+    },
+    {
+      "kwami_id": "mullo",
+      "miraculous_asset_id": "rato",
+      "kwami_image": "assets/miraculous/rato/kwami.png",
+      "miraculous_symbol": "assets/miraculous/rato/symbol.png",
+      "wallpaper": "assets/miraculous/rato/wallpaper.jpg",
+      "decorations": [
+        "assets/miraculous/rato/decor-1.jpg",
+        "assets/miraculous/rato/decor-2.jpg"
+      ],
+      "food_reference": "assets/kwami/food/rato.png",
+      "available_files": [
+        "assets/miraculous/rato/kwami.png",
+        "assets/miraculous/rato/symbol.png",
+        "assets/miraculous/rato/wallpaper.jpg",
+        "assets/miraculous/rato/decor-1.jpg",
+        "assets/miraculous/rato/decor-2.jpg",
+        "assets/kwami/food/rato.png"
+      ]
+    },
+    {
+      "kwami_id": "kaalki",
+      "miraculous_asset_id": "cavalo",
+      "kwami_image": "assets/miraculous/cavalo/kwami.png",
+      "miraculous_symbol": "assets/miraculous/cavalo/symbol.png",
+      "wallpaper": "assets/miraculous/cavalo/wallpaper.jpg",
+      "decorations": [
+        "assets/miraculous/cavalo/decor-1.jpg",
+        "assets/miraculous/cavalo/decor-2.jpg"
+      ],
+      "food_reference": "assets/kwami/food/cavalo.png",
+      "available_files": [
+        "assets/miraculous/cavalo/kwami.png",
+        "assets/miraculous/cavalo/symbol.png",
+        "assets/miraculous/cavalo/wallpaper.jpg",
+        "assets/miraculous/cavalo/decor-1.jpg",
+        "assets/miraculous/cavalo/decor-2.jpg",
+        "assets/kwami/food/cavalo.png"
+      ]
+    },
+    {
+      "kwami_id": "xuppu",
+      "miraculous_asset_id": "macaco",
+      "kwami_image": "assets/miraculous/macaco/kwami.png",
+      "miraculous_symbol": "assets/miraculous/macaco/symbol.png",
+      "wallpaper": "assets/miraculous/macaco/wallpaper.jpg",
+      "decorations": [
+        "assets/miraculous/macaco/decor-1.jpg",
+        "assets/miraculous/macaco/decor-2.jpg"
+      ],
+      "food_reference": "assets/kwami/food/macaco.png",
+      "available_files": [
+        "assets/miraculous/macaco/kwami.png",
+        "assets/miraculous/macaco/symbol.png",
+        "assets/miraculous/macaco/wallpaper.jpg",
+        "assets/miraculous/macaco/decor-1.jpg",
+        "assets/miraculous/macaco/decor-2.jpg",
+        "assets/kwami/food/macaco.png"
+      ]
+    },
+    {
+      "kwami_id": "daizzi",
+      "miraculous_asset_id": "porco",
+      "kwami_image": "assets/miraculous/porco/kwami.png",
+      "miraculous_symbol": "assets/miraculous/porco/symbol.png",
+      "wallpaper": "assets/miraculous/porco/wallpaper.jpg",
+      "decorations": [
+        "assets/miraculous/porco/decor-1.jpg",
+        "assets/miraculous/porco/decor-2.jpg"
+      ],
+      "food_reference": "assets/kwami/food/porco.png",
+      "available_files": [
+        "assets/miraculous/porco/kwami.png",
+        "assets/miraculous/porco/symbol.png",
+        "assets/miraculous/porco/wallpaper.jpg",
+        "assets/miraculous/porco/decor-1.jpg",
+        "assets/miraculous/porco/decor-2.jpg",
+        "assets/kwami/food/porco.png"
+      ]
+    },
+    {
+      "kwami_id": "roaar",
+      "miraculous_asset_id": "tigre",
+      "kwami_image": "assets/miraculous/tigre/kwami.png",
+      "miraculous_symbol": "assets/miraculous/tigre/symbol.png",
+      "wallpaper": "assets/miraculous/tigre/wallpaper.jpg",
+      "decorations": [
+        "assets/miraculous/tigre/decor-1.jpg",
+        "assets/miraculous/tigre/decor-2.jpg"
+      ],
+      "food_reference": "assets/kwami/food/tigre.png",
+      "available_files": [
+        "assets/miraculous/tigre/kwami.png",
+        "assets/miraculous/tigre/symbol.png",
+        "assets/miraculous/tigre/wallpaper.jpg",
+        "assets/miraculous/tigre/decor-1.jpg",
+        "assets/miraculous/tigre/decor-2.jpg",
+        "assets/kwami/food/tigre.png"
+      ]
+    },
+    {
+      "kwami_id": "fluff",
+      "miraculous_asset_id": "coelho",
+      "kwami_image": "assets/miraculous/coelho/kwami.png",
+      "miraculous_symbol": "assets/miraculous/coelho/symbol.png",
+      "wallpaper": "assets/miraculous/coelho/wallpaper.jpg",
+      "decorations": [
+        "assets/miraculous/coelho/decor-1.jpg",
+        "assets/miraculous/coelho/decor-2.jpg"
+      ],
+      "food_reference": "assets/kwami/food/coelho.png",
+      "available_files": [
+        "assets/miraculous/coelho/kwami.png",
+        "assets/miraculous/coelho/symbol.png",
+        "assets/miraculous/coelho/wallpaper.jpg",
+        "assets/miraculous/coelho/decor-1.jpg",
+        "assets/miraculous/coelho/decor-2.jpg",
+        "assets/kwami/food/coelho.png"
+      ]
+    },
+    {
+      "kwami_id": "longg",
+      "miraculous_asset_id": "dragao",
+      "kwami_image": "assets/miraculous/dragao/kwami.png",
+      "miraculous_symbol": "assets/miraculous/dragao/symbol.png",
+      "wallpaper": "assets/miraculous/dragao/wallpaper.jpg",
+      "decorations": [
+        "assets/miraculous/dragao/decor-1.jpg",
+        "assets/miraculous/dragao/decor-2.jpg"
+      ],
+      "food_reference": "assets/kwami/food/dragao.png",
+      "available_files": [
+        "assets/miraculous/dragao/kwami.png",
+        "assets/miraculous/dragao/symbol.png",
+        "assets/miraculous/dragao/wallpaper.jpg",
+        "assets/miraculous/dragao/decor-1.jpg",
+        "assets/miraculous/dragao/decor-2.jpg",
+        "assets/kwami/food/dragao.png"
+      ]
+    },
+    {
+      "kwami_id": "stompp",
+      "miraculous_asset_id": "boi",
+      "kwami_image": "assets/miraculous/boi/kwami.png",
+      "miraculous_symbol": "assets/miraculous/boi/symbol.png",
+      "wallpaper": "assets/miraculous/boi/wallpaper.jpg",
+      "decorations": [
+        "assets/miraculous/boi/decor-1.jpg",
+        "assets/miraculous/boi/decor-2.jpg"
+      ],
+      "food_reference": "assets/kwami/food/boi.png",
+      "available_files": [
+        "assets/miraculous/boi/kwami.png",
+        "assets/miraculous/boi/symbol.png",
+        "assets/miraculous/boi/wallpaper.jpg",
+        "assets/miraculous/boi/decor-1.jpg",
+        "assets/miraculous/boi/decor-2.jpg",
+        "assets/kwami/food/boi.png"
+      ]
+    },
+    {
+      "kwami_id": "ziggy",
+      "miraculous_asset_id": "cabra",
+      "kwami_image": "assets/miraculous/cabra/kwami.png",
+      "miraculous_symbol": "assets/miraculous/cabra/symbol.png",
+      "wallpaper": "assets/miraculous/cabra/wallpaper.jpg",
+      "decorations": [
+        "assets/miraculous/cabra/decor-1.jpg",
+        "assets/miraculous/cabra/decor-2.jpg"
+      ],
+      "food_reference": "assets/kwami/food/cabra.png",
+      "available_files": [
+        "assets/miraculous/cabra/kwami.png",
+        "assets/miraculous/cabra/symbol.png",
+        "assets/miraculous/cabra/wallpaper.jpg",
+        "assets/miraculous/cabra/decor-1.jpg",
+        "assets/miraculous/cabra/decor-2.jpg",
+        "assets/kwami/food/cabra.png"
+      ]
+    },
+    {
+      "kwami_id": "barkk",
+      "miraculous_asset_id": "cao",
+      "kwami_image": "assets/miraculous/cao/kwami.png",
+      "miraculous_symbol": "assets/miraculous/cao/symbol.png",
+      "wallpaper": "assets/miraculous/cao/wallpaper.jpg",
+      "decorations": [
+        "assets/miraculous/cao/decor-1.jpg",
+        "assets/miraculous/cao/decor-2.jpg"
+      ],
+      "food_reference": "assets/kwami/food/cao.png",
+      "available_files": [
+        "assets/miraculous/cao/kwami.png",
+        "assets/miraculous/cao/symbol.png",
+        "assets/miraculous/cao/wallpaper.jpg",
+        "assets/miraculous/cao/decor-1.jpg",
+        "assets/miraculous/cao/decor-2.jpg",
+        "assets/kwami/food/cao.png"
+      ]
+    },
+    {
+      "kwami_id": "orikko",
+      "miraculous_asset_id": "galo",
+      "kwami_image": "assets/miraculous/galo/kwami.png",
+      "miraculous_symbol": "assets/miraculous/galo/symbol.png",
+      "wallpaper": "assets/miraculous/galo/wallpaper.jpg",
+      "decorations": [
+        "assets/miraculous/galo/decor-1.jpg",
+        "assets/miraculous/galo/decor-2.jpg"
+      ],
+      "food_reference": "assets/kwami/food/galo.png",
+      "available_files": [
+        "assets/miraculous/galo/kwami.png",
+        "assets/miraculous/galo/symbol.png",
+        "assets/miraculous/galo/wallpaper.jpg",
+        "assets/miraculous/galo/decor-1.jpg",
+        "assets/miraculous/galo/decor-2.jpg",
+        "assets/kwami/food/galo.png"
+      ]
+    }
+  ]
+}

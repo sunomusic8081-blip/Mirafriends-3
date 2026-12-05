@@ -1,0 +1,38 @@
+{
+  "id": "fluff",
+  "name": "Fluff",
+  "concept": "Evolução",
+  "concept_en": "Evolution",
+  "miraculous": "Miraculous do Coelho",
+  "jewel": "Relógio de bolso",
+  "animal_theme": "coelho",
+  "special_power": "Burrow (Toca)",
+  "known_holder": "Alix Kubdel (Bunnyx)",
+  "known_prior_users": [
+    "Monarch/Gabriel Agreste (uso anterior)"
+  ],
+  "canonical_personality_summary": "Curiosa, vivaz e ligada a linhas temporais. Demonstra familiaridade com viagens no tempo e com os efeitos de mudanças na história.",
+  "likes": [
+    "Explorar o espaço-tempo"
+  ],
+  "dislikes": [
+    "Uso irresponsável de viagens temporais"
+  ],
+  "curiosities": [
+    "Burrow abre acesso ao fluxo temporal e a diferentes momentos.",
+    "Alix é a portadora associada a Bunnyx."
+  ],
+  "source_ids": [
+    "fluff",
+    "wiki_kwamis"
+  ],
+  "confidence": "média-alta",
+  "known_information_is_not_exhaustive": true,
+  "history_summary": "Fluff acompanha Alix como Bunnyx. O Miraculous do Coelho e o Burrow conectam sua história a viagens temporais, linhas de tempo e consequências de interferir no passado.",
+  "relationship_details": [
+    "Alix Kubdel: portadora associada a Bunnyx.",
+    "Sass: outro Kwami associado a habilidades temporais, mas com funcionamento diferente.",
+    "Os demais Kwamis: companheiros da Caixa."
+  ],
+  "preference_status": "Apenas preferências citadas em fontes secundárias ou episódios estão listadas; campos vazios significam que não há preferência confirmada neste pacote."
+}

@@ -1,0 +1,41 @@
+{
+  "id": "duusu",
+  "name": "Duusu",
+  "concept": "Emoção",
+  "concept_en": "Emotion",
+  "miraculous": "Miraculous do Pavão",
+  "jewel": "Broche",
+  "animal_theme": "pavão",
+  "special_power": "Amokização (criação de sentimonstros)",
+  "known_holder": "Félix Fathom (Argos) em uso heroico conhecido",
+  "known_prior_users": [
+    "Émilie Agreste (portadora anterior)",
+    "Nathalie Sancoeur (Mayura)",
+    "Gabriel Agreste (uso do Miraculous)"
+  ],
+  "canonical_personality_summary": "Muito expressivo e sensível; emoções intensas podem tornar sua comunicação agitada. A condição do Miraculous do Pavão em parte da história afeta o contexto de seu comportamento.",
+  "likes": [
+    "Expressar sentimentos e criar vínculos"
+  ],
+  "dislikes": [
+    "Ser ignorado ou ter sentimentos tratados com indiferença"
+  ],
+  "curiosities": [
+    "Seu conceito é Emoção.",
+    "O poder do Pavão cria uma entidade ligada a uma emoção por meio de um amok.",
+    "A história do Miraculous do Pavão envolve uso anterior quando estava danificado."
+  ],
+  "source_ids": [
+    "wiki_kwamis",
+    "wiki_kwamis_pt"
+  ],
+  "confidence": "média",
+  "known_information_is_not_exhaustive": true,
+  "history_summary": "A história de Duusu está ligada ao Miraculous do Pavão, a seu uso por Émilie, Nathalie e Félix e às consequências de o Miraculous ter sido usado danificado em parte da narrativa.",
+  "relationship_details": [
+    "Émilie Agreste e Nathalie Sancoeur: portadoras anteriores do Miraculous do Pavão.",
+    "Félix Fathom: portador heroico associado a Argos.",
+    "Nooroo: companheiro que também foi submetido ao uso de Gabriel."
+  ],
+  "preference_status": "Apenas preferências citadas em fontes secundárias ou episódios estão listadas; campos vazios significam que não há preferência confirmada neste pacote."
+}

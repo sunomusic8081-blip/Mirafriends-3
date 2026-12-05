@@ -1,0 +1,38 @@
+{
+  "id": "kaalki",
+  "name": "Kaalki",
+  "concept": "Migração",
+  "concept_en": "Migration",
+  "miraculous": "Miraculous do Cavalo",
+  "jewel": "Óculos",
+  "animal_theme": "cavalo",
+  "special_power": "Voyage (Viagem)",
+  "known_holder": "Max Kanté (Pegasus)",
+  "known_prior_users": [
+    "Gabriel Agreste/Monarch (uso anterior)"
+  ],
+  "canonical_personality_summary": "Elegante, formal e orgulhosa; pode demonstrar impaciência quando a viagem ou o uso do poder é tratado sem cuidado.",
+  "likes": [
+    "Pontualidade e deslocamentos bem planejados"
+  ],
+  "dislikes": [
+    "Desorganização em viagens"
+  ],
+  "curiosities": [
+    "Voyage abre um portal para deslocamento.",
+    "Max é o portador associado a Pegasus."
+  ],
+  "source_ids": [
+    "wiki_kwamis",
+    "wiki_kwamis_pt"
+  ],
+  "confidence": "média-baixa",
+  "known_information_is_not_exhaustive": true,
+  "history_summary": "Kaalki acompanha Max como Pegasus. A habilidade Voyage abre portais e faz do deslocamento uma ferramenta tática; o uso exige atenção ao destino e às condições da missão.",
+  "relationship_details": [
+    "Max Kanté: portador associado a Pegasus.",
+    "Ziggy: Kwami com quem aparece em contexto de confraternização.",
+    "Os demais Kwamis: companheiros da Caixa."
+  ],
+  "preference_status": "Apenas preferências citadas em fontes secundárias ou episódios estão listadas; campos vazios significam que não há preferência confirmada neste pacote."
+}

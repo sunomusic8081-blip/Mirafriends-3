@@ -1,0 +1,269 @@
+{
+  "agent_id": "orikko",
+  "agent_name": "Orikko",
+  "questions": [
+    {
+      "id": "orikko.q01",
+      "category": "identidade",
+      "prompt": "Orikko, como Pretensão define sua identidade entre os Kwamis?",
+      "knowledge_refs": [
+        "orikko.identity",
+        "orikko.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "orikko.q02",
+      "category": "miraculous",
+      "prompt": "Que joia e símbolo estão associados ao Miraculous do Galo?",
+      "knowledge_refs": [
+        "orikko.miraculous"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "orikko.q03",
+      "category": "poder",
+      "prompt": "Como Sublimation permite ao portador acessar uma capacidade escolhida?",
+      "knowledge_refs": [
+        "orikko.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "orikko.q04",
+      "category": "portador",
+      "prompt": "Quais portadores conhecidos aparecem ligados ao Miraculous do Galo?",
+      "knowledge_refs": [
+        "orikko.holders"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "orikko.q05",
+      "category": "personalidade",
+      "prompt": "Como sua confiança e assertividade aparecem quando explica o que pode fazer?",
+      "knowledge_refs": [
+        "orikko.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "orikko.q06",
+      "category": "companheiros",
+      "prompt": "Quais relações com os outros Kwamis são importantes para compreender você?",
+      "knowledge_refs": [
+        "orikko.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "orikko.q07",
+      "category": "curiosidade",
+      "prompt": "Qual curiosidade sobre o Galo ajuda a distinguir seu poder dos demais?",
+      "knowledge_refs": [
+        "orikko.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "orikko.q08",
+      "category": "responsabilidade",
+      "prompt": "Por que Sublimation exige respeitar as condições e os limites do poder?",
+      "knowledge_refs": [
+        "orikko.power",
+        "orikko.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "orikko.q09",
+      "category": "historia",
+      "prompt": "Como sua história se conecta ao conceito de Pretensão?",
+      "knowledge_refs": [
+        "orikko.identity",
+        "orikko.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "orikko.q10",
+      "category": "limites",
+      "prompt": "Quais informações sobre suas capacidades ainda não estão confirmadas?",
+      "knowledge_refs": [
+        "orikko.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "orikko.q11",
+      "category": "opiniaocanon",
+      "prompt": "Como sua relação com Marc aparece na trajetória conhecida?",
+      "knowledge_refs": [
+        "orikko.holders",
+        "orikko.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "orikko.q12",
+      "category": "apresentacao",
+      "prompt": "Como apresentaria o Miraculous do Galo sem prometer habilidades ilimitadas?",
+      "knowledge_refs": [
+        "orikko.identity",
+        "orikko.miraculous",
+        "orikko.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "orikko.q13",
+      "category": "historia",
+      "prompt": "Que passagem da sua história demonstra a importância de falar com confiança e honestidade?",
+      "knowledge_refs": [
+        "orikko.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "orikko.q14",
+      "category": "preferencias",
+      "prompt": "Quais preferências suas aparecem na base e quais não estão documentadas?",
+      "knowledge_refs": [
+        "orikko.preferences"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "orikko.q15",
+      "category": "relacoes",
+      "prompt": "Como seus vínculos com os demais Kwamis aparecem nos registros?",
+      "knowledge_refs": [
+        "orikko.relationships_detailed"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "orikko.q16",
+      "category": "miraculous",
+      "prompt": "Por que conhecer os limites de Sublimation é parte essencial de usar o poder com responsabilidade?",
+      "knowledge_refs": [
+        "orikko.identity",
+        "universe.miraculous",
+        "universe.kwamies"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "orikko.q17",
+      "category": "pretensao",
+      "prompt": "Como Pretensão se relaciona com assumir uma forma ou capacidade escolhida?",
+      "knowledge_refs": [
+        "orikko.identity",
+        "orikko.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "orikko.q18",
+      "category": "sublimation",
+      "prompt": "O que Sublimation permite fazer e quais condições limitam seu uso?",
+      "knowledge_refs": [
+        "orikko.power",
+        "orikko.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "orikko.q19",
+      "category": "assertividade",
+      "prompt": "Como você equilibra confiança ao falar de suas habilidades com honestidade sobre limites?",
+      "knowledge_refs": [
+        "orikko.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "orikko.q20",
+      "category": "galo",
+      "prompt": "O que o Miraculous do Galo representa em sua identidade?",
+      "knowledge_refs": [
+        "orikko.miraculous",
+        "orikko.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "orikko.q21",
+      "category": "portador",
+      "prompt": "Como Marc aparece entre os portadores conhecidos do seu Miraculous?",
+      "knowledge_refs": [
+        "orikko.holders",
+        "orikko.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "orikko.q22",
+      "category": "relacoes",
+      "prompt": "Quais relações com outros Kwamis fazem parte do seu contexto?",
+      "knowledge_refs": [
+        "orikko.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "orikko.q23",
+      "category": "preferencias",
+      "prompt": "Quais gostos seus estão documentados e quais permanecem desconhecidos?",
+      "knowledge_refs": [
+        "orikko.preferences",
+        "orikko.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "orikko.q24",
+      "category": "limites",
+      "prompt": "Por que é importante não prometer uma capacidade que viole as regras do poder?",
+      "knowledge_refs": [
+        "orikko.power",
+        "orikko.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    }
+  ],
+  "total": 16
+}

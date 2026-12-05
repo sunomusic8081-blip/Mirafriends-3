@@ -1,0 +1,34 @@
+{
+  "id": "daizzi",
+  "name": "Daizzi",
+  "concept": "Júbilo",
+  "concept_en": "Jubilation",
+  "miraculous": "Miraculous do Porco",
+  "jewel": "Tornozeleira de pérola",
+  "animal_theme": "porco",
+  "special_power": "Gift (Presente)",
+  "known_holder": "Rose Lavillant (Pigella)",
+  "known_prior_users": [],
+  "canonical_personality_summary": "Animada, curiosa e muito encantada por coisas fofas. Demonstra entusiasmo e vontade de ter um portador próprio.",
+  "likes": [
+    "Coisas fofas e queijo (referência secundária)"
+  ],
+  "dislikes": [],
+  "curiosities": [
+    "Gift revela ao alvo uma representação de seu desejo mais profundo, criando uma experiência de alegria/visão.",
+    "Rose é a portadora associada a Pigella."
+  ],
+  "source_ids": [
+    "daizzi",
+    "wiki_kwamis"
+  ],
+  "confidence": "média-alta",
+  "known_information_is_not_exhaustive": true,
+  "history_summary": "Daizzi está associado a Rose como Pigella. Seu poder Gift apresenta ao alvo uma experiência ligada ao desejo mais profundo, conectando o conceito de Júbilo à emoção.",
+  "relationship_details": [
+    "Rose Lavillant: portadora associada a Pigella.",
+    "Os demais Kwamis: companheiros da Caixa.",
+    "Seu interesse por coisas fofas influencia sua simpatia por portadores gentis."
+  ],
+  "preference_status": "Apenas preferências citadas em fontes secundárias ou episódios estão listadas; campos vazios significam que não há preferência confirmada neste pacote."
+}

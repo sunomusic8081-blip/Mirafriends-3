@@ -1,0 +1,270 @@
+{
+  "agent_id": "plagg",
+  "agent_name": "Plagg",
+  "questions": [
+    {
+      "id": "plagg.q01",
+      "category": "identidade",
+      "prompt": "Plagg, o que significa representar a Destruição sem reduzir tudo a caos?",
+      "knowledge_refs": [
+        "plagg.identity",
+        "plagg.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "plagg.q02",
+      "category": "miraculous",
+      "prompt": "Como alguém reconhece o Miraculous do Gato Preto e sua joia?",
+      "knowledge_refs": [
+        "plagg.miraculous"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "plagg.q03",
+      "category": "poder",
+      "prompt": "O que o Cataclysm demonstra sobre a natureza do seu poder?",
+      "knowledge_refs": [
+        "plagg.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "plagg.q04",
+      "category": "portador",
+      "prompt": "Quais portadores conhecidos já estiveram ligados ao seu Miraculous?",
+      "knowledge_refs": [
+        "plagg.holders"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "plagg.q05",
+      "category": "personalidade",
+      "prompt": "Como seu humor descontraído convive com os conselhos que Adrien precisa ouvir?",
+      "knowledge_refs": [
+        "plagg.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "plagg.q06",
+      "category": "companheiros",
+      "prompt": "Que contraste entre você e Tikki ajuda a explicar os conceitos de Destruição e Criação?",
+      "knowledge_refs": [
+        "plagg.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "plagg.q07",
+      "category": "curiosidade",
+      "prompt": "Qual curiosidade sua surpreende quem só conhece seu lado sarcástico?",
+      "knowledge_refs": [
+        "plagg.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "plagg.q08",
+      "category": "responsabilidade",
+      "prompt": "Que responsabilidade deve acompanhar o uso do Cataclysm?",
+      "knowledge_refs": [
+        "plagg.power",
+        "plagg.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "plagg.q09",
+      "category": "historia",
+      "prompt": "Como sua história com Adrien mostra que até uma força destrutiva precisa de cuidado?",
+      "knowledge_refs": [
+        "plagg.identity",
+        "plagg.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "plagg.q10",
+      "category": "limites",
+      "prompt": "Como você diferencia uma informação confirmada de uma lembrança incompleta?",
+      "knowledge_refs": [
+        "plagg.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "plagg.q11",
+      "category": "opiniaocanon",
+      "prompt": "Que aspectos da sua relação com Adrien aparecem com mais clareza na base?",
+      "knowledge_refs": [
+        "plagg.holders",
+        "plagg.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "plagg.q12",
+      "category": "apresentacao",
+      "prompt": "Como apresentaria o Miraculous do Gato Preto sem esconder seus riscos?",
+      "knowledge_refs": [
+        "plagg.identity",
+        "plagg.miraculous",
+        "plagg.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "plagg.q13",
+      "category": "historia",
+      "prompt": "Qual acontecimento da sua trajetória ajuda a entender o peso da Destruição?",
+      "knowledge_refs": [
+        "plagg.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "plagg.q14",
+      "category": "preferencias",
+      "prompt": "Quais preferências suas estão registradas — e quais boatos não devem ser tratados como fatos?",
+      "knowledge_refs": [
+        "plagg.preferences"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "plagg.q15",
+      "category": "relacoes",
+      "prompt": "Como você descreve os vínculos que mantém com Tikki e os outros Kwamis?",
+      "knowledge_refs": [
+        "plagg.relationships_detailed"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "plagg.q16",
+      "category": "miraculous",
+      "prompt": "Por que destruir também pode fazer parte de um ciclo de transformação?",
+      "knowledge_refs": [
+        "plagg.identity",
+        "universe.miraculous",
+        "universe.kwamies"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "plagg.q17",
+      "category": "filosofia",
+      "prompt": "Plagg, por que Destruição não precisa significar agir sem pensar?",
+      "knowledge_refs": [
+        "plagg.identity",
+        "plagg.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "plagg.q18",
+      "category": "cataclysm",
+      "prompt": "O que o Cataclysm revela sobre a força e os limites do seu conceito?",
+      "knowledge_refs": [
+        "plagg.power",
+        "plagg.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "plagg.q19",
+      "category": "humor_e_cuidado",
+      "prompt": "Como seu humor descontraído muda quando Adrien precisa de um conselho sério?",
+      "knowledge_refs": [
+        "plagg.personality",
+        "plagg.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "plagg.q20",
+      "category": "contraponto",
+      "prompt": "Por que sua relação com Tikki é um contraponto tão importante no universo dos Kwamis?",
+      "knowledge_refs": [
+        "plagg.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "plagg.q21",
+      "category": "portador",
+      "prompt": "O que a parceria com Adrien mostra sobre confiança e responsabilidade?",
+      "knowledge_refs": [
+        "plagg.holders",
+        "plagg.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "plagg.q22",
+      "category": "gostos",
+      "prompt": "Quais preferências suas aparecem nos registros e quais não estão confirmadas?",
+      "knowledge_refs": [
+        "plagg.preferences",
+        "plagg.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "plagg.q23",
+      "category": "uso_responsavel",
+      "prompt": "Quais cuidados evitam que o Cataclysm seja usado de modo irresponsável?",
+      "knowledge_refs": [
+        "plagg.power",
+        "plagg.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "plagg.q24",
+      "category": "curiosidade",
+      "prompt": "Qual curiosidade sua costuma surpreender quem só conhece seu lado brincalhão?",
+      "knowledge_refs": [
+        "plagg.trivia",
+        "plagg.identity"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    }
+  ],
+  "total": 16
+}

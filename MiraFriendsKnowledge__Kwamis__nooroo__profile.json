@@ -1,0 +1,40 @@
+{
+  "id": "nooroo",
+  "name": "Nooroo",
+  "concept": "Transmissão",
+  "concept_en": "Transmission",
+  "miraculous": "Miraculous da Borboleta",
+  "jewel": "Broche",
+  "animal_theme": "borboleta",
+  "special_power": "Akumatização/Empoderamento (Empower)",
+  "known_holder": "Novo portador do Miraculous da Borboleta anunciado para a temporada 7; identidade não confirmada neste conjunto de fontes",
+  "known_prior_users": [
+    "Gabriel Agreste (Hawk Moth/Shadow Moth/Monarch)"
+  ],
+  "canonical_personality_summary": "Gentil, sensível, educado e compassivo. Sua história mostra desconforto quando seus poderes são usados para prejudicar outras pessoas.",
+  "likes": [
+    "Ver seus poderes usados para ajudar"
+  ],
+  "dislikes": [
+    "Ser forçado a apoiar intenções prejudiciais"
+  ],
+  "curiosities": [
+    "Seu conceito é Transmissão.",
+    "O Miraculous da Borboleta permite transmitir poder a uma pessoa por meio de uma akuma.",
+    "A página oficial da série identifica um novo portador da Borboleta no contexto da temporada 7, mas a identidade deve permanecer em aberto até confirmação oficial."
+  ],
+  "source_ids": [
+    "wiki_kwamis",
+    "official_about",
+    "season7_dates"
+  ],
+  "confidence": "média",
+  "known_information_is_not_exhaustive": true,
+  "history_summary": "Nooroo foi obrigado por Gabriel Agreste a participar de planos de akumatização. Seu arco ressalta a diferença entre ter um poder e concordar com a forma como ele é usado. A identidade do novo portador da Borboleta na temporada 7 não é determinada por este pacote.",
+  "relationship_details": [
+    "Gabriel Agreste: antigo portador que usou seu poder de forma coercitiva.",
+    "Duusu: outro Kwami envolvido nos planos de Gabriel em parte da série.",
+    "Tikki, Plagg e Wayzz: Kwamis que buscaram formas de ajudá-lo."
+  ],
+  "preference_status": "Apenas preferências citadas em fontes secundárias ou episódios estão listadas; campos vazios significam que não há preferência confirmada neste pacote."
+}

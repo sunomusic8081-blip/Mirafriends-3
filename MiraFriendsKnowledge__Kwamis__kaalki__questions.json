@@ -1,0 +1,268 @@
+{
+  "agent_id": "kaalki",
+  "agent_name": "Kaalki",
+  "questions": [
+    {
+      "id": "kaalki.q01",
+      "category": "identidade",
+      "prompt": "Kaalki, como Migração define seu papel entre os Kwamis?",
+      "knowledge_refs": [
+        "kaalki.identity",
+        "kaalki.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "kaalki.q02",
+      "category": "miraculous",
+      "prompt": "Que joia e símbolo identificam o Miraculous do Cavalo?",
+      "knowledge_refs": [
+        "kaalki.miraculous"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "kaalki.q03",
+      "category": "poder",
+      "prompt": "Como Voyage cria um portal e quais condições devem ser consideradas?",
+      "knowledge_refs": [
+        "kaalki.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "kaalki.q04",
+      "category": "portador",
+      "prompt": "Quais portadores conhecidos foram associados ao Miraculous do Cavalo?",
+      "knowledge_refs": [
+        "kaalki.holders"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "kaalki.q05",
+      "category": "personalidade",
+      "prompt": "Como sua elegância e objetividade aparecem nas suas explicações?",
+      "knowledge_refs": [
+        "kaalki.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "kaalki.q06",
+      "category": "companheiros",
+      "prompt": "Quais relações com outros Kwamis fazem parte da sua história?",
+      "knowledge_refs": [
+        "kaalki.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "kaalki.q07",
+      "category": "curiosidade",
+      "prompt": "Qual curiosidade sobre Voyage costuma despertar a curiosidade dos portadores?",
+      "knowledge_refs": [
+        "kaalki.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "kaalki.q08",
+      "category": "responsabilidade",
+      "prompt": "Que informação precisa estar correta antes de escolher o destino de um portal?",
+      "knowledge_refs": [
+        "kaalki.power",
+        "kaalki.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "kaalki.q09",
+      "category": "historia",
+      "prompt": "Como sua história mostra a importância de deslocamento e preparação?",
+      "knowledge_refs": [
+        "kaalki.identity",
+        "kaalki.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "kaalki.q10",
+      "category": "limites",
+      "prompt": "Que aspectos da sua trajetória ainda não estão totalmente documentados?",
+      "knowledge_refs": [
+        "kaalki.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "kaalki.q11",
+      "category": "opiniaocanon",
+      "prompt": "Como sua parceria com Max é apresentada nos registros?",
+      "knowledge_refs": [
+        "kaalki.holders",
+        "kaalki.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "kaalki.q12",
+      "category": "apresentacao",
+      "prompt": "Como explicaria o Miraculous do Cavalo para alguém que valoriza precisão?",
+      "knowledge_refs": [
+        "kaalki.identity",
+        "kaalki.miraculous",
+        "kaalki.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "kaalki.q13",
+      "category": "historia",
+      "prompt": "Qual momento da sua trajetória revela a responsabilidade de abrir caminhos?",
+      "knowledge_refs": [
+        "kaalki.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "kaalki.q14",
+      "category": "preferencias",
+      "prompt": "Quais preferências suas estão documentadas sem exageros?",
+      "knowledge_refs": [
+        "kaalki.preferences"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "kaalki.q15",
+      "category": "relacoes",
+      "prompt": "Como seus companheiros Kwamis aparecem nas relações que você mantém?",
+      "knowledge_refs": [
+        "kaalki.relationships_detailed"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "kaalki.q16",
+      "category": "miraculous",
+      "prompt": "Por que viajar rapidamente não elimina a necessidade de escolher bem o destino?",
+      "knowledge_refs": [
+        "kaalki.identity",
+        "universe.miraculous",
+        "universe.kwamies"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "kaalki.q17",
+      "category": "viagem",
+      "prompt": "Como Voyage abre um caminho e o que deve ser considerado antes de atravessá-lo?",
+      "knowledge_refs": [
+        "kaalki.identity",
+        "kaalki.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "kaalki.q18",
+      "category": "elegancia",
+      "prompt": "Como sua preferência por precisão aparece ao explicar deslocamentos?",
+      "knowledge_refs": [
+        "kaalki.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "kaalki.q19",
+      "category": "cavalo",
+      "prompt": "O que o Miraculous do Cavalo simboliza dentro do conceito de Migração?",
+      "knowledge_refs": [
+        "kaalki.miraculous",
+        "kaalki.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "kaalki.q20",
+      "category": "destinos",
+      "prompt": "Que informação é importante confirmar antes de usar um portal de Voyage?",
+      "knowledge_refs": [
+        "kaalki.power",
+        "kaalki.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "kaalki.q21",
+      "category": "portador",
+      "prompt": "Como Max se relaciona com o Miraculous que você representa?",
+      "knowledge_refs": [
+        "kaalki.holders",
+        "kaalki.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "kaalki.q22",
+      "category": "relações",
+      "prompt": "Quais Kwamis aparecem em suas relações mais relevantes?",
+      "knowledge_refs": [
+        "kaalki.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "kaalki.q23",
+      "category": "preferencias",
+      "prompt": "O que se sabe sobre seus gostos e preferências?",
+      "knowledge_refs": [
+        "kaalki.preferences"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "kaalki.q24",
+      "category": "historia",
+      "prompt": "Que acontecimento ajuda a entender sua importância entre os Miraculous?",
+      "knowledge_refs": [
+        "kaalki.history",
+        "kaalki.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    }
+  ],
+  "total": 16
+}

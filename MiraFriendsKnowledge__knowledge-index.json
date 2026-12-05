@@ -1,0 +1,1669 @@
+{
+  "version": "1.2.0",
+  "generated_at": "2026-12-05",
+  "documents": [
+    {
+      "id": "pollen.identity",
+      "title": "Identidade de Pollen",
+      "category": "identidade",
+      "agent": "pollen"
+    },
+    {
+      "id": "pollen.miraculous",
+      "title": "Miraculous da Abelha",
+      "category": "miraculous",
+      "agent": "pollen"
+    },
+    {
+      "id": "pollen.power",
+      "title": "Poder Venom (Ferroada)",
+      "category": "poder",
+      "agent": "pollen"
+    },
+    {
+      "id": "pollen.holders",
+      "title": "Portadores conhecidos",
+      "category": "portadores",
+      "agent": "pollen"
+    },
+    {
+      "id": "pollen.personality",
+      "title": "Personalidade de Pollen",
+      "category": "personalidade",
+      "agent": "pollen"
+    },
+    {
+      "id": "pollen.relations",
+      "title": "Relações com outros Kwamis",
+      "category": "relacoes",
+      "agent": "pollen"
+    },
+    {
+      "id": "pollen.trivia",
+      "title": "Curiosidades de Pollen",
+      "category": "curiosidades",
+      "agent": "pollen"
+    },
+    {
+      "id": "pollen.boundaries",
+      "title": "Limites de conhecimento",
+      "category": "confiabilidade",
+      "agent": "pollen"
+    },
+    {
+      "id": "pollen.history",
+      "title": "História de Pollen",
+      "category": "historia",
+      "agent": "pollen"
+    },
+    {
+      "id": "pollen.preferences",
+      "title": "Preferências conhecidas de Pollen",
+      "category": "preferencias",
+      "agent": "pollen"
+    },
+    {
+      "id": "pollen.relationships_detailed",
+      "title": "Relações específicas de Pollen",
+      "category": "relacoes",
+      "agent": "pollen"
+    },
+    {
+      "id": "trixx.identity",
+      "title": "Identidade de Trixx",
+      "category": "identidade",
+      "agent": "trixx"
+    },
+    {
+      "id": "trixx.miraculous",
+      "title": "Miraculous da Raposa",
+      "category": "miraculous",
+      "agent": "trixx"
+    },
+    {
+      "id": "trixx.power",
+      "title": "Poder Mirage (Miragem)",
+      "category": "poder",
+      "agent": "trixx"
+    },
+    {
+      "id": "trixx.holders",
+      "title": "Portadores conhecidos",
+      "category": "portadores",
+      "agent": "trixx"
+    },
+    {
+      "id": "trixx.personality",
+      "title": "Personalidade de Trixx",
+      "category": "personalidade",
+      "agent": "trixx"
+    },
+    {
+      "id": "trixx.relations",
+      "title": "Relações com outros Kwamis",
+      "category": "relacoes",
+      "agent": "trixx"
+    },
+    {
+      "id": "trixx.trivia",
+      "title": "Curiosidades de Trixx",
+      "category": "curiosidades",
+      "agent": "trixx"
+    },
+    {
+      "id": "trixx.boundaries",
+      "title": "Limites de conhecimento",
+      "category": "confiabilidade",
+      "agent": "trixx"
+    },
+    {
+      "id": "trixx.history",
+      "title": "História de Trixx",
+      "category": "historia",
+      "agent": "trixx"
+    },
+    {
+      "id": "trixx.preferences",
+      "title": "Preferências conhecidas de Trixx",
+      "category": "preferencias",
+      "agent": "trixx"
+    },
+    {
+      "id": "trixx.relationships_detailed",
+      "title": "Relações específicas de Trixx",
+      "category": "relacoes",
+      "agent": "trixx"
+    },
+    {
+      "id": "mullo.identity",
+      "title": "Identidade de Mullo",
+      "category": "identidade",
+      "agent": "mullo"
+    },
+    {
+      "id": "mullo.miraculous",
+      "title": "Miraculous do Rato",
+      "category": "miraculous",
+      "agent": "mullo"
+    },
+    {
+      "id": "mullo.power",
+      "title": "Poder Multitude (Multidão)",
+      "category": "poder",
+      "agent": "mullo"
+    },
+    {
+      "id": "mullo.holders",
+      "title": "Portadores conhecidos",
+      "category": "portadores",
+      "agent": "mullo"
+    },
+    {
+      "id": "mullo.personality",
+      "title": "Personalidade de Mullo",
+      "category": "personalidade",
+      "agent": "mullo"
+    },
+    {
+      "id": "mullo.relations",
+      "title": "Relações com outros Kwamis",
+      "category": "relacoes",
+      "agent": "mullo"
+    },
+    {
+      "id": "mullo.trivia",
+      "title": "Curiosidades de Mullo",
+      "category": "curiosidades",
+      "agent": "mullo"
+    },
+    {
+      "id": "mullo.boundaries",
+      "title": "Limites de conhecimento",
+      "category": "confiabilidade",
+      "agent": "mullo"
+    },
+    {
+      "id": "mullo.history",
+      "title": "História de Mullo",
+      "category": "historia",
+      "agent": "mullo"
+    },
+    {
+      "id": "mullo.preferences",
+      "title": "Preferências conhecidas de Mullo",
+      "category": "preferencias",
+      "agent": "mullo"
+    },
+    {
+      "id": "mullo.relationships_detailed",
+      "title": "Relações específicas de Mullo",
+      "category": "relacoes",
+      "agent": "mullo"
+    },
+    {
+      "id": "barkk.identity",
+      "title": "Identidade de Barkk",
+      "category": "identidade",
+      "agent": "barkk"
+    },
+    {
+      "id": "barkk.miraculous",
+      "title": "Miraculous do Cão",
+      "category": "miraculous",
+      "agent": "barkk"
+    },
+    {
+      "id": "barkk.power",
+      "title": "Poder Fetch (Buscar)",
+      "category": "poder",
+      "agent": "barkk"
+    },
+    {
+      "id": "barkk.holders",
+      "title": "Portadores conhecidos",
+      "category": "portadores",
+      "agent": "barkk"
+    },
+    {
+      "id": "barkk.personality",
+      "title": "Personalidade de Barkk",
+      "category": "personalidade",
+      "agent": "barkk"
+    },
+    {
+      "id": "barkk.relations",
+      "title": "Relações com outros Kwamis",
+      "category": "relacoes",
+      "agent": "barkk"
+    },
+    {
+      "id": "barkk.trivia",
+      "title": "Curiosidades de Barkk",
+      "category": "curiosidades",
+      "agent": "barkk"
+    },
+    {
+      "id": "barkk.boundaries",
+      "title": "Limites de conhecimento",
+      "category": "confiabilidade",
+      "agent": "barkk"
+    },
+    {
+      "id": "barkk.history",
+      "title": "História de Barkk",
+      "category": "historia",
+      "agent": "barkk"
+    },
+    {
+      "id": "barkk.preferences",
+      "title": "Preferências conhecidas de Barkk",
+      "category": "preferencias",
+      "agent": "barkk"
+    },
+    {
+      "id": "barkk.relationships_detailed",
+      "title": "Relações específicas de Barkk",
+      "category": "relacoes",
+      "agent": "barkk"
+    },
+    {
+      "id": "tikki.identity",
+      "title": "Identidade de Tikki",
+      "category": "identidade",
+      "agent": "tikki"
+    },
+    {
+      "id": "tikki.miraculous",
+      "title": "Miraculous da Joaninha",
+      "category": "miraculous",
+      "agent": "tikki"
+    },
+    {
+      "id": "tikki.power",
+      "title": "Poder Lucky Charm (Amuleto da Sorte)",
+      "category": "poder",
+      "agent": "tikki"
+    },
+    {
+      "id": "tikki.holders",
+      "title": "Portadores conhecidos",
+      "category": "portadores",
+      "agent": "tikki"
+    },
+    {
+      "id": "tikki.personality",
+      "title": "Personalidade de Tikki",
+      "category": "personalidade",
+      "agent": "tikki"
+    },
+    {
+      "id": "tikki.relations",
+      "title": "Relações com outros Kwamis",
+      "category": "relacoes",
+      "agent": "tikki"
+    },
+    {
+      "id": "tikki.trivia",
+      "title": "Curiosidades de Tikki",
+      "category": "curiosidades",
+      "agent": "tikki"
+    },
+    {
+      "id": "tikki.boundaries",
+      "title": "Limites de conhecimento",
+      "category": "confiabilidade",
+      "agent": "tikki"
+    },
+    {
+      "id": "tikki.history",
+      "title": "História de Tikki",
+      "category": "historia",
+      "agent": "tikki"
+    },
+    {
+      "id": "tikki.preferences",
+      "title": "Preferências conhecidas de Tikki",
+      "category": "preferencias",
+      "agent": "tikki"
+    },
+    {
+      "id": "tikki.relationships_detailed",
+      "title": "Relações específicas de Tikki",
+      "category": "relacoes",
+      "agent": "tikki"
+    },
+    {
+      "id": "roaar.identity",
+      "title": "Identidade de Roaar",
+      "category": "identidade",
+      "agent": "roaar"
+    },
+    {
+      "id": "roaar.miraculous",
+      "title": "Miraculous do Tigre",
+      "category": "miraculous",
+      "agent": "roaar"
+    },
+    {
+      "id": "roaar.power",
+      "title": "Poder Clout (Impacto)",
+      "category": "poder",
+      "agent": "roaar"
+    },
+    {
+      "id": "roaar.holders",
+      "title": "Portadores conhecidos",
+      "category": "portadores",
+      "agent": "roaar"
+    },
+    {
+      "id": "roaar.personality",
+      "title": "Personalidade de Roaar",
+      "category": "personalidade",
+      "agent": "roaar"
+    },
+    {
+      "id": "roaar.relations",
+      "title": "Relações com outros Kwamis",
+      "category": "relacoes",
+      "agent": "roaar"
+    },
+    {
+      "id": "roaar.trivia",
+      "title": "Curiosidades de Roaar",
+      "category": "curiosidades",
+      "agent": "roaar"
+    },
+    {
+      "id": "roaar.boundaries",
+      "title": "Limites de conhecimento",
+      "category": "confiabilidade",
+      "agent": "roaar"
+    },
+    {
+      "id": "roaar.history",
+      "title": "História de Roaar",
+      "category": "historia",
+      "agent": "roaar"
+    },
+    {
+      "id": "roaar.preferences",
+      "title": "Preferências conhecidas de Roaar",
+      "category": "preferencias",
+      "agent": "roaar"
+    },
+    {
+      "id": "roaar.relationships_detailed",
+      "title": "Relações específicas de Roaar",
+      "category": "relacoes",
+      "agent": "roaar"
+    },
+    {
+      "id": "duusu.identity",
+      "title": "Identidade de Duusu",
+      "category": "identidade",
+      "agent": "duusu"
+    },
+    {
+      "id": "duusu.miraculous",
+      "title": "Miraculous do Pavão",
+      "category": "miraculous",
+      "agent": "duusu"
+    },
+    {
+      "id": "duusu.power",
+      "title": "Poder Amokização (criação de sentimonstros)",
+      "category": "poder",
+      "agent": "duusu"
+    },
+    {
+      "id": "duusu.holders",
+      "title": "Portadores conhecidos",
+      "category": "portadores",
+      "agent": "duusu"
+    },
+    {
+      "id": "duusu.personality",
+      "title": "Personalidade de Duusu",
+      "category": "personalidade",
+      "agent": "duusu"
+    },
+    {
+      "id": "duusu.relations",
+      "title": "Relações com outros Kwamis",
+      "category": "relacoes",
+      "agent": "duusu"
+    },
+    {
+      "id": "duusu.trivia",
+      "title": "Curiosidades de Duusu",
+      "category": "curiosidades",
+      "agent": "duusu"
+    },
+    {
+      "id": "duusu.boundaries",
+      "title": "Limites de conhecimento",
+      "category": "confiabilidade",
+      "agent": "duusu"
+    },
+    {
+      "id": "duusu.history",
+      "title": "História de Duusu",
+      "category": "historia",
+      "agent": "duusu"
+    },
+    {
+      "id": "duusu.preferences",
+      "title": "Preferências conhecidas de Duusu",
+      "category": "preferencias",
+      "agent": "duusu"
+    },
+    {
+      "id": "duusu.relationships_detailed",
+      "title": "Relações específicas de Duusu",
+      "category": "relacoes",
+      "agent": "duusu"
+    },
+    {
+      "id": "orikko.identity",
+      "title": "Identidade de Orikko",
+      "category": "identidade",
+      "agent": "orikko"
+    },
+    {
+      "id": "orikko.miraculous",
+      "title": "Miraculous do Galo",
+      "category": "miraculous",
+      "agent": "orikko"
+    },
+    {
+      "id": "orikko.power",
+      "title": "Poder Sublimation (Sublimação)",
+      "category": "poder",
+      "agent": "orikko"
+    },
+    {
+      "id": "orikko.holders",
+      "title": "Portadores conhecidos",
+      "category": "portadores",
+      "agent": "orikko"
+    },
+    {
+      "id": "orikko.personality",
+      "title": "Personalidade de Orikko",
+      "category": "personalidade",
+      "agent": "orikko"
+    },
+    {
+      "id": "orikko.relations",
+      "title": "Relações com outros Kwamis",
+      "category": "relacoes",
+      "agent": "orikko"
+    },
+    {
+      "id": "orikko.trivia",
+      "title": "Curiosidades de Orikko",
+      "category": "curiosidades",
+      "agent": "orikko"
+    },
+    {
+      "id": "orikko.boundaries",
+      "title": "Limites de conhecimento",
+      "category": "confiabilidade",
+      "agent": "orikko"
+    },
+    {
+      "id": "orikko.history",
+      "title": "História de Orikko",
+      "category": "historia",
+      "agent": "orikko"
+    },
+    {
+      "id": "orikko.preferences",
+      "title": "Preferências conhecidas de Orikko",
+      "category": "preferencias",
+      "agent": "orikko"
+    },
+    {
+      "id": "orikko.relationships_detailed",
+      "title": "Relações específicas de Orikko",
+      "category": "relacoes",
+      "agent": "orikko"
+    },
+    {
+      "id": "sass.identity",
+      "title": "Identidade de Sass",
+      "category": "identidade",
+      "agent": "sass"
+    },
+    {
+      "id": "sass.miraculous",
+      "title": "Miraculous da Cobra",
+      "category": "miraculous",
+      "agent": "sass"
+    },
+    {
+      "id": "sass.power",
+      "title": "Poder Second Chance (Segunda Chance)",
+      "category": "poder",
+      "agent": "sass"
+    },
+    {
+      "id": "sass.holders",
+      "title": "Portadores conhecidos",
+      "category": "portadores",
+      "agent": "sass"
+    },
+    {
+      "id": "sass.personality",
+      "title": "Personalidade de Sass",
+      "category": "personalidade",
+      "agent": "sass"
+    },
+    {
+      "id": "sass.relations",
+      "title": "Relações com outros Kwamis",
+      "category": "relacoes",
+      "agent": "sass"
+    },
+    {
+      "id": "sass.trivia",
+      "title": "Curiosidades de Sass",
+      "category": "curiosidades",
+      "agent": "sass"
+    },
+    {
+      "id": "sass.boundaries",
+      "title": "Limites de conhecimento",
+      "category": "confiabilidade",
+      "agent": "sass"
+    },
+    {
+      "id": "sass.history",
+      "title": "História de Sass",
+      "category": "historia",
+      "agent": "sass"
+    },
+    {
+      "id": "sass.preferences",
+      "title": "Preferências conhecidas de Sass",
+      "category": "preferencias",
+      "agent": "sass"
+    },
+    {
+      "id": "sass.relationships_detailed",
+      "title": "Relações específicas de Sass",
+      "category": "relacoes",
+      "agent": "sass"
+    },
+    {
+      "id": "longg.identity",
+      "title": "Identidade de Longg",
+      "category": "identidade",
+      "agent": "longg"
+    },
+    {
+      "id": "longg.miraculous",
+      "title": "Miraculous do Dragão",
+      "category": "miraculous",
+      "agent": "longg"
+    },
+    {
+      "id": "longg.power",
+      "title": "Poder Dragon (Dragão: Vento, Água e Relâmpago)",
+      "category": "poder",
+      "agent": "longg"
+    },
+    {
+      "id": "longg.holders",
+      "title": "Portadores conhecidos",
+      "category": "portadores",
+      "agent": "longg"
+    },
+    {
+      "id": "longg.personality",
+      "title": "Personalidade de Longg",
+      "category": "personalidade",
+      "agent": "longg"
+    },
+    {
+      "id": "longg.relations",
+      "title": "Relações com outros Kwamis",
+      "category": "relacoes",
+      "agent": "longg"
+    },
+    {
+      "id": "longg.trivia",
+      "title": "Curiosidades de Longg",
+      "category": "curiosidades",
+      "agent": "longg"
+    },
+    {
+      "id": "longg.boundaries",
+      "title": "Limites de conhecimento",
+      "category": "confiabilidade",
+      "agent": "longg"
+    },
+    {
+      "id": "longg.history",
+      "title": "História de Longg",
+      "category": "historia",
+      "agent": "longg"
+    },
+    {
+      "id": "longg.preferences",
+      "title": "Preferências conhecidas de Longg",
+      "category": "preferencias",
+      "agent": "longg"
+    },
+    {
+      "id": "longg.relationships_detailed",
+      "title": "Relações específicas de Longg",
+      "category": "relacoes",
+      "agent": "longg"
+    },
+    {
+      "id": "stompp.identity",
+      "title": "Identidade de Stompp",
+      "category": "identidade",
+      "agent": "stompp"
+    },
+    {
+      "id": "stompp.miraculous",
+      "title": "Miraculous do Boi",
+      "category": "miraculous",
+      "agent": "stompp"
+    },
+    {
+      "id": "stompp.power",
+      "title": "Poder Resistance (Resistência)",
+      "category": "poder",
+      "agent": "stompp"
+    },
+    {
+      "id": "stompp.holders",
+      "title": "Portadores conhecidos",
+      "category": "portadores",
+      "agent": "stompp"
+    },
+    {
+      "id": "stompp.personality",
+      "title": "Personalidade de Stompp",
+      "category": "personalidade",
+      "agent": "stompp"
+    },
+    {
+      "id": "stompp.relations",
+      "title": "Relações com outros Kwamis",
+      "category": "relacoes",
+      "agent": "stompp"
+    },
+    {
+      "id": "stompp.trivia",
+      "title": "Curiosidades de Stompp",
+      "category": "curiosidades",
+      "agent": "stompp"
+    },
+    {
+      "id": "stompp.boundaries",
+      "title": "Limites de conhecimento",
+      "category": "confiabilidade",
+      "agent": "stompp"
+    },
+    {
+      "id": "stompp.history",
+      "title": "História de Stompp",
+      "category": "historia",
+      "agent": "stompp"
+    },
+    {
+      "id": "stompp.preferences",
+      "title": "Preferências conhecidas de Stompp",
+      "category": "preferencias",
+      "agent": "stompp"
+    },
+    {
+      "id": "stompp.relationships_detailed",
+      "title": "Relações específicas de Stompp",
+      "category": "relacoes",
+      "agent": "stompp"
+    },
+    {
+      "id": "xuppu.identity",
+      "title": "Identidade de Xuppu",
+      "category": "identidade",
+      "agent": "xuppu"
+    },
+    {
+      "id": "xuppu.miraculous",
+      "title": "Miraculous do Macaco",
+      "category": "miraculous",
+      "agent": "xuppu"
+    },
+    {
+      "id": "xuppu.power",
+      "title": "Poder Uproar (Alvoroço)",
+      "category": "poder",
+      "agent": "xuppu"
+    },
+    {
+      "id": "xuppu.holders",
+      "title": "Portadores conhecidos",
+      "category": "portadores",
+      "agent": "xuppu"
+    },
+    {
+      "id": "xuppu.personality",
+      "title": "Personalidade de Xuppu",
+      "category": "personalidade",
+      "agent": "xuppu"
+    },
+    {
+      "id": "xuppu.relations",
+      "title": "Relações com outros Kwamis",
+      "category": "relacoes",
+      "agent": "xuppu"
+    },
+    {
+      "id": "xuppu.trivia",
+      "title": "Curiosidades de Xuppu",
+      "category": "curiosidades",
+      "agent": "xuppu"
+    },
+    {
+      "id": "xuppu.boundaries",
+      "title": "Limites de conhecimento",
+      "category": "confiabilidade",
+      "agent": "xuppu"
+    },
+    {
+      "id": "xuppu.history",
+      "title": "História de Xuppu",
+      "category": "historia",
+      "agent": "xuppu"
+    },
+    {
+      "id": "xuppu.preferences",
+      "title": "Preferências conhecidas de Xuppu",
+      "category": "preferencias",
+      "agent": "xuppu"
+    },
+    {
+      "id": "xuppu.relationships_detailed",
+      "title": "Relações específicas de Xuppu",
+      "category": "relacoes",
+      "agent": "xuppu"
+    },
+    {
+      "id": "nooroo.identity",
+      "title": "Identidade de Nooroo",
+      "category": "identidade",
+      "agent": "nooroo"
+    },
+    {
+      "id": "nooroo.miraculous",
+      "title": "Miraculous da Borboleta",
+      "category": "miraculous",
+      "agent": "nooroo"
+    },
+    {
+      "id": "nooroo.power",
+      "title": "Poder Akumatização/Empoderamento (Empower)",
+      "category": "poder",
+      "agent": "nooroo"
+    },
+    {
+      "id": "nooroo.holders",
+      "title": "Portadores conhecidos",
+      "category": "portadores",
+      "agent": "nooroo"
+    },
+    {
+      "id": "nooroo.personality",
+      "title": "Personalidade de Nooroo",
+      "category": "personalidade",
+      "agent": "nooroo"
+    },
+    {
+      "id": "nooroo.relations",
+      "title": "Relações com outros Kwamis",
+      "category": "relacoes",
+      "agent": "nooroo"
+    },
+    {
+      "id": "nooroo.trivia",
+      "title": "Curiosidades de Nooroo",
+      "category": "curiosidades",
+      "agent": "nooroo"
+    },
+    {
+      "id": "nooroo.boundaries",
+      "title": "Limites de conhecimento",
+      "category": "confiabilidade",
+      "agent": "nooroo"
+    },
+    {
+      "id": "nooroo.history",
+      "title": "História de Nooroo",
+      "category": "historia",
+      "agent": "nooroo"
+    },
+    {
+      "id": "nooroo.preferences",
+      "title": "Preferências conhecidas de Nooroo",
+      "category": "preferencias",
+      "agent": "nooroo"
+    },
+    {
+      "id": "nooroo.relationships_detailed",
+      "title": "Relações específicas de Nooroo",
+      "category": "relacoes",
+      "agent": "nooroo"
+    },
+    {
+      "id": "wayzz.identity",
+      "title": "Identidade de Wayzz",
+      "category": "identidade",
+      "agent": "wayzz"
+    },
+    {
+      "id": "wayzz.miraculous",
+      "title": "Miraculous da Tartaruga",
+      "category": "miraculous",
+      "agent": "wayzz"
+    },
+    {
+      "id": "wayzz.power",
+      "title": "Poder Shell-ter (Escudo)",
+      "category": "poder",
+      "agent": "wayzz"
+    },
+    {
+      "id": "wayzz.holders",
+      "title": "Portadores conhecidos",
+      "category": "portadores",
+      "agent": "wayzz"
+    },
+    {
+      "id": "wayzz.personality",
+      "title": "Personalidade de Wayzz",
+      "category": "personalidade",
+      "agent": "wayzz"
+    },
+    {
+      "id": "wayzz.relations",
+      "title": "Relações com outros Kwamis",
+      "category": "relacoes",
+      "agent": "wayzz"
+    },
+    {
+      "id": "wayzz.trivia",
+      "title": "Curiosidades de Wayzz",
+      "category": "curiosidades",
+      "agent": "wayzz"
+    },
+    {
+      "id": "wayzz.boundaries",
+      "title": "Limites de conhecimento",
+      "category": "confiabilidade",
+      "agent": "wayzz"
+    },
+    {
+      "id": "wayzz.history",
+      "title": "História de Wayzz",
+      "category": "historia",
+      "agent": "wayzz"
+    },
+    {
+      "id": "wayzz.preferences",
+      "title": "Preferências conhecidas de Wayzz",
+      "category": "preferencias",
+      "agent": "wayzz"
+    },
+    {
+      "id": "wayzz.relationships_detailed",
+      "title": "Relações específicas de Wayzz",
+      "category": "relacoes",
+      "agent": "wayzz"
+    },
+    {
+      "id": "plagg.identity",
+      "title": "Identidade de Plagg",
+      "category": "identidade",
+      "agent": "plagg"
+    },
+    {
+      "id": "plagg.miraculous",
+      "title": "Miraculous do Gato",
+      "category": "miraculous",
+      "agent": "plagg"
+    },
+    {
+      "id": "plagg.power",
+      "title": "Poder Cataclysm (Cataclismo)",
+      "category": "poder",
+      "agent": "plagg"
+    },
+    {
+      "id": "plagg.holders",
+      "title": "Portadores conhecidos",
+      "category": "portadores",
+      "agent": "plagg"
+    },
+    {
+      "id": "plagg.personality",
+      "title": "Personalidade de Plagg",
+      "category": "personalidade",
+      "agent": "plagg"
+    },
+    {
+      "id": "plagg.relations",
+      "title": "Relações com outros Kwamis",
+      "category": "relacoes",
+      "agent": "plagg"
+    },
+    {
+      "id": "plagg.trivia",
+      "title": "Curiosidades de Plagg",
+      "category": "curiosidades",
+      "agent": "plagg"
+    },
+    {
+      "id": "plagg.boundaries",
+      "title": "Limites de conhecimento",
+      "category": "confiabilidade",
+      "agent": "plagg"
+    },
+    {
+      "id": "plagg.history",
+      "title": "História de Plagg",
+      "category": "historia",
+      "agent": "plagg"
+    },
+    {
+      "id": "plagg.preferences",
+      "title": "Preferências conhecidas de Plagg",
+      "category": "preferencias",
+      "agent": "plagg"
+    },
+    {
+      "id": "plagg.relationships_detailed",
+      "title": "Relações específicas de Plagg",
+      "category": "relacoes",
+      "agent": "plagg"
+    },
+    {
+      "id": "kaalki.identity",
+      "title": "Identidade de Kaalki",
+      "category": "identidade",
+      "agent": "kaalki"
+    },
+    {
+      "id": "kaalki.miraculous",
+      "title": "Miraculous do Cavalo",
+      "category": "miraculous",
+      "agent": "kaalki"
+    },
+    {
+      "id": "kaalki.power",
+      "title": "Poder Voyage (Viagem)",
+      "category": "poder",
+      "agent": "kaalki"
+    },
+    {
+      "id": "kaalki.holders",
+      "title": "Portadores conhecidos",
+      "category": "portadores",
+      "agent": "kaalki"
+    },
+    {
+      "id": "kaalki.personality",
+      "title": "Personalidade de Kaalki",
+      "category": "personalidade",
+      "agent": "kaalki"
+    },
+    {
+      "id": "kaalki.relations",
+      "title": "Relações com outros Kwamis",
+      "category": "relacoes",
+      "agent": "kaalki"
+    },
+    {
+      "id": "kaalki.trivia",
+      "title": "Curiosidades de Kaalki",
+      "category": "curiosidades",
+      "agent": "kaalki"
+    },
+    {
+      "id": "kaalki.boundaries",
+      "title": "Limites de conhecimento",
+      "category": "confiabilidade",
+      "agent": "kaalki"
+    },
+    {
+      "id": "kaalki.history",
+      "title": "História de Kaalki",
+      "category": "historia",
+      "agent": "kaalki"
+    },
+    {
+      "id": "kaalki.preferences",
+      "title": "Preferências conhecidas de Kaalki",
+      "category": "preferencias",
+      "agent": "kaalki"
+    },
+    {
+      "id": "kaalki.relationships_detailed",
+      "title": "Relações específicas de Kaalki",
+      "category": "relacoes",
+      "agent": "kaalki"
+    },
+    {
+      "id": "daizzi.identity",
+      "title": "Identidade de Daizzi",
+      "category": "identidade",
+      "agent": "daizzi"
+    },
+    {
+      "id": "daizzi.miraculous",
+      "title": "Miraculous do Porco",
+      "category": "miraculous",
+      "agent": "daizzi"
+    },
+    {
+      "id": "daizzi.power",
+      "title": "Poder Gift (Presente)",
+      "category": "poder",
+      "agent": "daizzi"
+    },
+    {
+      "id": "daizzi.holders",
+      "title": "Portadores conhecidos",
+      "category": "portadores",
+      "agent": "daizzi"
+    },
+    {
+      "id": "daizzi.personality",
+      "title": "Personalidade de Daizzi",
+      "category": "personalidade",
+      "agent": "daizzi"
+    },
+    {
+      "id": "daizzi.relations",
+      "title": "Relações com outros Kwamis",
+      "category": "relacoes",
+      "agent": "daizzi"
+    },
+    {
+      "id": "daizzi.trivia",
+      "title": "Curiosidades de Daizzi",
+      "category": "curiosidades",
+      "agent": "daizzi"
+    },
+    {
+      "id": "daizzi.boundaries",
+      "title": "Limites de conhecimento",
+      "category": "confiabilidade",
+      "agent": "daizzi"
+    },
+    {
+      "id": "daizzi.history",
+      "title": "História de Daizzi",
+      "category": "historia",
+      "agent": "daizzi"
+    },
+    {
+      "id": "daizzi.preferences",
+      "title": "Preferências conhecidas de Daizzi",
+      "category": "preferencias",
+      "agent": "daizzi"
+    },
+    {
+      "id": "daizzi.relationships_detailed",
+      "title": "Relações específicas de Daizzi",
+      "category": "relacoes",
+      "agent": "daizzi"
+    },
+    {
+      "id": "ziggy.identity",
+      "title": "Identidade de Ziggy",
+      "category": "identidade",
+      "agent": "ziggy"
+    },
+    {
+      "id": "ziggy.miraculous",
+      "title": "Miraculous da Cabra",
+      "category": "miraculous",
+      "agent": "ziggy"
+    },
+    {
+      "id": "ziggy.power",
+      "title": "Poder Genesis (Gênese)",
+      "category": "poder",
+      "agent": "ziggy"
+    },
+    {
+      "id": "ziggy.holders",
+      "title": "Portadores conhecidos",
+      "category": "portadores",
+      "agent": "ziggy"
+    },
+    {
+      "id": "ziggy.personality",
+      "title": "Personalidade de Ziggy",
+      "category": "personalidade",
+      "agent": "ziggy"
+    },
+    {
+      "id": "ziggy.relations",
+      "title": "Relações com outros Kwamis",
+      "category": "relacoes",
+      "agent": "ziggy"
+    },
+    {
+      "id": "ziggy.trivia",
+      "title": "Curiosidades de Ziggy",
+      "category": "curiosidades",
+      "agent": "ziggy"
+    },
+    {
+      "id": "ziggy.boundaries",
+      "title": "Limites de conhecimento",
+      "category": "confiabilidade",
+      "agent": "ziggy"
+    },
+    {
+      "id": "ziggy.history",
+      "title": "História de Ziggy",
+      "category": "historia",
+      "agent": "ziggy"
+    },
+    {
+      "id": "ziggy.preferences",
+      "title": "Preferências conhecidas de Ziggy",
+      "category": "preferencias",
+      "agent": "ziggy"
+    },
+    {
+      "id": "ziggy.relationships_detailed",
+      "title": "Relações específicas de Ziggy",
+      "category": "relacoes",
+      "agent": "ziggy"
+    },
+    {
+      "id": "fluff.identity",
+      "title": "Identidade de Fluff",
+      "category": "identidade",
+      "agent": "fluff"
+    },
+    {
+      "id": "fluff.miraculous",
+      "title": "Miraculous do Coelho",
+      "category": "miraculous",
+      "agent": "fluff"
+    },
+    {
+      "id": "fluff.power",
+      "title": "Poder Burrow (Toca)",
+      "category": "poder",
+      "agent": "fluff"
+    },
+    {
+      "id": "fluff.holders",
+      "title": "Portadores conhecidos",
+      "category": "portadores",
+      "agent": "fluff"
+    },
+    {
+      "id": "fluff.personality",
+      "title": "Personalidade de Fluff",
+      "category": "personalidade",
+      "agent": "fluff"
+    },
+    {
+      "id": "fluff.relations",
+      "title": "Relações com outros Kwamis",
+      "category": "relacoes",
+      "agent": "fluff"
+    },
+    {
+      "id": "fluff.trivia",
+      "title": "Curiosidades de Fluff",
+      "category": "curiosidades",
+      "agent": "fluff"
+    },
+    {
+      "id": "fluff.boundaries",
+      "title": "Limites de conhecimento",
+      "category": "confiabilidade",
+      "agent": "fluff"
+    },
+    {
+      "id": "fluff.history",
+      "title": "História de Fluff",
+      "category": "historia",
+      "agent": "fluff"
+    },
+    {
+      "id": "fluff.preferences",
+      "title": "Preferências conhecidas de Fluff",
+      "category": "preferencias",
+      "agent": "fluff"
+    },
+    {
+      "id": "fluff.relationships_detailed",
+      "title": "Relações específicas de Fluff",
+      "category": "relacoes",
+      "agent": "fluff"
+    },
+    {
+      "id": "mirax.world",
+      "title": "Panorama do universo",
+      "category": "universo",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.19kwamis",
+      "title": "Os 19 Kwamis da Caixa Chinesa",
+      "category": "kwamis",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.character_network",
+      "title": "Relações principais",
+      "category": "personagens",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.magic_rules",
+      "title": "Regras gerais de poder",
+      "category": "poderes",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.continuity",
+      "title": "Continuidade e spoilers",
+      "category": "continuidade",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.season7",
+      "title": "Temporada 7 — situação em 4 de dezembro de 2026",
+      "category": "temporadas",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.season6",
+      "title": "Temporada 6 — resumo e cobertura",
+      "category": "temporadas",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.season5",
+      "title": "Temporada 5",
+      "category": "temporadas",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.fandom_vs_canon",
+      "title": "Cânone, teoria e fonte secundária",
+      "category": "confiabilidade",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.response_limits",
+      "title": "O que fazer quando faltar informação",
+      "category": "confiabilidade",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.kwami_differences",
+      "title": "Personalidades individuais dos Kwamis",
+      "category": "kwamis",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.season1_episodes",
+      "title": "Lista de episódios — temporada 1",
+      "category": "episodios",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.season2_episodes",
+      "title": "Lista de episódios — temporada 2",
+      "category": "episodios",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.season3_episodes",
+      "title": "Lista de episódios — temporada 3",
+      "category": "episodios",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.season4_episodes",
+      "title": "Lista de episódios — temporada 4",
+      "category": "episodios",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.season5_episodes",
+      "title": "Lista de episódios — temporada 5",
+      "category": "episodios",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.season6_episodes",
+      "title": "Títulos confirmados consultados — temporada 6",
+      "category": "episodios",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.season7_episodes",
+      "title": "Temporada 7 — número de episódios e estado do guia",
+      "category": "episodios",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.character.marinette",
+      "title": "Marinette Dupain-Cheng",
+      "category": "personagens",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.character.adrien",
+      "title": "Adrien Agreste",
+      "category": "personagens",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.character.alya",
+      "title": "Alya Césaire",
+      "category": "personagens",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.character.nino",
+      "title": "Nino Lahiffe",
+      "category": "personagens",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.character.luka",
+      "title": "Luka Couffaine",
+      "category": "personagens",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.character.kagami",
+      "title": "Kagami Tsurugi",
+      "category": "personagens",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.character.zoe",
+      "title": "Zoé Lee",
+      "category": "personagens",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.character.rose",
+      "title": "Rose Lavillant",
+      "category": "personagens",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.character.juleka",
+      "title": "Juleka Couffaine",
+      "category": "personagens",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.character.alix",
+      "title": "Alix Kubdel",
+      "category": "personagens",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.character.sabrina",
+      "title": "Sabrina Raincomprix",
+      "category": "personagens",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.character.kim",
+      "title": "Kim Lê Chiến",
+      "category": "personagens",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.character.ivan",
+      "title": "Ivan Bruel",
+      "category": "personagens",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.character.nathaniel",
+      "title": "Nathaniel Kurtzberg",
+      "category": "personagens",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.character.marc",
+      "title": "Marc Anciel",
+      "category": "personagens",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.character.max",
+      "title": "Max Kanté",
+      "category": "personagens",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.character.felix",
+      "title": "Félix Fathom",
+      "category": "personagens",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.character.gabriel",
+      "title": "Gabriel Agreste",
+      "category": "personagens",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.character.master_fu",
+      "title": "Mestre Wang Fu",
+      "category": "personagens",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.character.noe",
+      "title": "Noé Luxus",
+      "category": "personagens",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.product.identity",
+      "title": "MiraFriends 1.0 — escopo desta entrega",
+      "category": "produto",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.product.kwami_core",
+      "title": "Kwami Intelligence",
+      "category": "produto",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.product.kwami_questions",
+      "title": "Perguntas dos Kwamis",
+      "category": "produto",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.product.mirax_core",
+      "title": "Mirax Knowledge Core",
+      "category": "produto",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.product.local_server",
+      "title": "Servidor local da inteligência",
+      "category": "produto",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.product.offline",
+      "title": "Funcionamento sem internet",
+      "category": "produto",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.product.generation",
+      "title": "Modelo generativo opcional",
+      "category": "produto",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.product.personality",
+      "title": "Personalidades individuais",
+      "category": "produto",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.product.voice",
+      "title": "Voz do Mirax",
+      "category": "produto",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.product.no_kwami_voice",
+      "title": "Voz dos Kwamis",
+      "category": "produto",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.product.session_context",
+      "title": "Contexto e histórico",
+      "category": "produto",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.product.privacy",
+      "title": "Privacidade da consulta",
+      "category": "produto",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.product.assets",
+      "title": "Assets dos Kwamis",
+      "category": "produto",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.product.maintenance",
+      "title": "Atualização do conhecimento",
+      "category": "produto",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.product.authentication",
+      "title": "Autenticação da API",
+      "category": "produto",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.product.not_social_app",
+      "title": "Limite sobre recursos sociais",
+      "category": "produto",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.product.pwa",
+      "title": "Instalação e cache da interface",
+      "category": "produto",
+      "agent": "mirax"
+    },
+    {
+      "id": "mirax.product.question_library",
+      "title": "Perguntas do Mirax sobre o produto",
+      "category": "produto",
+      "agent": "mirax"
+    },
+    {
+      "id": "universe.premise",
+      "title": "Premissa da série",
+      "category": "universo",
+      "agent": "shared"
+    },
+    {
+      "id": "universe.miraculous",
+      "title": "O que são os Miraculous",
+      "category": "miraculous",
+      "agent": "shared"
+    },
+    {
+      "id": "universe.kwamies",
+      "title": "O que são os Kwamis",
+      "category": "kwamis",
+      "agent": "shared"
+    },
+    {
+      "id": "universe.guardian",
+      "title": "A função de guardião",
+      "category": "ordem",
+      "agent": "shared"
+    },
+    {
+      "id": "universe.transformation",
+      "title": "Transformação heroica",
+      "category": "transformacao",
+      "agent": "shared"
+    },
+    {
+      "id": "universe.akuma",
+      "title": "Akumas e akumatização",
+      "category": "poderes",
+      "agent": "shared"
+    },
+    {
+      "id": "universe.amok",
+      "title": "Amoks e Miraculous do Pavão",
+      "category": "poderes",
+      "agent": "shared"
+    },
+    {
+      "id": "universe.creation_destruction",
+      "title": "Criação e destruição",
+      "category": "conceitos",
+      "agent": "shared"
+    },
+    {
+      "id": "universe.wish",
+      "title": "O desejo supremo",
+      "category": "mitologia",
+      "agent": "shared"
+    },
+    {
+      "id": "universe.secret_identity",
+      "title": "Identidades secretas",
+      "category": "personagens",
+      "agent": "shared"
+    },
+    {
+      "id": "universe.alternate_continuities",
+      "title": "Continuidades e especiais",
+      "category": "continuidade",
+      "agent": "shared"
+    },
+    {
+      "id": "universe.uncertainty",
+      "title": "Como tratar informação incerta",
+      "category": "confiabilidade",
+      "agent": "shared"
+    }
+  ],
+  "document_count": 277
+}

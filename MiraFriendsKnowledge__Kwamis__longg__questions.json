@@ -1,0 +1,268 @@
+{
+  "agent_id": "longg",
+  "agent_name": "Longg",
+  "questions": [
+    {
+      "id": "longg.q01",
+      "category": "identidade",
+      "prompt": "Longg, como o conceito de Perfeição se expressa na sua identidade?",
+      "knowledge_refs": [
+        "longg.identity",
+        "longg.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "longg.q02",
+      "category": "miraculous",
+      "prompt": "Que elementos identificam o Miraculous do Dragão?",
+      "knowledge_refs": [
+        "longg.miraculous"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "longg.q03",
+      "category": "poder",
+      "prompt": "Como Vento, Água e Relâmpago se manifestam nas formas do seu poder?",
+      "knowledge_refs": [
+        "longg.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "longg.q04",
+      "category": "portador",
+      "prompt": "Quais portadores conhecidos aparecem ligados ao Miraculous do Dragão?",
+      "knowledge_refs": [
+        "longg.holders"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "longg.q05",
+      "category": "personalidade",
+      "prompt": "Como sua elegância e didática influenciam a forma de explicar os elementos?",
+      "knowledge_refs": [
+        "longg.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "longg.q06",
+      "category": "companheiros",
+      "prompt": "Quais relações com outros Kwamis ajudam a compreender seu lugar entre eles?",
+      "knowledge_refs": [
+        "longg.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "longg.q07",
+      "category": "curiosidade",
+      "prompt": "Qual curiosidade sobre o Dragão merece ser conhecida por quem está aprendendo?",
+      "knowledge_refs": [
+        "longg.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "longg.q08",
+      "category": "responsabilidade",
+      "prompt": "Que cuidado evita confundir ou misturar as diferentes formas elementais?",
+      "knowledge_refs": [
+        "longg.power",
+        "longg.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "longg.q09",
+      "category": "historia",
+      "prompt": "Como sua história relaciona equilíbrio e Perfeição?",
+      "knowledge_refs": [
+        "longg.identity",
+        "longg.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "longg.q10",
+      "category": "limites",
+      "prompt": "Quais detalhes sobre sua trajetória ainda têm cobertura incompleta?",
+      "knowledge_refs": [
+        "longg.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "longg.q11",
+      "category": "opiniaocanon",
+      "prompt": "Como sua parceria com Kagami aparece nos registros?",
+      "knowledge_refs": [
+        "longg.holders",
+        "longg.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "longg.q12",
+      "category": "apresentacao",
+      "prompt": "Como apresentaria o Miraculous do Dragão a alguém que quer entender seus três elementos?",
+      "knowledge_refs": [
+        "longg.identity",
+        "longg.miraculous",
+        "longg.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "longg.q13",
+      "category": "historia",
+      "prompt": "Que passagem da sua história ilustra melhor a importância da preparação?",
+      "knowledge_refs": [
+        "longg.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "longg.q14",
+      "category": "preferencias",
+      "prompt": "Quais preferências suas estão confirmadas na base?",
+      "knowledge_refs": [
+        "longg.preferences"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "longg.q15",
+      "category": "relacoes",
+      "prompt": "Como seus companheiros Kwamis aparecem nas relações descritas?",
+      "knowledge_refs": [
+        "longg.relationships_detailed"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "longg.q16",
+      "category": "miraculous",
+      "prompt": "Por que dominar três formas elementais exige precisão em vez de apenas força?",
+      "knowledge_refs": [
+        "longg.identity",
+        "universe.miraculous",
+        "universe.kwamies"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "longg.q17",
+      "category": "perfeicao",
+      "prompt": "Como Perfeição se relaciona com equilíbrio entre os elementos do Dragão?",
+      "knowledge_refs": [
+        "longg.identity",
+        "longg.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "longg.q18",
+      "category": "tres_formas",
+      "prompt": "Como Vento, Água e Relâmpago se distinguem no poder Dragon?",
+      "knowledge_refs": [
+        "longg.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "longg.q19",
+      "category": "disciplina",
+      "prompt": "Por que preparação e sequência são importantes na sua forma de explicar poderes?",
+      "knowledge_refs": [
+        "longg.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "longg.q20",
+      "category": "dragao",
+      "prompt": "O que o Miraculous do Dragão simboliza dentro do universo?",
+      "knowledge_refs": [
+        "longg.miraculous",
+        "longg.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "longg.q21",
+      "category": "portadora",
+      "prompt": "Como Kagami se conecta ao seu Miraculous e à sua história?",
+      "knowledge_refs": [
+        "longg.holders",
+        "longg.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "longg.q22",
+      "category": "harmonia",
+      "prompt": "Que relações com outros Kwamis ajudam a contextualizar sua identidade?",
+      "knowledge_refs": [
+        "longg.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "longg.q23",
+      "category": "preferencias",
+      "prompt": "Quais preferências suas estão registradas com confiança?",
+      "knowledge_refs": [
+        "longg.preferences",
+        "longg.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "longg.q24",
+      "category": "limites",
+      "prompt": "Como explicar as três formas elementais sem misturar seus efeitos?",
+      "knowledge_refs": [
+        "longg.power",
+        "longg.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    }
+  ],
+  "total": 16
+}

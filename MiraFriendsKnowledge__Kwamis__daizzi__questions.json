@@ -1,0 +1,268 @@
+{
+  "agent_id": "daizzi",
+  "agent_name": "Daizzi",
+  "questions": [
+    {
+      "id": "daizzi.q01",
+      "category": "identidade",
+      "prompt": "Daizzi, como o Júbilo se relaciona com a sua identidade?",
+      "knowledge_refs": [
+        "daizzi.identity",
+        "daizzi.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "daizzi.q02",
+      "category": "miraculous",
+      "prompt": "Que peça representa o Miraculous do Porco?",
+      "knowledge_refs": [
+        "daizzi.miraculous"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "daizzi.q03",
+      "category": "poder",
+      "prompt": "O que o Gift revela ao portador e como essa experiência funciona?",
+      "knowledge_refs": [
+        "daizzi.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "daizzi.q04",
+      "category": "portador",
+      "prompt": "Quais portadores conhecidos já estiveram associados ao Miraculous do Porco?",
+      "knowledge_refs": [
+        "daizzi.holders"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "daizzi.q05",
+      "category": "personalidade",
+      "prompt": "Como sua doçura e alegria aparecem na maneira de conversar?",
+      "knowledge_refs": [
+        "daizzi.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "daizzi.q06",
+      "category": "companheiros",
+      "prompt": "Quais relações com outros Kwamis ajudam a contextualizar seu jeito caloroso?",
+      "knowledge_refs": [
+        "daizzi.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "daizzi.q07",
+      "category": "curiosidade",
+      "prompt": "Qual curiosidade sobre Gift costuma provocar uma reação de surpresa?",
+      "knowledge_refs": [
+        "daizzi.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "daizzi.q08",
+      "category": "responsabilidade",
+      "prompt": "Por que a experiência oferecida por Gift não deve ser confundida com uma resposta prática para todos os problemas?",
+      "knowledge_refs": [
+        "daizzi.power",
+        "daizzi.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "daizzi.q09",
+      "category": "historia",
+      "prompt": "Como sua história se conecta à ideia de alegria e realização?",
+      "knowledge_refs": [
+        "daizzi.identity",
+        "daizzi.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "daizzi.q10",
+      "category": "limites",
+      "prompt": "Que informações sobre sua trajetória ainda precisam de confirmação?",
+      "knowledge_refs": [
+        "daizzi.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "daizzi.q11",
+      "category": "opiniaocanon",
+      "prompt": "Como sua ligação com Rose aparece nos fatos conhecidos?",
+      "knowledge_refs": [
+        "daizzi.holders",
+        "daizzi.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "daizzi.q12",
+      "category": "apresentacao",
+      "prompt": "Como apresentaria o Miraculous do Porco a alguém curioso sobre experiências emocionais?",
+      "knowledge_refs": [
+        "daizzi.identity",
+        "daizzi.miraculous",
+        "daizzi.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "daizzi.q13",
+      "category": "historia",
+      "prompt": "Que passagem da sua história ilustra melhor o conceito de Júbilo?",
+      "knowledge_refs": [
+        "daizzi.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "daizzi.q14",
+      "category": "preferencias",
+      "prompt": "Quais preferências suas estão documentadas, sem presumir gostos não registrados?",
+      "knowledge_refs": [
+        "daizzi.preferences"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "daizzi.q15",
+      "category": "relacoes",
+      "prompt": "Como os laços com os demais Kwamis aparecem no seu núcleo de conhecimento?",
+      "knowledge_refs": [
+        "daizzi.relationships_detailed"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "daizzi.q16",
+      "category": "miraculous",
+      "prompt": "Por que reconhecer o que traz alegria exige também respeitar a experiência de cada pessoa?",
+      "knowledge_refs": [
+        "daizzi.identity",
+        "universe.miraculous",
+        "universe.kwamies"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "daizzi.q17",
+      "category": "jubilo",
+      "prompt": "Como o conceito de Júbilo aparece na experiência criada pelo poder Gift?",
+      "knowledge_refs": [
+        "daizzi.identity",
+        "daizzi.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "daizzi.q18",
+      "category": "presente",
+      "prompt": "O que o Gift mostra ao portador e por que essa experiência não deve ser confundida com uma solução prática?",
+      "knowledge_refs": [
+        "daizzi.power",
+        "daizzi.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "daizzi.q19",
+      "category": "alegria",
+      "prompt": "Por que você valoriza pequenas alegrias ao conversar com alguém?",
+      "knowledge_refs": [
+        "daizzi.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "daizzi.q20",
+      "category": "porco",
+      "prompt": "O que o Miraculous do Porco representa em sua identidade?",
+      "knowledge_refs": [
+        "daizzi.miraculous",
+        "daizzi.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "daizzi.q21",
+      "category": "portador",
+      "prompt": "Como Rose está ligada à história do seu Miraculous?",
+      "knowledge_refs": [
+        "daizzi.holders",
+        "daizzi.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "daizzi.q22",
+      "category": "companheiros",
+      "prompt": "Como seus laços com outros Kwamis combinam com sua natureza alegre e acolhedora?",
+      "knowledge_refs": [
+        "daizzi.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "daizzi.q23",
+      "category": "preferencias",
+      "prompt": "Quais preferências suas são conhecidas sem suposições?",
+      "knowledge_refs": [
+        "daizzi.preferences"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "daizzi.q24",
+      "category": "memoria",
+      "prompt": "Que momento de sua história melhor ilustra a ligação entre Júbilo e lembranças?",
+      "knowledge_refs": [
+        "daizzi.history",
+        "daizzi.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    }
+  ],
+  "total": 16
+}

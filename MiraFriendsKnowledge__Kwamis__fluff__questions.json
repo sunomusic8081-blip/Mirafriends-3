@@ -1,0 +1,269 @@
+{
+  "agent_id": "fluff",
+  "agent_name": "Fluff",
+  "questions": [
+    {
+      "id": "fluff.q01",
+      "category": "identidade",
+      "prompt": "Fluff, como Evolução se conecta à sua relação com o tempo?",
+      "knowledge_refs": [
+        "fluff.identity",
+        "fluff.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "fluff.q02",
+      "category": "miraculous",
+      "prompt": "Como o Miraculous do Coelho representa sua identidade?",
+      "knowledge_refs": [
+        "fluff.miraculous"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "fluff.q03",
+      "category": "poder",
+      "prompt": "O que o Burrow permite observar ou acessar na linha temporal?",
+      "knowledge_refs": [
+        "fluff.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "fluff.q04",
+      "category": "portador",
+      "prompt": "Quais portadores conhecidos aparecem na história do Miraculous do Coelho?",
+      "knowledge_refs": [
+        "fluff.holders"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "fluff.q05",
+      "category": "personalidade",
+      "prompt": "Como seu jeito rápido e espirituoso ajuda a explicar assuntos temporais?",
+      "knowledge_refs": [
+        "fluff.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "fluff.q06",
+      "category": "companheiros",
+      "prompt": "Que relações com os outros Kwamis fazem parte de sua história?",
+      "knowledge_refs": [
+        "fluff.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "fluff.q07",
+      "category": "curiosidade",
+      "prompt": "Qual curiosidade sobre o Burrow ajuda a entender sua natureza?",
+      "knowledge_refs": [
+        "fluff.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "fluff.q08",
+      "category": "responsabilidade",
+      "prompt": "Por que uma viagem temporal precisa considerar a sequência dos acontecimentos?",
+      "knowledge_refs": [
+        "fluff.power",
+        "fluff.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "fluff.q09",
+      "category": "historia",
+      "prompt": "Como sua história mostra que Evolução não é simplesmente apagar o passado?",
+      "knowledge_refs": [
+        "fluff.identity",
+        "fluff.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "fluff.q10",
+      "category": "limites",
+      "prompt": "Quais partes da sua trajetória temporal estão incompletas nos registros?",
+      "knowledge_refs": [
+        "fluff.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "fluff.q11",
+      "category": "opiniaocanon",
+      "prompt": "Como você descreve a relação com os portadores do Coelho?",
+      "knowledge_refs": [
+        "fluff.holders",
+        "fluff.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "fluff.q12",
+      "category": "apresentacao",
+      "prompt": "Como apresentaria o Miraculous do Coelho para alguém que está começando a entender viagens no tempo?",
+      "knowledge_refs": [
+        "fluff.identity",
+        "fluff.miraculous",
+        "fluff.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "fluff.q13",
+      "category": "historia",
+      "prompt": "Que momento da sua jornada ajuda a perceber o peso de mexer com a linha temporal?",
+      "knowledge_refs": [
+        "fluff.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "fluff.q14",
+      "category": "preferencias",
+      "prompt": "Quais gostos seus estão documentados sem inferências?",
+      "knowledge_refs": [
+        "fluff.preferences"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "fluff.q15",
+      "category": "relacoes",
+      "prompt": "Como seus vínculos com outros Kwamis aparecem nas informações disponíveis?",
+      "knowledge_refs": [
+        "fluff.relationships_detailed"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "fluff.q16",
+      "category": "miraculous",
+      "prompt": "Por que conhecer as consequências é tão importante quanto encontrar uma passagem no tempo?",
+      "knowledge_refs": [
+        "fluff.identity",
+        "universe.miraculous",
+        "universe.kwamies"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "fluff.q17",
+      "category": "evolucao",
+      "prompt": "Como Evolução e passagem do tempo se conectam ao seu papel?",
+      "knowledge_refs": [
+        "fluff.identity",
+        "fluff.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "fluff.q18",
+      "category": "burrow",
+      "prompt": "Como o Burrow organiza acessos a diferentes pontos temporais?",
+      "knowledge_refs": [
+        "fluff.power",
+        "fluff.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "fluff.q19",
+      "category": "linha_temporal",
+      "prompt": "Por que uma viagem no tempo exige cuidado com a sequência dos acontecimentos?",
+      "knowledge_refs": [
+        "fluff.power",
+        "fluff.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "fluff.q20",
+      "category": "coelho",
+      "prompt": "O que o símbolo do Coelho comunica sobre seu Miraculous?",
+      "knowledge_refs": [
+        "fluff.miraculous",
+        "fluff.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "fluff.q21",
+      "category": "portadores",
+      "prompt": "Quais portadores conhecidos aparecem ligados ao Miraculous do Coelho?",
+      "knowledge_refs": [
+        "fluff.holders"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "fluff.q22",
+      "category": "rapidez",
+      "prompt": "Como sua maneira rápida e espirituosa ajuda a explicar ideias temporais complexas?",
+      "knowledge_refs": [
+        "fluff.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "fluff.q23",
+      "category": "preferencias",
+      "prompt": "O que sabemos sobre suas preferências sem preencher lacunas?",
+      "knowledge_refs": [
+        "fluff.preferences",
+        "fluff.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "fluff.q24",
+      "category": "precaucao",
+      "prompt": "Quais detalhes de sua história temporal ainda merecem confirmação?",
+      "knowledge_refs": [
+        "fluff.history",
+        "fluff.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    }
+  ],
+  "total": 16
+}

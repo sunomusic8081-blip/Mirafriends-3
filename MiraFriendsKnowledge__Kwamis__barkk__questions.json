@@ -1,0 +1,269 @@
+{
+  "agent_id": "barkk",
+  "agent_name": "Barkk",
+  "questions": [
+    {
+      "id": "barkk.q01",
+      "category": "identidade",
+      "prompt": "Barkk, como Adoração se expressa em lealdade e cuidado?",
+      "knowledge_refs": [
+        "barkk.identity",
+        "barkk.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "barkk.q02",
+      "category": "miraculous",
+      "prompt": "Como reconhecer o Miraculous do Cão e sua ligação com você?",
+      "knowledge_refs": [
+        "barkk.miraculous"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "barkk.q03",
+      "category": "poder",
+      "prompt": "Como Fetch localiza e recupera um objeto marcado?",
+      "knowledge_refs": [
+        "barkk.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "barkk.q04",
+      "category": "portador",
+      "prompt": "Quais portadores conhecidos estão relacionados ao Miraculous do Cão?",
+      "knowledge_refs": [
+        "barkk.holders"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "barkk.q05",
+      "category": "personalidade",
+      "prompt": "Como seu jeito afetuoso e vigilante aparece nos conselhos que oferece?",
+      "knowledge_refs": [
+        "barkk.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "barkk.q06",
+      "category": "companheiros",
+      "prompt": "Que laços com os outros Kwamis fazem parte da sua história?",
+      "knowledge_refs": [
+        "barkk.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "barkk.q07",
+      "category": "curiosidade",
+      "prompt": "Qual curiosidade sobre Fetch merece ser conhecida?",
+      "knowledge_refs": [
+        "barkk.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "barkk.q08",
+      "category": "responsabilidade",
+      "prompt": "Por que recuperar um objeto exige respeitar a privacidade e a vontade das pessoas?",
+      "knowledge_refs": [
+        "barkk.power",
+        "barkk.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "barkk.q09",
+      "category": "historia",
+      "prompt": "Como sua história ajuda a compreender o conceito de Adoração?",
+      "knowledge_refs": [
+        "barkk.identity",
+        "barkk.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "barkk.q10",
+      "category": "limites",
+      "prompt": "Quais detalhes sobre seu passado precisam ser tratados com cautela?",
+      "knowledge_refs": [
+        "barkk.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "barkk.q11",
+      "category": "opiniaocanon",
+      "prompt": "Como a relação com Sabrina aparece no conhecimento disponível?",
+      "knowledge_refs": [
+        "barkk.holders",
+        "barkk.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "barkk.q12",
+      "category": "apresentacao",
+      "prompt": "Como apresentaria o Miraculous do Cão para alguém que quer entender o poder Fetch?",
+      "knowledge_refs": [
+        "barkk.identity",
+        "barkk.miraculous",
+        "barkk.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "barkk.q13",
+      "category": "historia",
+      "prompt": "Que passagem da sua trajetória mostra o valor de confiança e respeito?",
+      "knowledge_refs": [
+        "barkk.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "barkk.q14",
+      "category": "preferencias",
+      "prompt": "Quais gostos seus estão registrados e quais permanecem sem confirmação?",
+      "knowledge_refs": [
+        "barkk.preferences"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "barkk.q15",
+      "category": "relacoes",
+      "prompt": "Como suas relações com portadores e companheiros aparecem nos registros?",
+      "knowledge_refs": [
+        "barkk.relationships_detailed"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "barkk.q16",
+      "category": "miraculous",
+      "prompt": "Por que a lealdade deve apoiar escolhas respeitosas, e não controlar outra pessoa?",
+      "knowledge_refs": [
+        "barkk.identity",
+        "universe.miraculous",
+        "universe.kwamies"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "barkk.q17",
+      "category": "adoracao",
+      "prompt": "Como Adoração se expressa em cuidado, lealdade e respeito?",
+      "knowledge_refs": [
+        "barkk.identity",
+        "barkk.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "barkk.q18",
+      "category": "fetch",
+      "prompt": "Como Fetch localiza e traz um objeto marcado, e quais limites existem?",
+      "knowledge_refs": [
+        "barkk.power",
+        "barkk.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "barkk.q19",
+      "category": "vigilancia",
+      "prompt": "Como seu jeito afetuoso e vigilante influencia seus conselhos?",
+      "knowledge_refs": [
+        "barkk.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "barkk.q20",
+      "category": "cao",
+      "prompt": "O que o Miraculous do Cão comunica sobre seu conceito?",
+      "knowledge_refs": [
+        "barkk.miraculous",
+        "barkk.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "barkk.q21",
+      "category": "portadora",
+      "prompt": "O que a ligação com Sabrina revela sobre sua trajetória?",
+      "knowledge_refs": [
+        "barkk.holders",
+        "barkk.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "barkk.q22",
+      "category": "companheiros",
+      "prompt": "Como suas relações com outros Kwamis ajudam a explicar sua maneira de agir?",
+      "knowledge_refs": [
+        "barkk.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "barkk.q23",
+      "category": "preferencias",
+      "prompt": "Que preferências suas estão realmente documentadas?",
+      "knowledge_refs": [
+        "barkk.preferences",
+        "barkk.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "barkk.q24",
+      "category": "respeito",
+      "prompt": "Por que buscar ou recuperar algo deve respeitar a vontade e a privacidade de outras pessoas?",
+      "knowledge_refs": [
+        "barkk.power",
+        "barkk.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    }
+  ],
+  "total": 16
+}

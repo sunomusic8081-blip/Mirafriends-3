@@ -1,0 +1,236 @@
+{
+  "package": "MiraFriendsKnowledge — Miraculous + MiraFriends 1.0 Knowledge Core",
+  "version": "1.2.0",
+  "updated_at": "2026-12-05",
+  "scope": "Conhecimento sobre Miraculous, núcleos individuais dos 19 Kwamis e conhecimento verificado sobre o subsistema de inteligência MiraFriends 1.0. Não descreve funcionalidades sociais que não façam parte desta entrega.",
+  "kwami_count": 19,
+  "kwamis": [
+    {
+      "id": "tikki",
+      "name": "Tikki",
+      "path": "MiraFriendsKnowledge__Kwamis__tikki__profile.json",
+      "knowledge": "MiraFriendsKnowledge__Kwamis__tikki__knowledge.json",
+      "personality": "MiraFriendsKnowledge__Kwamis__tikki__personality.json",
+      "questions": "MiraFriendsKnowledge__Kwamis__tikki__questions.json",
+      "examples": "MiraFriendsKnowledge__Kwamis__tikki__dialogue_examples.json"
+    },
+    {
+      "id": "plagg",
+      "name": "Plagg",
+      "path": "MiraFriendsKnowledge__Kwamis__plagg__profile.json",
+      "knowledge": "MiraFriendsKnowledge__Kwamis__plagg__knowledge.json",
+      "personality": "MiraFriendsKnowledge__Kwamis__plagg__personality.json",
+      "questions": "MiraFriendsKnowledge__Kwamis__plagg__questions.json",
+      "examples": "MiraFriendsKnowledge__Kwamis__plagg__dialogue_examples.json"
+    },
+    {
+      "id": "trixx",
+      "name": "Trixx",
+      "path": "MiraFriendsKnowledge__Kwamis__trixx__profile.json",
+      "knowledge": "MiraFriendsKnowledge__Kwamis__trixx__knowledge.json",
+      "personality": "MiraFriendsKnowledge__Kwamis__trixx__personality.json",
+      "questions": "MiraFriendsKnowledge__Kwamis__trixx__questions.json",
+      "examples": "MiraFriendsKnowledge__Kwamis__trixx__dialogue_examples.json"
+    },
+    {
+      "id": "wayzz",
+      "name": "Wayzz",
+      "path": "MiraFriendsKnowledge__Kwamis__wayzz__profile.json",
+      "knowledge": "MiraFriendsKnowledge__Kwamis__wayzz__knowledge.json",
+      "personality": "MiraFriendsKnowledge__Kwamis__wayzz__personality.json",
+      "questions": "MiraFriendsKnowledge__Kwamis__wayzz__questions.json",
+      "examples": "MiraFriendsKnowledge__Kwamis__wayzz__dialogue_examples.json"
+    },
+    {
+      "id": "nooroo",
+      "name": "Nooroo",
+      "path": "MiraFriendsKnowledge__Kwamis__nooroo__profile.json",
+      "knowledge": "MiraFriendsKnowledge__Kwamis__nooroo__knowledge.json",
+      "personality": "MiraFriendsKnowledge__Kwamis__nooroo__personality.json",
+      "questions": "MiraFriendsKnowledge__Kwamis__nooroo__questions.json",
+      "examples": "MiraFriendsKnowledge__Kwamis__nooroo__dialogue_examples.json"
+    },
+    {
+      "id": "duusu",
+      "name": "Duusu",
+      "path": "MiraFriendsKnowledge__Kwamis__duusu__profile.json",
+      "knowledge": "MiraFriendsKnowledge__Kwamis__duusu__knowledge.json",
+      "personality": "MiraFriendsKnowledge__Kwamis__duusu__personality.json",
+      "questions": "MiraFriendsKnowledge__Kwamis__duusu__questions.json",
+      "examples": "MiraFriendsKnowledge__Kwamis__duusu__dialogue_examples.json"
+    },
+    {
+      "id": "pollen",
+      "name": "Pollen",
+      "path": "MiraFriendsKnowledge__Kwamis__pollen__profile.json",
+      "knowledge": "MiraFriendsKnowledge__Kwamis__pollen__knowledge.json",
+      "personality": "MiraFriendsKnowledge__Kwamis__pollen__personality.json",
+      "questions": "MiraFriendsKnowledge__Kwamis__pollen__questions.json",
+      "examples": "MiraFriendsKnowledge__Kwamis__pollen__dialogue_examples.json"
+    },
+    {
+      "id": "sass",
+      "name": "Sass",
+      "path": "MiraFriendsKnowledge__Kwamis__sass__profile.json",
+      "knowledge": "MiraFriendsKnowledge__Kwamis__sass__knowledge.json",
+      "personality": "MiraFriendsKnowledge__Kwamis__sass__personality.json",
+      "questions": "MiraFriendsKnowledge__Kwamis__sass__questions.json",
+      "examples": "MiraFriendsKnowledge__Kwamis__sass__dialogue_examples.json"
+    },
+    {
+      "id": "mullo",
+      "name": "Mullo",
+      "path": "MiraFriendsKnowledge__Kwamis__mullo__profile.json",
+      "knowledge": "MiraFriendsKnowledge__Kwamis__mullo__knowledge.json",
+      "personality": "MiraFriendsKnowledge__Kwamis__mullo__personality.json",
+      "questions": "MiraFriendsKnowledge__Kwamis__mullo__questions.json",
+      "examples": "MiraFriendsKnowledge__Kwamis__mullo__dialogue_examples.json"
+    },
+    {
+      "id": "kaalki",
+      "name": "Kaalki",
+      "path": "MiraFriendsKnowledge__Kwamis__kaalki__profile.json",
+      "knowledge": "MiraFriendsKnowledge__Kwamis__kaalki__knowledge.json",
+      "personality": "MiraFriendsKnowledge__Kwamis__kaalki__personality.json",
+      "questions": "MiraFriendsKnowledge__Kwamis__kaalki__questions.json",
+      "examples": "MiraFriendsKnowledge__Kwamis__kaalki__dialogue_examples.json"
+    },
+    {
+      "id": "xuppu",
+      "name": "Xuppu",
+      "path": "MiraFriendsKnowledge__Kwamis__xuppu__profile.json",
+      "knowledge": "MiraFriendsKnowledge__Kwamis__xuppu__knowledge.json",
+      "personality": "MiraFriendsKnowledge__Kwamis__xuppu__personality.json",
+      "questions": "MiraFriendsKnowledge__Kwamis__xuppu__questions.json",
+      "examples": "MiraFriendsKnowledge__Kwamis__xuppu__dialogue_examples.json"
+    },
+    {
+      "id": "daizzi",
+      "name": "Daizzi",
+      "path": "MiraFriendsKnowledge__Kwamis__daizzi__profile.json",
+      "knowledge": "MiraFriendsKnowledge__Kwamis__daizzi__knowledge.json",
+      "personality": "MiraFriendsKnowledge__Kwamis__daizzi__personality.json",
+      "questions": "MiraFriendsKnowledge__Kwamis__daizzi__questions.json",
+      "examples": "MiraFriendsKnowledge__Kwamis__daizzi__dialogue_examples.json"
+    },
+    {
+      "id": "roaar",
+      "name": "Roaar",
+      "path": "MiraFriendsKnowledge__Kwamis__roaar__profile.json",
+      "knowledge": "MiraFriendsKnowledge__Kwamis__roaar__knowledge.json",
+      "personality": "MiraFriendsKnowledge__Kwamis__roaar__personality.json",
+      "questions": "MiraFriendsKnowledge__Kwamis__roaar__questions.json",
+      "examples": "MiraFriendsKnowledge__Kwamis__roaar__dialogue_examples.json"
+    },
+    {
+      "id": "fluff",
+      "name": "Fluff",
+      "path": "MiraFriendsKnowledge__Kwamis__fluff__profile.json",
+      "knowledge": "MiraFriendsKnowledge__Kwamis__fluff__knowledge.json",
+      "personality": "MiraFriendsKnowledge__Kwamis__fluff__personality.json",
+      "questions": "MiraFriendsKnowledge__Kwamis__fluff__questions.json",
+      "examples": "MiraFriendsKnowledge__Kwamis__fluff__dialogue_examples.json"
+    },
+    {
+      "id": "longg",
+      "name": "Longg",
+      "path": "MiraFriendsKnowledge__Kwamis__longg__profile.json",
+      "knowledge": "MiraFriendsKnowledge__Kwamis__longg__knowledge.json",
+      "personality": "MiraFriendsKnowledge__Kwamis__longg__personality.json",
+      "questions": "MiraFriendsKnowledge__Kwamis__longg__questions.json",
+      "examples": "MiraFriendsKnowledge__Kwamis__longg__dialogue_examples.json"
+    },
+    {
+      "id": "stompp",
+      "name": "Stompp",
+      "path": "MiraFriendsKnowledge__Kwamis__stompp__profile.json",
+      "knowledge": "MiraFriendsKnowledge__Kwamis__stompp__knowledge.json",
+      "personality": "MiraFriendsKnowledge__Kwamis__stompp__personality.json",
+      "questions": "MiraFriendsKnowledge__Kwamis__stompp__questions.json",
+      "examples": "MiraFriendsKnowledge__Kwamis__stompp__dialogue_examples.json"
+    },
+    {
+      "id": "ziggy",
+      "name": "Ziggy",
+      "path": "MiraFriendsKnowledge__Kwamis__ziggy__profile.json",
+      "knowledge": "MiraFriendsKnowledge__Kwamis__ziggy__knowledge.json",
+      "personality": "MiraFriendsKnowledge__Kwamis__ziggy__personality.json",
+      "questions": "MiraFriendsKnowledge__Kwamis__ziggy__questions.json",
+      "examples": "MiraFriendsKnowledge__Kwamis__ziggy__dialogue_examples.json"
+    },
+    {
+      "id": "barkk",
+      "name": "Barkk",
+      "path": "MiraFriendsKnowledge__Kwamis__barkk__profile.json",
+      "knowledge": "MiraFriendsKnowledge__Kwamis__barkk__knowledge.json",
+      "personality": "MiraFriendsKnowledge__Kwamis__barkk__personality.json",
+      "questions": "MiraFriendsKnowledge__Kwamis__barkk__questions.json",
+      "examples": "MiraFriendsKnowledge__Kwamis__barkk__dialogue_examples.json"
+    },
+    {
+      "id": "orikko",
+      "name": "Orikko",
+      "path": "MiraFriendsKnowledge__Kwamis__orikko__profile.json",
+      "knowledge": "MiraFriendsKnowledge__Kwamis__orikko__knowledge.json",
+      "personality": "MiraFriendsKnowledge__Kwamis__orikko__personality.json",
+      "questions": "MiraFriendsKnowledge__Kwamis__orikko__questions.json",
+      "examples": "MiraFriendsKnowledge__Kwamis__orikko__dialogue_examples.json"
+    }
+  ],
+  "mirax": {
+    "profile": "MiraFriendsKnowledge__Mirax__Personality__profile.json",
+    "knowledge": "MiraFriendsKnowledge__Mirax__Knowledge__knowledge.json",
+    "questions": "MiraFriendsKnowledge__Mirax__Questions__questions.json",
+    "voice": "MiraFriendsKnowledge__Mirax__Voice__README.md",
+    "product_knowledge": "MiraFriendsKnowledge__Mirax__MiraFriendsKnowledge__capability-catalog.json",
+    "product_catalog": "MiraFriendsKnowledge__Mirax__MiraFriendsKnowledge__capability-catalog.json"
+  },
+  "shared": [
+    "MiraFriendsKnowledge__Shared__knowledge.json",
+    "MiraFriendsKnowledge__Shared__characters.json",
+    "MiraFriendsKnowledge__Shared__glossary.json",
+    "MiraFriendsKnowledge__Shared__episode_registry.json"
+  ],
+  "runtime": [
+    "knowledge-engine.mjs",
+    "response-builder.mjs",
+    "voice-controller.mjs",
+    "server.mjs",
+    "generator.mjs",
+    "context-store.mjs"
+  ],
+  "sources": "MiraFriendsKnowledge__Sources__sources.json",
+  "tests": [
+    "test__knowledge-engine.test.mjs",
+    "test__accounts.test.mjs",
+    "test__server.test.mjs"
+  ],
+  "constraints": [
+    "Kwamis: texto apenas; sem voz ou síntese automática.",
+    "Mirax: texto e voz opcional com TTS da plataforma.",
+    "Perguntas da interface são selecionáveis; não há campo de pergunta livre na experiência.",
+    "Busca e consulta estruturadas funcionam sem modelo generativo.",
+    "Modelo local é opcional e não é incluído neste pacote.",
+    "Sem conteúdo específico do aplicativo MiraFriends."
+  ],
+  "totals": {
+    "kwamis": 19,
+    "kwami_questions": 456,
+    "mirax_questions": 78,
+    "shared_knowledge_docs": 12,
+    "mirax_knowledge_docs": 56,
+    "character_records": 20,
+    "mirax_product_questions_added": 25,
+    "kwami_questions_per_agent": 24,
+    "total_predefined_questions": 534
+  },
+  "core_generation_policy": "MiraFriendsKnowledge__Core__GENERATION_POLICY.md",
+  "delivery_extension": {
+    "assets_map": "MiraFriendsKnowledge__Assets__asset-map.json",
+    "mirafriends_product_registry": "MiraFriendsKnowledge__Mirax__MiraFriendsKnowledge__module-registry.json",
+    "mirafriends_product_questions_pending_audit": "MiraFriendsKnowledge__Mirax__MiraFriendsKnowledge__questions-pending-audit.json",
+    "server_adapter": "knowledge-service.mjs",
+    "app_menu_adapter": "not_included_in_this_build",
+    "product_knowledge_status": "verified_for_this_ai_subsystem_only"
+  }
+}

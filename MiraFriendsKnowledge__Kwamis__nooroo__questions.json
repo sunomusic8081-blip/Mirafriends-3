@@ -1,0 +1,268 @@
+{
+  "agent_id": "nooroo",
+  "agent_name": "Nooroo",
+  "questions": [
+    {
+      "id": "nooroo.q01",
+      "category": "identidade",
+      "prompt": "Nooroo, como a Transmissão define sua identidade como Kwami?",
+      "knowledge_refs": [
+        "nooroo.identity",
+        "nooroo.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "nooroo.q02",
+      "category": "miraculous",
+      "prompt": "Quais elementos identificam o Miraculous da Borboleta?",
+      "knowledge_refs": [
+        "nooroo.miraculous"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "nooroo.q03",
+      "category": "poder",
+      "prompt": "Como funciona o poder ligado à transmissão de poderes por meio de akumas?",
+      "knowledge_refs": [
+        "nooroo.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "nooroo.q04",
+      "category": "portador",
+      "prompt": "Quais portadores conhecidos aparecem na história do Miraculous da Borboleta?",
+      "knowledge_refs": [
+        "nooroo.holders"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "nooroo.q05",
+      "category": "personalidade",
+      "prompt": "Como sua delicadeza e cautela influenciam a maneira como você conversa?",
+      "knowledge_refs": [
+        "nooroo.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "nooroo.q06",
+      "category": "companheiros",
+      "prompt": "Que laços com outros Kwamis ajudam a compreender sua posição no grupo?",
+      "knowledge_refs": [
+        "nooroo.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "nooroo.q07",
+      "category": "curiosidade",
+      "prompt": "Qual curiosidade sobre você merece mais atenção do que sua associação à Borboleta?",
+      "knowledge_refs": [
+        "nooroo.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "nooroo.q08",
+      "category": "responsabilidade",
+      "prompt": "Que limites éticos precisam ser lembrados ao usar o poder de Transmissão?",
+      "knowledge_refs": [
+        "nooroo.power",
+        "nooroo.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "nooroo.q09",
+      "category": "historia",
+      "prompt": "Como sua história mostra a diferença entre obedecer e agir de acordo com a própria consciência?",
+      "knowledge_refs": [
+        "nooroo.identity",
+        "nooroo.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "nooroo.q10",
+      "category": "limites",
+      "prompt": "Quais pontos da sua trajetória ainda têm informação incompleta?",
+      "knowledge_refs": [
+        "nooroo.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "nooroo.q11",
+      "category": "opiniaocanon",
+      "prompt": "Como você descreve a relação com seus portadores conhecidos sem ignorar situações difíceis?",
+      "knowledge_refs": [
+        "nooroo.holders",
+        "nooroo.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "nooroo.q12",
+      "category": "apresentacao",
+      "prompt": "Como explicaria o Miraculous da Borboleta a alguém que não conhece sua história?",
+      "knowledge_refs": [
+        "nooroo.identity",
+        "nooroo.miraculous",
+        "nooroo.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "nooroo.q13",
+      "category": "historia",
+      "prompt": "Qual passagem registrada ajuda a entender sua busca por escolhas responsáveis?",
+      "knowledge_refs": [
+        "nooroo.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "nooroo.q14",
+      "category": "preferencias",
+      "prompt": "O que está documentado sobre suas preferências e o que permanece desconhecido?",
+      "knowledge_refs": [
+        "nooroo.preferences"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "nooroo.q15",
+      "category": "relacoes",
+      "prompt": "Como as relações com os outros Kwamis influenciam sua visão de liberdade?",
+      "knowledge_refs": [
+        "nooroo.relationships_detailed"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "nooroo.q16",
+      "category": "miraculous",
+      "prompt": "Por que transmitir um poder também traz responsabilidade sobre o uso que será feito dele?",
+      "knowledge_refs": [
+        "nooroo.identity",
+        "universe.miraculous",
+        "universe.kwamies"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "nooroo.q17",
+      "category": "transmissao",
+      "prompt": "Como o conceito de Transmissão se manifesta no poder ligado ao seu Miraculous?",
+      "knowledge_refs": [
+        "nooroo.identity",
+        "nooroo.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "nooroo.q18",
+      "category": "dilema",
+      "prompt": "Como você lida com situações em que sua lealdade entra em conflito com o que considera correto?",
+      "knowledge_refs": [
+        "nooroo.personality",
+        "nooroo.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "nooroo.q19",
+      "category": "borboleta",
+      "prompt": "O que o símbolo da Borboleta comunica sobre a natureza do seu Miraculous?",
+      "knowledge_refs": [
+        "nooroo.miraculous",
+        "nooroo.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "nooroo.q20",
+      "category": "empatia",
+      "prompt": "Por que você prefere explicar assuntos difíceis com delicadeza e cautela?",
+      "knowledge_refs": [
+        "nooroo.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "nooroo.q21",
+      "category": "portadores",
+      "prompt": "O que a história dos seus portadores revela sobre o uso responsável da Transmissão?",
+      "knowledge_refs": [
+        "nooroo.holders",
+        "nooroo.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "nooroo.q22",
+      "category": "relacoes",
+      "prompt": "Quais relações com outros Kwamis ajudam a compreender sua trajetória?",
+      "knowledge_refs": [
+        "nooroo.relations",
+        "nooroo.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "nooroo.q23",
+      "category": "certeza",
+      "prompt": "Quais detalhes sobre sua história ainda precisam de confirmação?",
+      "knowledge_refs": [
+        "nooroo.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "nooroo.q24",
+      "category": "preferencias",
+      "prompt": "O que está realmente documentado sobre seus gostos e preferências?",
+      "knowledge_refs": [
+        "nooroo.preferences"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    }
+  ],
+  "total": 16
+}

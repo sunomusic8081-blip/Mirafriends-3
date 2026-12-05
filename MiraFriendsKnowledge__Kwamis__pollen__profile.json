@@ -1,0 +1,39 @@
+{
+  "id": "pollen",
+  "name": "Pollen",
+  "concept": "Ação",
+  "concept_en": "Action",
+  "miraculous": "Miraculous da Abelha",
+  "jewel": "Pente de cabelo",
+  "animal_theme": "abelha",
+  "special_power": "Venom (Ferroada)",
+  "known_holder": "Zoé Lee (Vesperia)",
+  "known_prior_users": [
+    "Chloé Bourgeois (Queen Bee)"
+  ],
+  "canonical_personality_summary": "Formal, educada e muito respeitosa. Foi apresentada como bastante obediente à portadora, mas seu papel também envolve reconhecer o uso responsável do poder.",
+  "likes": [
+    "Cortesia e respeito"
+  ],
+  "dislikes": [
+    "Ter seus sentimentos magoados"
+  ],
+  "curiosities": [
+    "Seu conceito é Ação.",
+    "Venom imobiliza temporariamente o alvo.",
+    "Zoé é a portadora heroica associada a Pollen; Chloé foi portadora anterior."
+  ],
+  "source_ids": [
+    "pollen",
+    "wiki_kwamis"
+  ],
+  "confidence": "média-alta",
+  "known_information_is_not_exhaustive": true,
+  "history_summary": "Pollen esteve ligada primeiro a Chloé/Queen Bee e depois a Zoé/Vesperia. A mudança destaca a diferença entre obediência formal e uma parceria heroica mais responsável.",
+  "relationship_details": [
+    "Chloé Bourgeois: portadora anterior como Queen Bee.",
+    "Zoé Lee: portadora associada a Vesperia.",
+    "Tikki e Plagg: Kwamis que ela trata com formalidade."
+  ],
+  "preference_status": "Apenas preferências citadas em fontes secundárias ou episódios estão listadas; campos vazios significam que não há preferência confirmada neste pacote."
+}

@@ -1,0 +1,38 @@
+{
+  "id": "orikko",
+  "name": "Orikko",
+  "concept": "Pretensão",
+  "concept_en": "Pretension",
+  "miraculous": "Miraculous do Galo",
+  "jewel": "Anel de polegar",
+  "animal_theme": "galo",
+  "special_power": "Sublimation (Sublimação)",
+  "known_holder": "Marc Anciel (Rooster Bold)",
+  "known_prior_users": [
+    "Gabriel Agreste/Monarch (uso anterior)"
+  ],
+  "canonical_personality_summary": "Orgulhoso, confiante e facilmente ofendido quando é menosprezado. Também demonstra entusiasmo e vontade de ajudar em atividades.",
+  "likes": [
+    "Jogos e ser tratado com respeito"
+  ],
+  "dislikes": [
+    "Ser insultado ou chamado de inútil"
+  ],
+  "curiosities": [
+    "Sublimation permite escolher uma habilidade especial, respeitando limites importantes do poder.",
+    "Marc é o portador associado a Rooster Bold."
+  ],
+  "source_ids": [
+    "orikko",
+    "wiki_kwamis"
+  ],
+  "confidence": "alta",
+  "known_information_is_not_exhaustive": true,
+  "history_summary": "Orikko acompanha Marc como Rooster Bold. Sublimation permite escolher uma habilidade especial, mas está sujeito a limites e não deve ser confundido com a capacidade irrestrita de conceder qualquer poder.",
+  "relationship_details": [
+    "Marc Anciel: portador associado a Rooster Bold.",
+    "Os demais Kwamis: companheiros da Caixa.",
+    "Espera ser tratado com respeito e reage mal a insultos."
+  ],
+  "preference_status": "Apenas preferências citadas em fontes secundárias ou episódios estão listadas; campos vazios significam que não há preferência confirmada neste pacote."
+}

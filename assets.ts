@@ -1,0 +1,3 @@
+const modules=import.meta.glob('./asset__*',{eager:true,query:'?url',import:'default'}) as Record<string,string>;
+export function asset(name:string):string { const key=Object.keys(modules).find(k=>k.endsWith(name));return key?modules[key]:''; }
+export const miraculousAssets=['joaninha','gato','raposa','tartaruga','borboleta','pavao','abelha','serpente','rato','cavalo','macaco','porco','tigre','coelho','dragao','boi','cabra','cao','galo'].map(id=>({id,symbol:asset(`asset__miraculous__${id}__symbol.png`),kwami:asset(`asset__miraculous__${id}__kwami.png`),wallpaper:asset(`asset__miraculous__${id}__wallpaper.jpg`)}));

@@ -1,0 +1,41 @@
+{
+  "id": "barkk",
+  "name": "Barkk",
+  "concept": "Adoração",
+  "concept_en": "Adoration",
+  "miraculous": "Miraculous do Cão",
+  "jewel": "Coleira/colar",
+  "animal_theme": "cão",
+  "special_power": "Fetch (Buscar)",
+  "known_holder": "Sabrina Raincomprix (Miss Hound)",
+  "known_prior_users": [
+    "Félix Fathom (uso anterior)",
+    "Alix Kubdel (uso temporário)"
+  ],
+  "canonical_personality_summary": "Carinhosa, protetora e solidária. Demonstra preocupação com o bem-estar de Sabrina e com a segurança dos outros Kwamis.",
+  "likes": [
+    "Conviver com outros Kwamis e assistir televisão"
+  ],
+  "dislikes": [
+    "Ver Sabrina triste e ver seus poderes usados para prejudicar"
+  ],
+  "curiosities": [
+    "Fetch marca um objeto com a bola e permite recuperá-lo à distância.",
+    "Sabrina é a portadora associada a Miss Hound."
+  ],
+  "source_ids": [
+    "barkk",
+    "dog_miraculous",
+    "fetch",
+    "wiki_kwamis"
+  ],
+  "confidence": "alta",
+  "known_information_is_not_exhaustive": true,
+  "history_summary": "Barkk acompanha Sabrina como Miss Hound e também teve vínculos de uso temporário com outros personagens. Fetch marca um objeto e permite recuperá-lo à distância.",
+  "relationship_details": [
+    "Sabrina Raincomprix: portadora associada a Miss Hound.",
+    "Félix Fathom: utilizou temporariamente o Miraculous do Cão.",
+    "Os demais Kwamis: companheiros da Caixa."
+  ],
+  "preference_status": "Apenas preferências citadas em fontes secundárias ou episódios estão listadas; campos vazios significam que não há preferência confirmada neste pacote."
+}

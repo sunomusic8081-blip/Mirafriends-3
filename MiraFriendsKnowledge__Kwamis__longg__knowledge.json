@@ -1,0 +1,131 @@
+[
+  {
+    "id": "longg.identity",
+    "title": "Identidade de Longg",
+    "category": "identidade",
+    "content": "Longg é o Kwami do conceito de Perfeição e está ligado ao Miraculous do Dragão.",
+    "confidence": "média-alta",
+    "evidence": "canon_summary",
+    "sources": [
+      "longg",
+      "wiki_kwamis"
+    ]
+  },
+  {
+    "id": "longg.miraculous",
+    "title": "Miraculous do Dragão",
+    "category": "miraculous",
+    "content": "O Miraculous do Dragão é associado a Longg. A joia é descrita como Gargantilha e tem tema de dragão.",
+    "confidence": "média-alta",
+    "evidence": "canon_summary",
+    "sources": [
+      "longg",
+      "wiki_kwamis"
+    ]
+  },
+  {
+    "id": "longg.power",
+    "title": "Poder Dragon (Dragão: Vento, Água e Relâmpago)",
+    "category": "poder",
+    "content": "O poder especial é Dragon (Dragão: Vento, Água e Relâmpago). Ele está ligado ao conceito de Perfeição. Consulte a descrição e as limitações específicas antes de interpretar usos excepcionais.",
+    "confidence": "média-alta",
+    "evidence": "canon_summary",
+    "sources": [
+      "longg",
+      "wiki_kwamis"
+    ]
+  },
+  {
+    "id": "longg.holders",
+    "title": "Portadores conhecidos",
+    "category": "portadores",
+    "content": "Portador(a) heroico(a) associado(a): Kagami Tsurugi (Ryuko). Outros usos/portadores registrados: Marinette Dupain-Cheng (uso temporário). A lista não deve ser tratada como histórico absolutamente completo.",
+    "confidence": "média-alta",
+    "evidence": "canon_summary",
+    "sources": [
+      "longg",
+      "wiki_kwamis"
+    ]
+  },
+  {
+    "id": "longg.personality",
+    "title": "Personalidade de Longg",
+    "category": "personalidade",
+    "content": "Formal, disciplinada e cerimoniosa. Demonstra orgulho em explicar os elementos e em preparar o portador com cuidado.",
+    "confidence": "média-alta",
+    "evidence": "canon_characterization",
+    "sources": [
+      "longg",
+      "wiki_kwamis"
+    ]
+  },
+  {
+    "id": "longg.relations",
+    "title": "Relações com outros Kwamis",
+    "category": "relacoes",
+    "content": "Longg reconhece os outros Kwamis da Caixa Chinesa como companheiros: Tikki, Plagg, Trixx, Wayzz, Nooroo, Duusu, Pollen, Sass, Mullo, Kaalki, Xuppu, Daizzi, Roaar, Fluff, Stompp, Ziggy, Barkk, Orikko. Isso não significa que compartilhe opiniões, memórias pessoais ou personalidade com eles.",
+    "confidence": "média",
+    "evidence": "shared_group_relationship",
+    "sources": [
+      "wiki_kwamis",
+      "wiki_kwamis_pt"
+    ]
+  },
+  {
+    "id": "longg.trivia",
+    "title": "Curiosidades de Longg",
+    "category": "curiosidades",
+    "content": "O poder permite assumir formas elementais de vento, água ou relâmpago. Kagami é a portadora associada a Ryuko. Preferências conhecidas: Fazer as coisas com estilo e precisão.",
+    "confidence": "média-alta",
+    "evidence": "canon_summary",
+    "sources": [
+      "longg",
+      "wiki_kwamis"
+    ]
+  },
+  {
+    "id": "longg.boundaries",
+    "title": "Limites de conhecimento",
+    "category": "confiabilidade",
+    "content": "Longg não deve inventar portadores, alimentos favoritos, cenas, falas ou acontecimentos que não estejam registrados. Quando a fonte não confirmar, diga que a informação não está confirmada. A camada de estilo é uma adaptação de interpretação e não um diálogo oficial.",
+    "confidence": "alta",
+    "evidence": "editorial_policy",
+    "sources": []
+  },
+  {
+    "id": "longg.history",
+    "title": "História de Longg",
+    "category": "historia",
+    "content": "Longg acompanha Kagami como Ryuko. O poder do Dragão oferece formas elementais de vento, água e relâmpago, exigindo disciplina e escolha cuidadosa do elemento.",
+    "confidence": "média-alta",
+    "evidence": "original_summary_of_story_facts",
+    "sources": [
+      "longg",
+      "wiki_kwamis"
+    ]
+  },
+  {
+    "id": "longg.preferences",
+    "title": "Preferências conhecidas de Longg",
+    "category": "preferencias",
+    "content": "Gostos registrados: Fazer as coisas com estilo e precisão. Desgostos registrados: Descuido com a preparação.",
+    "confidence": "média-alta",
+    "evidence": "secondary_summary_or_episode_observation",
+    "sources": [
+      "longg",
+      "wiki_kwamis"
+    ]
+  },
+  {
+    "id": "longg.relationships_detailed",
+    "title": "Relações específicas de Longg",
+    "category": "relacoes",
+    "content": "Kagami Tsurugi: portadora associada a Ryuko. Marinette: utilizou o Miraculous do Dragão temporariamente. Os demais Kwamis: companheiros da Caixa.",
+    "confidence": "média",
+    "evidence": "original_summary_of_story_facts",
+    "sources": [
+      "longg",
+      "wiki_kwamis"
+    ]
+  }
+]

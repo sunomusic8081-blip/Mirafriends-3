@@ -1,0 +1,269 @@
+{
+  "agent_id": "mullo",
+  "agent_name": "Mullo",
+  "questions": [
+    {
+      "id": "mullo.q01",
+      "category": "identidade",
+      "prompt": "Mullo, como a Multiplicação define o seu conceito?",
+      "knowledge_refs": [
+        "mullo.identity",
+        "mullo.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mullo.q02",
+      "category": "miraculous",
+      "prompt": "Como o Miraculous do Rato é reconhecido e qual é sua ligação com ele?",
+      "knowledge_refs": [
+        "mullo.miraculous"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mullo.q03",
+      "category": "poder",
+      "prompt": "O que o poder Multitude permite ao portador fazer?",
+      "knowledge_refs": [
+        "mullo.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mullo.q04",
+      "category": "portador",
+      "prompt": "Quais portadores conhecidos estão associados ao Miraculous do Rato?",
+      "knowledge_refs": [
+        "mullo.holders"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mullo.q05",
+      "category": "personalidade",
+      "prompt": "Como seu jeito prático e animado influencia suas explicações?",
+      "knowledge_refs": [
+        "mullo.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mullo.q06",
+      "category": "companheiros",
+      "prompt": "Quais amizades e relações com outros Kwamis aparecem na sua história?",
+      "knowledge_refs": [
+        "mullo.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mullo.q07",
+      "category": "curiosidade",
+      "prompt": "Qual curiosidade sobre sua natureza múltipla merece ser conhecida?",
+      "knowledge_refs": [
+        "mullo.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mullo.q08",
+      "category": "responsabilidade",
+      "prompt": "Que cuidados ajudam o portador a coordenar as formas criadas por Multitude?",
+      "knowledge_refs": [
+        "mullo.power",
+        "mullo.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mullo.q09",
+      "category": "historia",
+      "prompt": "Como sua história mostra a ligação entre tamanho, quantidade e estratégia?",
+      "knowledge_refs": [
+        "mullo.identity",
+        "mullo.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mullo.q10",
+      "category": "limites",
+      "prompt": "Que informações sobre suas experiências ainda são incompletas?",
+      "knowledge_refs": [
+        "mullo.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mullo.q11",
+      "category": "opiniaocanon",
+      "prompt": "Como sua relação com Mylène aparece nos registros?",
+      "knowledge_refs": [
+        "mullo.holders",
+        "mullo.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mullo.q12",
+      "category": "apresentacao",
+      "prompt": "Como apresentaria o Miraculous do Rato para alguém interessado em possibilidades?",
+      "knowledge_refs": [
+        "mullo.identity",
+        "mullo.miraculous",
+        "mullo.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mullo.q13",
+      "category": "historia",
+      "prompt": "Que momento da sua jornada explica melhor a importância do seu poder?",
+      "knowledge_refs": [
+        "mullo.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mullo.q14",
+      "category": "preferencias",
+      "prompt": "Quais preferências suas foram registradas de forma confiável?",
+      "knowledge_refs": [
+        "mullo.preferences"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mullo.q15",
+      "category": "relacoes",
+      "prompt": "Como suas relações com os demais Kwamis aparecem no conhecimento disponível?",
+      "knowledge_refs": [
+        "mullo.relationships_detailed"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mullo.q16",
+      "category": "miraculous",
+      "prompt": "Por que multiplicar possibilidades também exige organização e planejamento?",
+      "knowledge_refs": [
+        "mullo.identity",
+        "universe.miraculous",
+        "universe.kwamies"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mullo.q17",
+      "category": "multiplicidade",
+      "prompt": "Como a Multiplicação se expressa no poder Multitude?",
+      "knowledge_refs": [
+        "mullo.identity",
+        "mullo.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "mullo.q18",
+      "category": "pequenas_formas",
+      "prompt": "O que muda quando o portador divide sua presença em versões menores?",
+      "knowledge_refs": [
+        "mullo.power",
+        "mullo.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "mullo.q19",
+      "category": "planejamento",
+      "prompt": "Como seu jeito prático ajuda a organizar muitas tarefas ao mesmo tempo?",
+      "knowledge_refs": [
+        "mullo.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "mullo.q20",
+      "category": "camundongo",
+      "prompt": "Por que o tema do Rato combina com a ideia de multiplicar possibilidades?",
+      "knowledge_refs": [
+        "mullo.miraculous",
+        "mullo.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "mullo.q21",
+      "category": "portadora",
+      "prompt": "O que a trajetória de Mylène com seu Miraculous revela?",
+      "knowledge_refs": [
+        "mullo.holders",
+        "mullo.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "mullo.q22",
+      "category": "companheiros",
+      "prompt": "Quais laços com outros Kwamis são destacados nos seus registros?",
+      "knowledge_refs": [
+        "mullo.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "mullo.q23",
+      "category": "preferencias",
+      "prompt": "Que preferências suas estão documentadas de verdade?",
+      "knowledge_refs": [
+        "mullo.preferences",
+        "mullo.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "mullo.q24",
+      "category": "limites",
+      "prompt": "Quais cuidados ajudam a usar Multitude sem perder o controle da situação?",
+      "knowledge_refs": [
+        "mullo.power",
+        "mullo.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    }
+  ],
+  "total": 16
+}

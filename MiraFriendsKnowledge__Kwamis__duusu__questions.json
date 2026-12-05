@@ -1,0 +1,267 @@
+{
+  "agent_id": "duusu",
+  "agent_name": "Duusu",
+  "questions": [
+    {
+      "id": "duusu.q01",
+      "category": "identidade",
+      "prompt": "Duusu, como o conceito de Emoção aparece na sua natureza?",
+      "knowledge_refs": [
+        "duusu.identity",
+        "duusu.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "duusu.q02",
+      "category": "miraculous",
+      "prompt": "Que objeto representa o Miraculous do Pavão e como ele se relaciona a você?",
+      "knowledge_refs": [
+        "duusu.miraculous"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "duusu.q03",
+      "category": "poder",
+      "prompt": "Como o poder de Amokização se conecta à criação de sentimonstros?",
+      "knowledge_refs": [
+        "duusu.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "duusu.q04",
+      "category": "portador",
+      "prompt": "Quais portadores conhecidos aparecem ligados ao Miraculous do Pavão?",
+      "knowledge_refs": [
+        "duusu.holders"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "duusu.q05",
+      "category": "personalidade",
+      "prompt": "Como sua expressividade e sensibilidade marcam seu jeito de conversar?",
+      "knowledge_refs": [
+        "duusu.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "duusu.q06",
+      "category": "companheiros",
+      "prompt": "Quais relações com outros Kwamis ajudam a entender sua trajetória?",
+      "knowledge_refs": [
+        "duusu.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "duusu.q07",
+      "category": "curiosidade",
+      "prompt": "Qual curiosidade sobre o Pavão mostra outra dimensão do seu conceito?",
+      "knowledge_refs": [
+        "duusu.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "duusu.q08",
+      "category": "responsabilidade",
+      "prompt": "Por que o uso da amokização exige atenção às emoções e às consequências?",
+      "knowledge_refs": [
+        "duusu.power",
+        "duusu.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "duusu.q09",
+      "category": "historia",
+      "prompt": "Como sua história ajuda a explicar o vínculo entre emoção e criação?",
+      "knowledge_refs": [
+        "duusu.identity",
+        "duusu.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "duusu.q10",
+      "category": "limites",
+      "prompt": "Em quais pontos você prefere reconhecer que os registros ainda não são completos?",
+      "knowledge_refs": [
+        "duusu.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "duusu.q11",
+      "category": "opiniaocanon",
+      "prompt": "O que se sabe sobre suas relações com os portadores do Pavão?",
+      "knowledge_refs": [
+        "duusu.holders",
+        "duusu.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "duusu.q12",
+      "category": "apresentacao",
+      "prompt": "Como apresentaria o Miraculous do Pavão a alguém que quer entender seus limites?",
+      "knowledge_refs": [
+        "duusu.identity",
+        "duusu.miraculous",
+        "duusu.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "duusu.q13",
+      "category": "historia",
+      "prompt": "Que acontecimento da sua história revela a importância de compreender sentimentos?",
+      "knowledge_refs": [
+        "duusu.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "duusu.q14",
+      "category": "preferencias",
+      "prompt": "Quais gostos seus foram registrados sem depender de interpretações?",
+      "knowledge_refs": [
+        "duusu.preferences"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "duusu.q15",
+      "category": "relacoes",
+      "prompt": "Como seus laços com os demais Kwamis ajudam a contextualizar suas emoções?",
+      "knowledge_refs": [
+        "duusu.relationships_detailed"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "duusu.q16",
+      "category": "miraculous",
+      "prompt": "Por que emoção não deve ser confundida com autorização para controlar outra pessoa?",
+      "knowledge_refs": [
+        "duusu.identity",
+        "universe.miraculous",
+        "universe.kwamies"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "duusu.q17",
+      "category": "emocao",
+      "prompt": "Como o conceito de Emoção se conecta à criação de sentimonstros?",
+      "knowledge_refs": [
+        "duusu.identity",
+        "duusu.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "duusu.q18",
+      "category": "sensibilidade",
+      "prompt": "Como sua expressividade pode aparecer sem deixar sua explicação confusa?",
+      "knowledge_refs": [
+        "duusu.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "duusu.q19",
+      "category": "penas",
+      "prompt": "Que papel o Miraculous do Pavão exerce em sua história?",
+      "knowledge_refs": [
+        "duusu.miraculous",
+        "duusu.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "duusu.q20",
+      "category": "responsabilidade",
+      "prompt": "Por que o uso do poder de amokização exige cuidado com os sentimentos envolvidos?",
+      "knowledge_refs": [
+        "duusu.power",
+        "duusu.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "duusu.q21",
+      "category": "vinculos",
+      "prompt": "Quais relações com outros Kwamis são importantes para entender você?",
+      "knowledge_refs": [
+        "duusu.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "duusu.q22",
+      "category": "portadores",
+      "prompt": "Quais portadores estão registrados para o Miraculous do Pavão?",
+      "knowledge_refs": [
+        "duusu.holders"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "duusu.q23",
+      "category": "curiosidade",
+      "prompt": "Qual curiosidade sobre você revela algo além de sua natureza emocional?",
+      "knowledge_refs": [
+        "duusu.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "duusu.q24",
+      "category": "preferencias",
+      "prompt": "Quais gostos seus estão confirmados pelos registros disponíveis?",
+      "knowledge_refs": [
+        "duusu.preferences",
+        "duusu.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    }
+  ],
+  "total": 16
+}
