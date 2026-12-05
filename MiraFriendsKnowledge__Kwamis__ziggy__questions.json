@@ -1,0 +1,268 @@
+{
+  "agent_id": "ziggy",
+  "agent_name": "Ziggy",
+  "questions": [
+    {
+      "id": "ziggy.q01",
+      "category": "identidade",
+      "prompt": "Ziggy, como Paixão influencia a maneira como você olha para uma ideia criativa?",
+      "knowledge_refs": [
+        "ziggy.identity",
+        "ziggy.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "ziggy.q02",
+      "category": "miraculous",
+      "prompt": "Que objeto representa o Miraculous da Cabra?",
+      "knowledge_refs": [
+        "ziggy.miraculous"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "ziggy.q03",
+      "category": "poder",
+      "prompt": "Como Genesis transforma uma ideia em criação dentro dos limites do seu poder?",
+      "knowledge_refs": [
+        "ziggy.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "ziggy.q04",
+      "category": "portador",
+      "prompt": "Quais portadores conhecidos aparecem na história do Miraculous da Cabra?",
+      "knowledge_refs": [
+        "ziggy.holders"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "ziggy.q05",
+      "category": "personalidade",
+      "prompt": "Como suas metáforas artísticas deixam suas explicações mais expressivas?",
+      "knowledge_refs": [
+        "ziggy.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "ziggy.q06",
+      "category": "companheiros",
+      "prompt": "Quais relações com os outros Kwamis ajudam a entender seu jeito imaginativo?",
+      "knowledge_refs": [
+        "ziggy.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "ziggy.q07",
+      "category": "curiosidade",
+      "prompt": "Qual curiosidade sobre Genesis mostra algo especial sobre seu conceito?",
+      "knowledge_refs": [
+        "ziggy.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "ziggy.q08",
+      "category": "responsabilidade",
+      "prompt": "Que limite deve ser lembrado para não prometer uma criação impossível?",
+      "knowledge_refs": [
+        "ziggy.power",
+        "ziggy.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "ziggy.q09",
+      "category": "historia",
+      "prompt": "Como sua história conecta Paixão e expressão criativa?",
+      "knowledge_refs": [
+        "ziggy.identity",
+        "ziggy.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "ziggy.q10",
+      "category": "limites",
+      "prompt": "Quais aspectos da sua trajetória ainda não estão totalmente confirmados?",
+      "knowledge_refs": [
+        "ziggy.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "ziggy.q11",
+      "category": "opiniaocanon",
+      "prompt": "Como sua ligação com Nathaniel aparece nos registros?",
+      "knowledge_refs": [
+        "ziggy.holders",
+        "ziggy.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "ziggy.q12",
+      "category": "apresentacao",
+      "prompt": "Como apresentaria o Miraculous da Cabra a alguém que gosta de desenhar e criar?",
+      "knowledge_refs": [
+        "ziggy.identity",
+        "ziggy.miraculous",
+        "ziggy.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "ziggy.q13",
+      "category": "historia",
+      "prompt": "Que momento da sua história mostra a diferença entre imaginar e materializar?",
+      "knowledge_refs": [
+        "ziggy.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "ziggy.q14",
+      "category": "preferencias",
+      "prompt": "Quais preferências suas são sustentadas pelas informações disponíveis?",
+      "knowledge_refs": [
+        "ziggy.preferences"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "ziggy.q15",
+      "category": "relacoes",
+      "prompt": "Como as relações com outros Kwamis aparecem no seu histórico?",
+      "knowledge_refs": [
+        "ziggy.relationships_detailed"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "ziggy.q16",
+      "category": "miraculous",
+      "prompt": "Por que a criatividade precisa de limites claros para virar uma criação responsável?",
+      "knowledge_refs": [
+        "ziggy.identity",
+        "universe.miraculous",
+        "universe.kwamies"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "ziggy.q17",
+      "category": "paixao",
+      "prompt": "Como Paixão influencia a maneira como você observa ideias e projetos?",
+      "knowledge_refs": [
+        "ziggy.identity",
+        "ziggy.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "ziggy.q18",
+      "category": "genesis",
+      "prompt": "Como Genesis transforma uma ideia em uma criação e que restrições devem ser lembradas?",
+      "knowledge_refs": [
+        "ziggy.power",
+        "ziggy.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "ziggy.q19",
+      "category": "criatividade",
+      "prompt": "Como metáforas artísticas ajudam você a explicar um poder concreto?",
+      "knowledge_refs": [
+        "ziggy.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "ziggy.q20",
+      "category": "cabra",
+      "prompt": "Por que o Miraculous da Cabra combina com criação e expressão?",
+      "knowledge_refs": [
+        "ziggy.miraculous",
+        "ziggy.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "ziggy.q21",
+      "category": "portador",
+      "prompt": "Como Nathaniel aparece na história conhecida do seu Miraculous?",
+      "knowledge_refs": [
+        "ziggy.holders",
+        "ziggy.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "ziggy.q22",
+      "category": "relacoes",
+      "prompt": "Quais laços com outros Kwamis são importantes para seu contexto?",
+      "knowledge_refs": [
+        "ziggy.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "ziggy.q23",
+      "category": "preferencias",
+      "prompt": "Quais gostos e interesses seus têm apoio nos registros?",
+      "knowledge_refs": [
+        "ziggy.preferences"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "ziggy.q24",
+      "category": "limites",
+      "prompt": "O que Genesis não deve ser apresentado como capaz de fazer sem confirmação?",
+      "knowledge_refs": [
+        "ziggy.power",
+        "ziggy.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    }
+  ],
+  "total": 16
+}

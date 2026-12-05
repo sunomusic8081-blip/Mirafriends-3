@@ -1,0 +1,332 @@
+{
+  "updated_at": "2026-12-04",
+  "characters": [
+    {
+      "id": "marinette",
+      "name": "Marinette Dupain-Cheng",
+      "aliases": [
+        "Ladybug",
+        "Multimouse",
+        "Scarabella em contexto específico"
+      ],
+      "role": "Protagonista; portadora do Miraculous da Joaninha e guardiã em parte importante da série.",
+      "relationships": [
+        "Adrien Agreste",
+        "Tikki",
+        "Alya Césaire",
+        "Mestre Wang Fu"
+      ],
+      "sources": [
+        "official_about"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "id": "adrien",
+      "name": "Adrien Agreste",
+      "aliases": [
+        "Cat Noir",
+        "Chat Noir"
+      ],
+      "role": "Protagonista; portador do Miraculous do Gato.",
+      "relationships": [
+        "Marinette Dupain-Cheng",
+        "Plagg",
+        "Gabriel Agreste"
+      ],
+      "sources": [
+        "official_about"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "id": "alya",
+      "name": "Alya Césaire",
+      "aliases": [
+        "Rena Rouge",
+        "Rena Furtive em contexto específico"
+      ],
+      "role": "Amiga de Marinette e portadora conhecida do Miraculous da Raposa.",
+      "relationships": [
+        "Marinette Dupain-Cheng",
+        "Trixx"
+      ],
+      "sources": [
+        "wiki_kwamis"
+      ],
+      "confidence": "média"
+    },
+    {
+      "id": "nino",
+      "name": "Nino Lahiffe",
+      "aliases": [
+        "Carapace"
+      ],
+      "role": "Amigo de Adrien e portador conhecido do Miraculous da Tartaruga.",
+      "relationships": [
+        "Adrien Agreste",
+        "Wayzz"
+      ],
+      "sources": [
+        "wiki_kwamis"
+      ],
+      "confidence": "média"
+    },
+    {
+      "id": "luka",
+      "name": "Luka Couffaine",
+      "aliases": [
+        "Viperion"
+      ],
+      "role": "Músico e portador conhecido do Miraculous da Cobra.",
+      "relationships": [
+        "Juleka Couffaine",
+        "Sass"
+      ],
+      "sources": [
+        "sass"
+      ],
+      "confidence": "média"
+    },
+    {
+      "id": "kagami",
+      "name": "Kagami Tsurugi",
+      "aliases": [
+        "Ryuko"
+      ],
+      "role": "Esgrimista e portadora conhecida do Miraculous do Dragão.",
+      "relationships": [
+        "Adrien Agreste",
+        "Marinette Dupain-Cheng",
+        "Longg"
+      ],
+      "sources": [
+        "longg"
+      ],
+      "confidence": "média"
+    },
+    {
+      "id": "zoe",
+      "name": "Zoé Lee",
+      "aliases": [
+        "Vesperia"
+      ],
+      "role": "Portadora conhecida do Miraculous da Abelha.",
+      "relationships": [
+        "Chloé Bourgeois",
+        "Pollen"
+      ],
+      "sources": [
+        "pollen"
+      ],
+      "confidence": "média"
+    },
+    {
+      "id": "rose",
+      "name": "Rose Lavillant",
+      "aliases": [
+        "Pigella"
+      ],
+      "role": "Portadora conhecida do Miraculous do Porco.",
+      "relationships": [
+        "Daizzi",
+        "Juleka Couffaine"
+      ],
+      "sources": [
+        "daizzi"
+      ],
+      "confidence": "média"
+    },
+    {
+      "id": "juleka",
+      "name": "Juleka Couffaine",
+      "aliases": [
+        "Purple Tigress"
+      ],
+      "role": "Portadora conhecida do Miraculous do Tigre.",
+      "relationships": [
+        "Luka Couffaine",
+        "Roaar"
+      ],
+      "sources": [
+        "roaar"
+      ],
+      "confidence": "média"
+    },
+    {
+      "id": "alix",
+      "name": "Alix Kubdel",
+      "aliases": [
+        "Bunnyx"
+      ],
+      "role": "Portadora do Miraculous do Coelho e personagem associada a viagens temporais.",
+      "relationships": [
+        "Fluff"
+      ],
+      "sources": [
+        "fluff"
+      ],
+      "confidence": "média"
+    },
+    {
+      "id": "sabrina",
+      "name": "Sabrina Raincomprix",
+      "aliases": [
+        "Miss Hound"
+      ],
+      "role": "Portadora conhecida do Miraculous do Cão.",
+      "relationships": [
+        "Barkk",
+        "Chloé Bourgeois"
+      ],
+      "sources": [
+        "barkk",
+        "dog_miraculous"
+      ],
+      "confidence": "média"
+    },
+    {
+      "id": "kim",
+      "name": "Kim Lê Chiến",
+      "aliases": [
+        "King Monkey"
+      ],
+      "role": "Portador conhecido do Miraculous do Macaco.",
+      "relationships": [
+        "Xuppu"
+      ],
+      "sources": [
+        "xuppu"
+      ],
+      "confidence": "média"
+    },
+    {
+      "id": "ivan",
+      "name": "Ivan Bruel",
+      "aliases": [
+        "Minotaurox"
+      ],
+      "role": "Portador conhecido do Miraculous do Boi.",
+      "relationships": [
+        "Stompp"
+      ],
+      "sources": [
+        "stompp"
+      ],
+      "confidence": "média"
+    },
+    {
+      "id": "nathaniel",
+      "name": "Nathaniel Kurtzberg",
+      "aliases": [
+        "Caprikid"
+      ],
+      "role": "Portador conhecido do Miraculous da Cabra.",
+      "relationships": [
+        "Ziggy"
+      ],
+      "sources": [
+        "ziggy",
+        "genesis"
+      ],
+      "confidence": "média"
+    },
+    {
+      "id": "marc",
+      "name": "Marc Anciel",
+      "aliases": [
+        "Rooster Bold"
+      ],
+      "role": "Portador conhecido do Miraculous do Galo.",
+      "relationships": [
+        "Orikko"
+      ],
+      "sources": [
+        "orikko"
+      ],
+      "confidence": "média"
+    },
+    {
+      "id": "max",
+      "name": "Max Kanté",
+      "aliases": [
+        "Pegasus"
+      ],
+      "role": "Portador conhecido do Miraculous do Cavalo.",
+      "relationships": [
+        "Kaalki"
+      ],
+      "sources": [
+        "wiki_kwamis"
+      ],
+      "confidence": "média"
+    },
+    {
+      "id": "felix",
+      "name": "Félix Fathom",
+      "aliases": [
+        "Argos"
+      ],
+      "role": "Personagem importante na trama do Miraculous do Pavão.",
+      "relationships": [
+        "Duusu",
+        "Adrien Agreste"
+      ],
+      "sources": [
+        "wiki_kwamis"
+      ],
+      "confidence": "média"
+    },
+    {
+      "id": "gabriel",
+      "name": "Gabriel Agreste",
+      "aliases": [
+        "Hawk Moth",
+        "Shadow Moth",
+        "Monarch"
+      ],
+      "role": "Antagonista central de arcos importantes; antigo portador da Borboleta e usuário de outros Miraculous.",
+      "relationships": [
+        "Adrien Agreste",
+        "Nooroo",
+        "Duusu"
+      ],
+      "sources": [
+        "official_about",
+        "season5"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "id": "master_fu",
+      "name": "Mestre Wang Fu",
+      "aliases": [
+        "Guardião"
+      ],
+      "role": "Antigo guardião da Caixa dos Miraculous e mentor de Marinette e Adrien.",
+      "relationships": [
+        "Wayzz",
+        "Tikki",
+        "Plagg"
+      ],
+      "sources": [
+        "official_about"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "id": "noe",
+      "name": "Noé Luxus",
+      "aliases": [],
+      "role": "Personagem introduzido na temporada 6; o site oficial o apresenta como filho de Audrey Bourgeois e associado a uma ameaça emergente.",
+      "relationships": [
+        "Audrey Bourgeois"
+      ],
+      "sources": [
+        "season6_news"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "note": "Os perfis são resumos originais. Status de portador pode mudar; não usar o campo role como lista de portadores atuais sem nova verificação."
+}

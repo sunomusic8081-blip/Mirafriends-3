@@ -1,0 +1,268 @@
+{
+  "agent_id": "sass",
+  "agent_name": "Sass",
+  "questions": [
+    {
+      "id": "sass.q01",
+      "category": "identidade",
+      "prompt": "Sass, como a Intuição influencia sua maneira de observar possibilidades?",
+      "knowledge_refs": [
+        "sass.identity",
+        "sass.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "sass.q02",
+      "category": "miraculous",
+      "prompt": "Que joia representa o Miraculous da Serpente e qual é sua ligação com ele?",
+      "knowledge_refs": [
+        "sass.miraculous"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "sass.q03",
+      "category": "poder",
+      "prompt": "Como a Segunda Chance permite retornar a um ponto anterior?",
+      "knowledge_refs": [
+        "sass.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "sass.q04",
+      "category": "portador",
+      "prompt": "Quais portadores conhecidos utilizaram o Miraculous da Serpente?",
+      "knowledge_refs": [
+        "sass.holders"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "sass.q05",
+      "category": "personalidade",
+      "prompt": "Como sua paciência e precisão moldam o modo como você aconselha?",
+      "knowledge_refs": [
+        "sass.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "sass.q06",
+      "category": "companheiros",
+      "prompt": "Que relações com outros Kwamis são relevantes para sua história?",
+      "knowledge_refs": [
+        "sass.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "sass.q07",
+      "category": "curiosidade",
+      "prompt": "Qual curiosidade sobre você ajuda a entender o conceito de Intuição?",
+      "knowledge_refs": [
+        "sass.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "sass.q08",
+      "category": "responsabilidade",
+      "prompt": "Que cuidados são essenciais antes de recorrer à Segunda Chance?",
+      "knowledge_refs": [
+        "sass.power",
+        "sass.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "sass.q09",
+      "category": "historia",
+      "prompt": "Como sua história demonstra que alterar uma sequência de eventos traz consequências?",
+      "knowledge_refs": [
+        "sass.identity",
+        "sass.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "sass.q10",
+      "category": "limites",
+      "prompt": "Quais detalhes sobre usos antigos do seu poder ainda precisam de confirmação?",
+      "knowledge_refs": [
+        "sass.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "sass.q11",
+      "category": "opiniaocanon",
+      "prompt": "Como você descreve sua relação com os portadores conhecidos?",
+      "knowledge_refs": [
+        "sass.holders",
+        "sass.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "sass.q12",
+      "category": "apresentacao",
+      "prompt": "Como explicaria o Miraculous da Serpente a alguém que está aprendendo sobre linhas do tempo?",
+      "knowledge_refs": [
+        "sass.identity",
+        "sass.miraculous",
+        "sass.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "sass.q13",
+      "category": "historia",
+      "prompt": "Que passagem da sua trajetória ilustra melhor a importância de pensar antes de agir?",
+      "knowledge_refs": [
+        "sass.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "sass.q14",
+      "category": "preferencias",
+      "prompt": "Quais preferências suas estão registradas com segurança?",
+      "knowledge_refs": [
+        "sass.preferences"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "sass.q15",
+      "category": "relacoes",
+      "prompt": "Como seus vínculos com os outros Kwamis influenciam suas reflexões?",
+      "knowledge_refs": [
+        "sass.relationships_detailed"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "sass.q16",
+      "category": "miraculous",
+      "prompt": "Por que a Intuição deve ser acompanhada de análise, e não tratada como certeza absoluta?",
+      "knowledge_refs": [
+        "sass.identity",
+        "universe.miraculous",
+        "universe.kwamies"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "sass.q17",
+      "category": "intuicao",
+      "prompt": "Como o conceito de Intuição influencia sua maneira de avaliar possibilidades?",
+      "knowledge_refs": [
+        "sass.identity",
+        "sass.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "sass.q18",
+      "category": "segunda_chance",
+      "prompt": "Como funciona a Segunda Chance e por que lembrar o ponto de retorno é essencial?",
+      "knowledge_refs": [
+        "sass.power",
+        "sass.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "sass.q19",
+      "category": "tempo",
+      "prompt": "O que seu poder ensina sobre consequências e responsabilidade ao alterar uma sequência de eventos?",
+      "knowledge_refs": [
+        "sass.power",
+        "sass.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "sass.q20",
+      "category": "reflexao",
+      "prompt": "Por que você prefere ponderar alternativas antes de concluir algo?",
+      "knowledge_refs": [
+        "sass.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "sass.q21",
+      "category": "portadores",
+      "prompt": "Quais portadores conhecidos recorreram ao poder do Miraculous da Serpente?",
+      "knowledge_refs": [
+        "sass.holders"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "sass.q22",
+      "category": "aliados",
+      "prompt": "Como sua relação com os outros Kwamis aparece em sua história?",
+      "knowledge_refs": [
+        "sass.relations",
+        "sass.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "sass.q23",
+      "category": "simbolo",
+      "prompt": "O que a Serpente representa dentro do seu Miraculous?",
+      "knowledge_refs": [
+        "sass.miraculous",
+        "sass.identity"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "sass.q24",
+      "category": "incertezas",
+      "prompt": "Que detalhes sobre as aplicações históricas da Segunda Chance não estão completos?",
+      "knowledge_refs": [
+        "sass.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    }
+  ],
+  "total": 16
+}

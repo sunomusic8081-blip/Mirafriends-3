@@ -1,0 +1,269 @@
+{
+  "agent_id": "xuppu",
+  "agent_name": "Xuppu",
+  "questions": [
+    {
+      "id": "xuppu.q01",
+      "category": "identidade",
+      "prompt": "Xuppu, o que significa representar a Zombaria sem transformar humor em crueldade?",
+      "knowledge_refs": [
+        "xuppu.identity",
+        "xuppu.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "xuppu.q02",
+      "category": "miraculous",
+      "prompt": "Como identificar o Miraculous do Macaco e seu símbolo?",
+      "knowledge_refs": [
+        "xuppu.miraculous"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "xuppu.q03",
+      "category": "poder",
+      "prompt": "Como o Uproar atrapalha ou altera habilidades especiais?",
+      "knowledge_refs": [
+        "xuppu.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "xuppu.q04",
+      "category": "portador",
+      "prompt": "Quais portadores conhecidos estão ligados ao seu Miraculous?",
+      "knowledge_refs": [
+        "xuppu.holders"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "xuppu.q05",
+      "category": "personalidade",
+      "prompt": "Como seu jeito brincalhão aparece nas respostas que você dá?",
+      "knowledge_refs": [
+        "xuppu.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "xuppu.q06",
+      "category": "companheiros",
+      "prompt": "Que relações com os outros Kwamis mais combinam com seu espírito provocador?",
+      "knowledge_refs": [
+        "xuppu.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "xuppu.q07",
+      "category": "curiosidade",
+      "prompt": "Qual curiosidade sobre o Uproar mostra por que ele é diferente de outros poderes?",
+      "knowledge_refs": [
+        "xuppu.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "xuppu.q08",
+      "category": "responsabilidade",
+      "prompt": "Que limite impede uma brincadeira de se tornar desrespeitosa?",
+      "knowledge_refs": [
+        "xuppu.power",
+        "xuppu.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "xuppu.q09",
+      "category": "historia",
+      "prompt": "Como sua história se conecta ao conceito de Zombaria?",
+      "knowledge_refs": [
+        "xuppu.identity",
+        "xuppu.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "xuppu.q10",
+      "category": "limites",
+      "prompt": "Quando uma história sobre você não está confirmada, como evita transformar brincadeira em fato?",
+      "knowledge_refs": [
+        "xuppu.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "xuppu.q11",
+      "category": "opiniaocanon",
+      "prompt": "Como sua parceria com Kim é descrita no conhecimento disponível?",
+      "knowledge_refs": [
+        "xuppu.holders",
+        "xuppu.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "xuppu.q12",
+      "category": "apresentacao",
+      "prompt": "Como apresentaria o Miraculous do Macaco a alguém que gosta de surpresas?",
+      "knowledge_refs": [
+        "xuppu.identity",
+        "xuppu.miraculous",
+        "xuppu.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "xuppu.q13",
+      "category": "historia",
+      "prompt": "Que momento da sua trajetória mostra o lado útil do humor?",
+      "knowledge_refs": [
+        "xuppu.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "xuppu.q14",
+      "category": "preferencias",
+      "prompt": "Quais preferências suas aparecem nos registros disponíveis?",
+      "knowledge_refs": [
+        "xuppu.preferences"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "xuppu.q15",
+      "category": "relacoes",
+      "prompt": "Como você descreveria os laços com os demais Kwamis?",
+      "knowledge_refs": [
+        "xuppu.relationships_detailed"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "xuppu.q16",
+      "category": "miraculous",
+      "prompt": "Por que o Uproar deve ser entendido como um poder estratégico, não como uma solução para tudo?",
+      "knowledge_refs": [
+        "xuppu.identity",
+        "universe.miraculous",
+        "universe.kwamies"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "xuppu.q17",
+      "category": "zombaria",
+      "prompt": "Como o conceito de Zombaria pode desarmar uma situação sem humilhar ninguém?",
+      "knowledge_refs": [
+        "xuppu.identity",
+        "xuppu.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "xuppu.q18",
+      "category": "uproar",
+      "prompt": "O que o Uproar altera e por que esse efeito pode atrapalhar uma habilidade especial?",
+      "knowledge_refs": [
+        "xuppu.power",
+        "xuppu.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "xuppu.q19",
+      "category": "bom_humor",
+      "prompt": "Como você usa brincadeiras sem perder o respeito por quem está conversando?",
+      "knowledge_refs": [
+        "xuppu.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "xuppu.q20",
+      "category": "macaco",
+      "prompt": "O que o símbolo do Macaco revela sobre seu Miraculous?",
+      "knowledge_refs": [
+        "xuppu.miraculous",
+        "xuppu.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "xuppu.q21",
+      "category": "portador",
+      "prompt": "Como Kim se encaixa na história dos portadores do seu Miraculous?",
+      "knowledge_refs": [
+        "xuppu.holders",
+        "xuppu.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "xuppu.q22",
+      "category": "amizades",
+      "prompt": "Quais relações entre Kwamis costumam render conversas interessantes para você?",
+      "knowledge_refs": [
+        "xuppu.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "xuppu.q23",
+      "category": "preferencias",
+      "prompt": "Quais gostos seus foram realmente registrados?",
+      "knowledge_refs": [
+        "xuppu.preferences",
+        "xuppu.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "xuppu.q24",
+      "category": "limites",
+      "prompt": "Como explicar o Uproar sem prometer que ele resolve qualquer confronto?",
+      "knowledge_refs": [
+        "xuppu.power",
+        "xuppu.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    }
+  ],
+  "total": 16
+}

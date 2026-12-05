@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.1.0",
+  "product": "MiraFriends 1.0",
+  "scope": "Inventário factual desta build, sem confundir endpoints existentes com recursos integralmente validados em produção.",
+  "verified_in_this_build": [
+    {
+      "id": "auth",
+      "label": "Cadastro, login e sessão PostgreSQL",
+      "status": "implemented"
+    },
+    {
+      "id": "owner_claim",
+      "label": "Primeira conta OWNER protegida por MF_OWNER_SETUP_KEY",
+      "status": "implemented"
+    },
+    {
+      "id": "kwami_knowledge",
+      "label": "19 núcleos independentes e 456 perguntas predefinidas",
+      "status": "implemented"
+    },
+    {
+      "id": "mirax_knowledge",
+      "label": "Mirax Knowledge Core separado com 78 perguntas iniciais",
+      "status": "implemented"
+    },
+    {
+      "id": "local_retrieval",
+      "label": "Recuperação local estruturada a partir de JSON",
+      "status": "implemented"
+    },
+    {
+      "id": "social_api",
+      "label": "Feed, reação, comentários, amizade, seguir e stories",
+      "status": "implemented_partial"
+    },
+    {
+      "id": "messaging",
+      "label": "MiraDM com conversas e mensagens persistidas",
+      "status": "implemented_partial"
+    },
+    {
+      "id": "events_teams",
+      "label": "Eventos, equipes e sinais",
+      "status": "implemented_partial"
+    },
+    {
+      "id": "game_lobbies",
+      "label": "Seis IDs de jogos, lobby, eventos e pontuação persistida",
+      "status": "implemented_partial"
+    },
+    {
+      "id": "calls_signaling",
+      "label": "Criação e sinalização de chamadas WebRTC por Socket.IO",
+      "status": "implemented_partial"
+    },
+    {
+      "id": "push",
+      "label": "Notificações armazenadas e Web Push configurável",
+      "status": "implemented_partial"
+    },
+    {
+      "id": "admin",
+      "label": "MiraADM com OWNER, chave adicional e auditoria",
+      "status": "implemented_partial"
+    },
+    {
+      "id": "pwa",
+      "label": "Frontend React/Vite responsivo e shell PWA",
+      "status": "implemented"
+    },
+    {
+      "id": "backup",
+      "label": "Arquivo .mirafriends com AES-GCM no cliente",
+      "status": "implemented_partial"
+    }
+  ],
+  "not_included_or_not_verified": [
+    {
+      "id": "native_apps",
+      "label": "Pacotes Android/iOS nativos",
+      "status": "not_included"
+    },
+    {
+      "id": "embedded_llm",
+      "label": "Pesos de modelo generativo local embarcados",
+      "status": "not_included"
+    },
+    {
+      "id": "voice_model",
+      "label": "Voz própria treinada ou TTS dedicado do Mirax",
+      "status": "not_included"
+    },
+    {
+      "id": "e2e_dm",
+      "label": "Criptografia ponta a ponta de mensagens MiraDM",
+      "status": "not_included"
+    },
+    {
+      "id": "s3_live",
+      "label": "Uploads em produção sem configurar storage S3",
+      "status": "requires_configuration"
+    },
+    {
+      "id": "webpush_live",
+      "label": "Push sem configurar VAPID e permissões",
+      "status": "requires_configuration"
+    },
+    {
+      "id": "turn_live",
+      "label": "Chamadas confiáveis sem serviço TURN",
+      "status": "requires_configuration"
+    },
+    {
+      "id": "multiplayer_full",
+      "label": "Sincronização determinística completa de todos os mundos 3D",
+      "status": "not_verified"
+    },
+    {
+      "id": "backup_full_restore",
+      "label": "Restauração transacional de todo o conteúdo social e de mensagens",
+      "status": "partial"
+    }
+  ],
+  "policy": {
+    "truthfulness": "Não declarar recurso operacional até configurar dependências e executar teste real.",
+    "knowledge": "Quando a informação estiver ausente, Mirax deve admitir a lacuna.",
+    "privacy": "Nunca expor dados privados de outros usuários ao consultar o núcleo geral."
+  }
+}

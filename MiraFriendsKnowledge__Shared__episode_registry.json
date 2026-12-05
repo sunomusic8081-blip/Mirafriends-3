@@ -1,0 +1,224 @@
+{
+  "updated_at": "2026-12-04",
+  "title_language": "English (official site listing)",
+  "seasons": [
+    {
+      "season": 1,
+      "episode_count": 26,
+      "episode_titles": [
+        "Stormy Weather",
+        "Evillustrator",
+        "Lady Wifi",
+        "Princess Fragrance",
+        "Dark Cupid",
+        "Mr. Pigeon",
+        "Pixelator",
+        "Copycat",
+        "The Bubbler",
+        "Simon Says",
+        "Rogercop",
+        "The Gamer",
+        "Animan",
+        "Darkblade",
+        "The Pharaoh",
+        "Timebreaker",
+        "Horrificator",
+        "The Puppeteer",
+        "The Mime",
+        "Guitar Villain",
+        "Reflekta",
+        "Ladybug & Cat Noir (Origins – Part 1)",
+        "Stoneheart (Origins – Part 2)",
+        "Antibug",
+        "Kung Food",
+        "Volpina"
+      ],
+      "source_ids": [
+        "season1"
+      ],
+      "coverage": "lista completa publicada pelo site oficial"
+    },
+    {
+      "season": 2,
+      "episode_count": 26,
+      "episode_titles": [
+        "The Collector",
+        "Prime Queen",
+        "Glaciator",
+        "Despair Bear",
+        "Troublemaker",
+        "Gigantitan",
+        "Riposte",
+        "Befana",
+        "The Frightningale",
+        "Gorizilla",
+        "Robostus",
+        "The Sapotis",
+        "The Dark Owl",
+        "Syren",
+        "Zombizou",
+        "Captain Hardrock",
+        "Frozer",
+        "Style Queen (The Queens’ Battle – Part 1)",
+        "Queen Wasp (The Queens’ Battle – Part 2)",
+        "Reverser",
+        "Anansi",
+        "Malediktator",
+        "Sandboy",
+        "Catalyst (Heroes’ Day – Part 1)",
+        "Mayura (Heroes’ Day – Part 2)",
+        "Santa Claws"
+      ],
+      "source_ids": [
+        "season2"
+      ],
+      "coverage": "lista completa publicada pelo site oficial"
+    },
+    {
+      "season": 3,
+      "episode_count": 26,
+      "episode_titles": [
+        "Chameleon",
+        "Animaestro",
+        "Bakerix",
+        "Backwarder",
+        "Reflekdoll",
+        "Weredead",
+        "Silencer",
+        "Oni-Chan",
+        "Miraculer",
+        "Oblivio",
+        "Desperada",
+        "Chris Master",
+        "Startrain",
+        "Kwamibuster",
+        "Feast",
+        "Gamer 2.0",
+        "Stormy Weather 2",
+        "Ikari Gozen",
+        "Timetagger",
+        "Party Crasher",
+        "The Puppeteer 2",
+        "Cat Blanc",
+        "Félix",
+        "Ladybug",
+        "Heart Hunter (The Battle of the Miraculous – Part 1)",
+        "Miracle Queen (The Battle of the Miraculous – Part 2)"
+      ],
+      "source_ids": [
+        "season3"
+      ],
+      "coverage": "lista completa publicada pelo site oficial"
+    },
+    {
+      "season": 4,
+      "episode_count": 26,
+      "episode_titles": [
+        "Truth",
+        "Lies",
+        "Gang of Secrets",
+        "Mr Pigeon 72",
+        "Psycomedian",
+        "Furious Fu",
+        "Sole Crusher",
+        "Queen Banana",
+        "Gabriel Agreste",
+        "Mega Leech",
+        "Guiltrip",
+        "Crocoduel",
+        "Optigami",
+        "Sentibubbler",
+        "Glaciator 2",
+        "Hack-San",
+        "Rocketear",
+        "Wishmaker",
+        "Simpleman",
+        "Qilin",
+        "Dearest Family",
+        "Ephemeral",
+        "Kuro Neko",
+        "Penalteam",
+        "Risk (Shadow Moth’s Final Attack – Part 1)",
+        "Strikeback (Shadow Moth’s Final Attack – Part 2)"
+      ],
+      "source_ids": [
+        "season4"
+      ],
+      "coverage": "lista completa publicada pelo site oficial"
+    },
+    {
+      "season": 5,
+      "episode_count": 27,
+      "episode_titles": [
+        "Evolution",
+        "Multiplication",
+        "Destruction",
+        "Jubilation",
+        "Illusion",
+        "Determination",
+        "Passion",
+        "Reunion",
+        "Elation",
+        "Transmission (The Kwamis’ choice – Part 1)",
+        "Deflagration (The Kwamis’ choice – Part 2)",
+        "Perfection",
+        "Migration",
+        "Derision",
+        "Intuition",
+        "Protection",
+        "Adoration",
+        "Emotion",
+        "Pretension",
+        "Revelation",
+        "Confrontation",
+        "Collusion",
+        "Revolution",
+        "Representation",
+        "Conformation (The final day – Part 1)",
+        "Re-Creation (The final day – Part 2)",
+        "Action"
+      ],
+      "source_ids": [
+        "season5"
+      ],
+      "coverage": "lista publicada pelo site oficial; o guia apresenta 27 títulos, incluindo Action"
+    },
+    {
+      "season": 6,
+      "episode_count": 26,
+      "episode_titles": [
+        "Noé",
+        "Grendiaper",
+        "Vampigami",
+        "A Fairy Good Night",
+        "Lady Chaos"
+      ],
+      "titles_are_partial": true,
+      "source_ids": [
+        "season6_news",
+        "season6_launch",
+        "season67_order"
+      ],
+      "coverage": "parcial: apenas títulos explicitamente citados nos comunicados oficiais consultados; não é a lista completa"
+    },
+    {
+      "season": 7,
+      "episode_count": 26,
+      "episode_titles": [],
+      "titles_are_partial": true,
+      "premiere_dates": {
+        "Brazil": "2026-10-30",
+        "France": "2026-11-01",
+        "Europe_Middle_East_Africa": "2026-11-14",
+        "US_and_Latin_America_Disney_Channel": "2026-11-20",
+        "Disney_Plus": "2026-11-21"
+      },
+      "source_ids": [
+        "season7_dates",
+        "season67_order"
+      ],
+      "coverage": "temporada anunciada e estreada; guia de episódios completo ainda não incorporado nesta versão"
+    }
+  ],
+  "spoiler_policy": "Perguntar ou respeitar o nível de spoiler escolhido pela interface. Ao responder sobre temporadas 6 e 7, indicar a data de atualização e a cobertura parcial."
+}

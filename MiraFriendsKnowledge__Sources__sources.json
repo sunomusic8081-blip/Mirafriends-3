@@ -1,0 +1,258 @@
+{
+  "updated_at": "2026-12-05",
+  "sources": {
+    "official_about": {
+      "title": "Miraculous — About the TV Series",
+      "url": "https://miraculous.com/about-the-tv-series/",
+      "publisher": "Miraculous official website",
+      "type": "official_primary",
+      "accessed": "2026-12-04",
+      "use": "Premissa da série, identidade secreta e resumos oficiais das temporadas 1–7."
+    },
+    "tikki": {
+      "title": "Tikki — Miraculous Ladybug Wiki",
+      "url": "https://miraculousladybug.fandom.com/wiki/Tikki",
+      "publisher": "Wiki Fandom",
+      "type": "secondary_community",
+      "accessed": "2026-12-04",
+      "use": "Traços de personalidade e caracterização de Tikki."
+    },
+    "plagg": {
+      "title": "Plagg — Wiki Miraculous Ladybug (PT-BR)",
+      "url": "https://miraculousladybug.fandom.com/pt-br/wiki/Plagg",
+      "publisher": "Wiki Fandom",
+      "type": "secondary_community",
+      "accessed": "2026-12-04",
+      "use": "Habilidades e traços de Plagg; conferir episódios para confirmação."
+    },
+    "sass": {
+      "title": "Sass — Miraculous Ladybug Wiki",
+      "url": "https://miraculousladybug.fandom.com/wiki/Sass",
+      "publisher": "Wiki Fandom",
+      "type": "secondary_community",
+      "accessed": "2026-12-04",
+      "use": "Caracterização de Sass, Intuição, Segunda Chance e relações com os Kwamis."
+    },
+    "pollen": {
+      "title": "Pollen — Wiki Miraculous Ladybug (PT-BR)",
+      "url": "https://miraculousladybug.fandom.com/pt-br/wiki/Pollen",
+      "publisher": "Wiki Fandom",
+      "type": "secondary_community",
+      "accessed": "2026-12-04",
+      "use": "Poder, Miraculous, portadora e caracterização de Pollen."
+    },
+    "roaar": {
+      "title": "Roaar — Miraculous Ladybug Wiki",
+      "url": "https://miraculousladybug.fandom.com/wiki/Roaar",
+      "publisher": "Wiki Fandom",
+      "type": "secondary_community",
+      "accessed": "2026-12-04",
+      "use": "Caracterização de Roaar, Miraculous do Tigre, poder Clout e portadora."
+    },
+    "daizzi": {
+      "title": "Daizzi — Miraculous Ladybug Wiki",
+      "url": "https://miraculousladybug.fandom.com/wiki/Daizzi",
+      "publisher": "Wiki Fandom",
+      "type": "secondary_community",
+      "accessed": "2026-12-04",
+      "use": "Traços de Daizzi, Miraculous do Porco e poder Gift."
+    },
+    "mullo": {
+      "title": "Mullo — Miraculous Ladybug Wiki",
+      "url": "https://miraculousladybug.fandom.com/wiki/Mullo",
+      "publisher": "Wiki Fandom",
+      "type": "secondary_community",
+      "accessed": "2026-12-04",
+      "use": "Miraculous do Rato, Multitude e portadora conhecida."
+    },
+    "longg": {
+      "title": "Longg — Wiki Miraculous Ladybug (PT-BR)",
+      "url": "https://miraculousladybug.fandom.com/pt-br/wiki/Longg",
+      "publisher": "Wiki Fandom",
+      "type": "secondary_community",
+      "accessed": "2026-12-04",
+      "use": "Miraculous do Dragão, conceito de Perfeição e poder elemental."
+    },
+    "fluff": {
+      "title": "Fluff — Miraculous Ladybug Wiki",
+      "url": "https://miraculousladybug.fandom.com/wiki/Fluff",
+      "publisher": "Wiki Fandom",
+      "type": "secondary_community",
+      "accessed": "2026-12-04",
+      "use": "Miraculous do Coelho, poder Burrow e portadora Alix."
+    },
+    "xuppu": {
+      "title": "Xuppu — Miraculous Ladybug Wiki",
+      "url": "https://miraculousladybug.fandom.com/wiki/Xuppu",
+      "publisher": "Wiki Fandom",
+      "type": "secondary_community",
+      "accessed": "2026-12-04",
+      "use": "Miraculous do Macaco, Uproar, Kim e traços de personalidade."
+    },
+    "orikko": {
+      "title": "Orikko — Miraculous Ladybug Wiki",
+      "url": "https://miraculousladybug.fandom.com/wiki/Orikko",
+      "publisher": "Wiki Fandom",
+      "type": "secondary_community",
+      "accessed": "2026-12-04",
+      "use": "Miraculous do Galo, Sublimation, Marc e traços de personalidade."
+    },
+    "barkk": {
+      "title": "Barkk — Miraculous Ladybug Wiki",
+      "url": "https://miraculousladybug.fandom.com/wiki/Barkk",
+      "publisher": "Wiki Fandom",
+      "type": "secondary_community",
+      "accessed": "2026-12-04",
+      "use": "Miraculous do Cão, Fetch, Sabrina e traços de personalidade."
+    },
+    "stompp": {
+      "title": "Stompp — Miraculous Ladybug Wiki",
+      "url": "https://miraculousladybug.fandom.com/wiki/Stompp",
+      "publisher": "Wiki Fandom",
+      "type": "secondary_community",
+      "accessed": "2026-12-04",
+      "use": "Miraculous do Boi, Resistance e portador conhecido."
+    },
+    "ziggy": {
+      "title": "Ziggy — Miraculous Ladybug Wiki",
+      "url": "https://miraculousladybug.fandom.com/wiki/Ziggy",
+      "publisher": "Wiki Fandom",
+      "type": "secondary_community",
+      "accessed": "2026-12-04",
+      "use": "Miraculous da Cabra, Genesis, personalidade e relação com outros Kwamis."
+    },
+    "genesis": {
+      "title": "Genesis — Miraculous Ladybug Wiki",
+      "url": "https://miraculousladybug.fandom.com/wiki/Genesis",
+      "publisher": "Wiki Fandom",
+      "type": "secondary_community",
+      "accessed": "2026-12-04",
+      "use": "Descrição do poder Genesis."
+    },
+    "dog_miraculous": {
+      "title": "Dog Miraculous — Miraculous Ladybug Wiki",
+      "url": "https://miraculousladybug.fandom.com/wiki/Dog_Miraculous",
+      "publisher": "Wiki Fandom",
+      "type": "secondary_community",
+      "accessed": "2026-12-04",
+      "use": "Joia, arma, poder e portadora do Miraculous do Cão."
+    },
+    "fetch": {
+      "title": "Fetch — Miraculous Ladybug Wiki",
+      "url": "https://miraculousladybug.fandom.com/wiki/Fetch",
+      "publisher": "Wiki Fandom",
+      "type": "secondary_community",
+      "accessed": "2026-12-04",
+      "use": "Funcionamento do poder Fetch."
+    },
+    "season1": {
+      "title": "Season 1 — Miraculous official episode guide",
+      "url": "https://miraculous.com/season-1/",
+      "publisher": "Miraculous official website",
+      "type": "official_primary",
+      "accessed": "2026-12-04",
+      "use": "Lista oficial de episódios da temporada 1."
+    },
+    "season2": {
+      "title": "Season 2 — Miraculous official episode guide",
+      "url": "https://miraculous.com/season-2/",
+      "publisher": "Miraculous official website",
+      "type": "official_primary",
+      "accessed": "2026-12-04",
+      "use": "Lista oficial de episódios da temporada 2."
+    },
+    "season3": {
+      "title": "Season 3 — Miraculous official episode guide",
+      "url": "https://miraculous.com/season-3/",
+      "publisher": "Miraculous official website",
+      "type": "official_primary",
+      "accessed": "2026-12-04",
+      "use": "Lista oficial de episódios da temporada 3."
+    },
+    "season4": {
+      "title": "Season 4 — Miraculous official episode guide",
+      "url": "https://miraculous.com/season-4/",
+      "publisher": "Miraculous official website",
+      "type": "official_primary",
+      "accessed": "2026-12-04",
+      "use": "Lista oficial de episódios da temporada 4."
+    },
+    "season5": {
+      "title": "Season 5 — Miraculous official episode guide",
+      "url": "https://miraculous.com/season-5/",
+      "publisher": "Miraculous official website",
+      "type": "official_primary",
+      "accessed": "2026-12-04",
+      "use": "Lista oficial de episódios da temporada 5."
+    },
+    "season6_news": {
+      "title": "Miraculous Ladybug Is Back And A Powerful New Player Enters Paris",
+      "url": "https://miraculous.com/miraculous-season-6-new-episodes/",
+      "publisher": "Miraculous official website",
+      "type": "official_primary",
+      "accessed": "2026-12-04",
+      "use": "Informações oficiais sobre o bloco de episódios da temporada 6 lançado em 2026 e Noé Luxus."
+    },
+    "season6_launch": {
+      "title": "From a Sketch to a Global Hero: Miraculous Ladybug Enters a Bold New Era",
+      "url": "https://miraculous.com/from-sketch-to-global-hero/",
+      "publisher": "Miraculous official website",
+      "type": "official_primary",
+      "accessed": "2026-12-04",
+      "use": "Anúncio oficial do lançamento da temporada 6 em 2025."
+    },
+    "season7_dates": {
+      "title": "Miraculous Season 7: Global Premiere Dates Revealed",
+      "url": "https://miraculous.com/miraculous-season-7-global-premiere-dates/",
+      "publisher": "Miraculous official website",
+      "type": "official_primary",
+      "accessed": "2026-12-04",
+      "use": "Data de estreia mundial da temporada 7, número de episódios e premissa."
+    },
+    "season67_order": {
+      "title": "Disney Branded Television Acquires Seasons 6 and 7 of Miraculous",
+      "url": "https://miraculous.com/disney-branded-television-acquires-seasons-6-and-7/",
+      "publisher": "Miraculous official website",
+      "type": "official_primary",
+      "accessed": "2026-12-04",
+      "use": "Formato anunciado de 26 episódios para as temporadas 6 e 7."
+    },
+    "wiki_kwamis": {
+      "title": "Kwamis — Miraculous Ladybug Wiki",
+      "url": "https://miraculousladybug.fandom.com/wiki/Kwamis",
+      "publisher": "Miraculous Ladybug Wiki (comunidade Fandom)",
+      "type": "secondary_community",
+      "accessed": "2026-12-04",
+      "use": "Índice comunitário secundário para conferir lista de Kwamis, conceitos, joias e poderes; não é fonte oficial."
+    },
+    "wiki_kwamis_pt": {
+      "title": "Kwamis — Wiki Miraculous Ladybug (PT-BR)",
+      "url": "https://miraculousladybug.fandom.com/pt-br/wiki/Kwamis",
+      "publisher": "Wiki Miraculous Ladybug (comunidade Fandom)",
+      "type": "secondary_community",
+      "accessed": "2026-12-04",
+      "use": "Conferência terminológica comunitária em português; não é fonte oficial e traduções podem variar."
+    },
+    "this_build": {
+      "title": "MiraFriends 1.0 — arquivos desta entrega",
+      "url": "",
+      "publisher": "Implementação local do MiraFriends 1.0",
+      "type": "primary_project_artifact",
+      "accessed": "2026-12-05",
+      "use": "Evidência de recursos implementados no núcleo local de conhecimento, interface, API, sessão, importação administrativa e PWA."
+    },
+    "user_spec": {
+      "title": "Prompt Mestre — Banco de Conhecimento da IA Local do MiraFriends",
+      "url": "",
+      "publisher": "Especificação fornecida pelo proprietário do projeto",
+      "type": "project_requirements",
+      "accessed": "2026-12-05",
+      "use": "Requisitos desejados, limites e funcionalidades futuras; não é prova de que todos os módulos sociais estejam implementados."
+    }
+  },
+  "source_policy": {
+    "official_primary": "Preferir para sinopses, anúncios, datas e guias publicados pela franquia.",
+    "secondary_community": "Wikis comunitárias são índices editáveis; usar com confiança marcada e revisar contra episódios/material oficial.",
+    "interpretation": "A camada de estilo conversacional é interpretação criada para este pacote, não diálogo canônico."
+  }
+}

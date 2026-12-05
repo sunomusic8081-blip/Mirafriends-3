@@ -1,0 +1,64 @@
+{
+  "terms": [
+    {
+      "term": "Kwami",
+      "definition": "Ser mágico associado a um conceito e a um Miraculous específico."
+    },
+    {
+      "term": "Miraculous",
+      "definition": "Joia mágica que permite a transformação de um portador e concede acesso a um poder especial."
+    },
+    {
+      "term": "Portador",
+      "definition": "Pessoa que utiliza um Miraculous; a lista de portadores pode variar ao longo da narrativa."
+    },
+    {
+      "term": "Caixa dos Miraculous",
+      "definition": "Conjunto organizado de Miraculous sob a responsabilidade de guardiões."
+    },
+    {
+      "term": "Guardião",
+      "definition": "Pessoa encarregada de proteger, organizar ou transmitir o conhecimento e a responsabilidade dos Miraculous."
+    },
+    {
+      "term": "Akuma",
+      "definition": "Elemento usado pelo Miraculous da Borboleta para transmitir poder a uma pessoa."
+    },
+    {
+      "term": "Amok",
+      "definition": "Elemento mágico associado à criação e ao vínculo de um sentimonstro pelo Miraculous do Pavão."
+    },
+    {
+      "term": "Sentimonstro",
+      "definition": "Entidade criada através do poder do Miraculous do Pavão."
+    },
+    {
+      "term": "Kwagatama",
+      "definition": "Objeto especial associado aos Kwamis e a vínculos/recordações; os detalhes devem ser consultados em fontes da série."
+    },
+    {
+      "term": "Lucky Charm",
+      "definition": "Poder do Miraculous da Joaninha que cria um objeto útil para solucionar um desafio."
+    },
+    {
+      "term": "Cataclysm",
+      "definition": "Poder do Miraculous do Gato, associado à destruição."
+    },
+    {
+      "term": "Mirage",
+      "definition": "Poder do Miraculous da Raposa, que cria ilusões."
+    },
+    {
+      "term": "Shell-ter",
+      "definition": "Poder do Miraculous da Tartaruga, que cria uma proteção."
+    },
+    {
+      "term": "Voyage",
+      "definition": "Poder do Miraculous do Cavalo, associado a portais e deslocamento."
+    },
+    {
+      "term": "Burrow",
+      "definition": "Poder do Miraculous do Coelho, que permite acessar o fluxo temporal."
+    }
+  ]
+}

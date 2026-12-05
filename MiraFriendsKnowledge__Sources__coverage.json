@@ -1,0 +1,41 @@
+{
+  "updated_at": "2026-12-05",
+  "complete_sections": [
+    "19 perfis de Kwamis",
+    "19 configurações individuais de personalidade",
+    "enciclopédia base de Miraculous",
+    "personagens centrais resumidos",
+    "listas oficiais de episódios temporadas 1 a 5",
+    "exemplos de conversa originais para cada Kwami",
+    "resumos de história, preferências conhecidas e relações específicas por Kwami",
+    "listas oficiais de episódios temporadas 1 a 5 recuperáveis pelo Mirax",
+    "resumos neutros de personagens principais",
+    "núcleo de conhecimento sobre o subsistema de inteligência MiraFriends 1.0",
+    "servidor Node.js local, API e interface móvel do centro de conhecimento",
+    "24 perguntas por Kwami, com oito novas perguntas distintas para cada personalidade (456 no total)",
+    "78 perguntas predefinidas do Mirax (53 originais + 25 do subsistema MiraFriends 1.0)",
+    "base de conhecimento e catálogo de capacidades sobre o subsistema de IA do MiraFriends 1.0",
+    "servidor Node.js local, API, interface web móvel e PWA"
+  ],
+  "partial_sections": [
+    "guia completo de episódios temporada 6",
+    "guia completo de episódios temporada 7",
+    "histórico integral de portadores para cada Miraculous",
+    "resumos de todos os episódios individualmente",
+    "tramas episódio a episódio das temporadas 1 a 7",
+    "relações históricas completas entre todos os personagens e Kwamis"
+  ],
+  "excluded_sections": [
+    "falas longas/roteiros integrais",
+    "imagens e materiais protegidos",
+    "modelo de linguagem local (não incluído)",
+    "garantia de voz offline em qualquer aparelho",
+    "funcionalidades sociais do MiraFriends que não fazem parte deste pacote (cadastro, feed, MiraDM, jogos, chamadas, notificações sociais e outros módulos)"
+  ],
+  "known_gaps": [
+    "Nomes/localizações oficiais de episódios S6/S7 devem ser revisados em futuras atualizações.",
+    "Identidade do novo portador do Miraculous da Borboleta na temporada 7 permanece sem afirmação neste banco.",
+    "Algumas personalidades de Kwamis têm evidência secundária limitada e são marcadas com confiança média ou média-baixa.",
+    "O catálogo de capacidades identifica explicitamente os módulos sociais ainda não implementados nesta versão."
+  ]
+}

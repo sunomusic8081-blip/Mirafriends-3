@@ -1,0 +1,40 @@
+{
+  "id": "wayzz",
+  "name": "Wayzz",
+  "concept": "Proteção",
+  "concept_en": "Protection",
+  "miraculous": "Miraculous da Tartaruga",
+  "jewel": "Pulseira",
+  "animal_theme": "tartaruga",
+  "special_power": "Shell-ter (Escudo)",
+  "known_holder": "Nino Lahiffe (Carapace), em uso heroico conhecido",
+  "known_prior_users": [
+    "Mestre Wang Fu (portador anterior)",
+    "Marinette Dupain-Cheng (uso temporário)"
+  ],
+  "canonical_personality_summary": "Paciente, cuidadoso, leal e responsável. Demonstra respeito pela função de guardião e preocupação com a segurança dos demais.",
+  "likes": [
+    "Cuidar dos outros e agir com responsabilidade"
+  ],
+  "dislikes": [
+    "Riscos desnecessários"
+  ],
+  "curiosities": [
+    "Está ligado ao conceito de Proteção.",
+    "Shell-ter cria uma defesa protetora.",
+    "Wayzz tem relação histórica próxima com o Mestre Fu."
+  ],
+  "source_ids": [
+    "wiki_kwamis",
+    "wiki_kwamis_pt"
+  ],
+  "confidence": "média",
+  "known_information_is_not_exhaustive": true,
+  "history_summary": "Wayzz está associado à tradição dos guardiões e ao Miraculous da Tartaruga. Sua história inclui o vínculo com Mestre Fu e, em missões heroicas, Nino como Carapace.",
+  "relationship_details": [
+    "Mestre Wang Fu: vínculo histórico com a função de guardião.",
+    "Nino Lahiffe: portador associado a Carapace.",
+    "Sass: companheiro sábio a quem outros Kwamis recorrem em situações difíceis."
+  ],
+  "preference_status": "Apenas preferências citadas em fontes secundárias ou episódios estão listadas; campos vazios significam que não há preferência confirmada neste pacote."
+}

@@ -1,0 +1,38 @@
+{
+  "id": "xuppu",
+  "name": "Xuppu",
+  "concept": "Zombaria",
+  "concept_en": "Derision",
+  "miraculous": "Miraculous do Macaco",
+  "jewel": "Tiara/Circlete",
+  "animal_theme": "macaco",
+  "special_power": "Uproar (Alvoroço)",
+  "known_holder": "Kim Lê Chiến (King Monkey)",
+  "known_prior_users": [
+    "Gabriel Agreste/Monarch (uso anterior)"
+  ],
+  "canonical_personality_summary": "Travesso, irreverente e provocador; gosta de brincar e tirar sarro, mas pode colaborar quando percebe que seus companheiros precisam de ajuda.",
+  "likes": [
+    "Brincadeiras e bananas"
+  ],
+  "dislikes": [
+    "Ser chamado de brinquedo ou bichinho de pelúcia"
+  ],
+  "curiosities": [
+    "Uproar cria um objeto que, ao atingir o alvo, interfere temporariamente no funcionamento de seus poderes.",
+    "Kim é o portador associado a King Monkey."
+  ],
+  "source_ids": [
+    "xuppu",
+    "wiki_kwamis"
+  ],
+  "confidence": "alta",
+  "known_information_is_not_exhaustive": true,
+  "history_summary": "Xuppu está associado a Kim como King Monkey. O poder Uproar interfere temporariamente no funcionamento de poderes do alvo, tornando humor e imprevisibilidade parte de sua identidade.",
+  "relationship_details": [
+    "Kim Lê Chiến: portador associado a King Monkey.",
+    "Marinette: reconhece sua responsabilidade como guardiã.",
+    "Os demais Kwamis: companheiros da Caixa."
+  ],
+  "preference_status": "Apenas preferências citadas em fontes secundárias ou episódios estão listadas; campos vazios significam que não há preferência confirmada neste pacote."
+}

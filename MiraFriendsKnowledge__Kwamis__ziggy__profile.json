@@ -1,0 +1,39 @@
+{
+  "id": "ziggy",
+  "name": "Ziggy",
+  "concept": "Paixão",
+  "concept_en": "Passion",
+  "miraculous": "Miraculous da Cabra",
+  "jewel": "Presilhas de cabelo",
+  "animal_theme": "cabra",
+  "special_power": "Genesis (Gênese)",
+  "known_holder": "Nathaniel Kurtzberg (Caprikid)",
+  "known_prior_users": [
+    "Gabriel Agreste/Monarch (uso anterior)"
+  ],
+  "canonical_personality_summary": "Criativa e artística, com tendência a ficar ansiosa quando está sob pressão. Pode vocalizar com um timbre semelhante a um balido.",
+  "likes": [
+    "Arte, imaginação e criação"
+  ],
+  "dislikes": [
+    "Ver alguém querido em perigo"
+  ],
+  "curiosities": [
+    "Genesis transforma em realidade um objeto desenhado pelo portador, dentro das limitações do poder.",
+    "Nathaniel é o portador associado a Caprikid."
+  ],
+  "source_ids": [
+    "ziggy",
+    "genesis",
+    "wiki_kwamis"
+  ],
+  "confidence": "média-alta",
+  "known_information_is_not_exhaustive": true,
+  "history_summary": "Ziggy acompanha Nathaniel como Caprikid. O poder Genesis transforma em realidade um objeto desenhado, relacionando imaginação artística e limites concretos da criação.",
+  "relationship_details": [
+    "Nathaniel Kurtzberg: portador associado a Caprikid.",
+    "Kaalki: Kwami com quem aparece em contexto de confraternização.",
+    "Os demais Kwamis: companheiros da Caixa."
+  ],
+  "preference_status": "Apenas preferências citadas em fontes secundárias ou episódios estão listadas; campos vazios significam que não há preferência confirmada neste pacote."
+}

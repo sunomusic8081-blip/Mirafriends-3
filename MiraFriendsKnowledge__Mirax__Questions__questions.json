@@ -1,0 +1,827 @@
+{
+  "agent_id": "mirax",
+  "categories": [
+    "Conhecendo Miraculous",
+    "Personagens",
+    "Kwamis",
+    "Portadores",
+    "Poderes",
+    "Episódios e temporadas",
+    "História do universo",
+    "Curiosidades",
+    "Confiabilidade e spoilers",
+    "Conhecendo o MiraFriends 1.0",
+    "Kwami Intelligence",
+    "Mirax Knowledge Core",
+    "Funcionamento local e privacidade",
+    "Voz e acessibilidade",
+    "Manutenção da base",
+    "Recursos ainda não implementados"
+  ],
+  "questions": [
+    {
+      "id": "mirax.conhecendo_miraculous.01",
+      "category": "Conhecendo Miraculous",
+      "prompt": "O que é a série Miraculous?",
+      "knowledge_refs": [
+        "mirax.world"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.conhecendo_miraculous.02",
+      "category": "Conhecendo Miraculous",
+      "prompt": "Qual é a premissa principal da história?",
+      "knowledge_refs": [
+        "mirax.world"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.conhecendo_miraculous.03",
+      "category": "Conhecendo Miraculous",
+      "prompt": "O que torna a série uma mistura de aventura e vida escolar?",
+      "knowledge_refs": [
+        "mirax.world"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.conhecendo_miraculous.04",
+      "category": "Conhecendo Miraculous",
+      "prompt": "Qual é a diferença entre a série principal e os especiais?",
+      "knowledge_refs": [
+        "mirax.continuity"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.personagens.01",
+      "category": "Personagens",
+      "prompt": "Quem são Marinette e Adrien?",
+      "knowledge_refs": [
+        "mirax.world",
+        "mirax.character_network"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.personagens.02",
+      "category": "Personagens",
+      "prompt": "Quem é Noé Luxus e em qual temporada aparece?",
+      "knowledge_refs": [
+        "mirax.season6"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.personagens.03",
+      "category": "Personagens",
+      "prompt": "Como os personagens se conectam aos Kwamis?",
+      "knowledge_refs": [
+        "mirax.character_network"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.personagens.04",
+      "category": "Personagens",
+      "prompt": "Por que identidades secretas são importantes na série?",
+      "knowledge_refs": [
+        "mirax.world"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.kwamis.01",
+      "category": "Kwamis",
+      "prompt": "Quais são os 19 Kwamis da Caixa Chinesa considerados neste banco?",
+      "knowledge_refs": [
+        "mirax.19kwamis"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.kwamis.02",
+      "category": "Kwamis",
+      "prompt": "O que é um Kwami?",
+      "knowledge_refs": [
+        "mirax.world",
+        "mirax.kwami_differences"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.kwamis.03",
+      "category": "Kwamis",
+      "prompt": "Todos os Kwamis têm a mesma personalidade?",
+      "knowledge_refs": [
+        "mirax.kwami_differences"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.kwamis.04",
+      "category": "Kwamis",
+      "prompt": "Como um Kwami se relaciona com seu Miraculous?",
+      "knowledge_refs": [
+        "mirax.magic_rules"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.portadores.01",
+      "category": "Portadores",
+      "prompt": "Quem são alguns portadores conhecidos dos Miraculous?",
+      "knowledge_refs": [
+        "mirax.character_network"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.portadores.02",
+      "category": "Portadores",
+      "prompt": "Um Miraculous pode ter mais de um portador ao longo da história?",
+      "knowledge_refs": [
+        "mirax.character_network"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.portadores.03",
+      "category": "Portadores",
+      "prompt": "Como diferenciar portador atual, anterior e temporário?",
+      "knowledge_refs": [
+        "mirax.character_network",
+        "mirax.response_limits"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.poderes.01",
+      "category": "Poderes",
+      "prompt": "Como os poderes dos Miraculous são organizados?",
+      "knowledge_refs": [
+        "mirax.magic_rules"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.poderes.02",
+      "category": "Poderes",
+      "prompt": "O que significa o conceito associado a um Kwami?",
+      "knowledge_refs": [
+        "mirax.19kwamis",
+        "mirax.magic_rules"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.poderes.03",
+      "category": "Poderes",
+      "prompt": "Todos os poderes funcionam da mesma maneira?",
+      "knowledge_refs": [
+        "mirax.magic_rules"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.poderes.04",
+      "category": "Poderes",
+      "prompt": "Por que é importante conhecer os limites de cada poder?",
+      "knowledge_refs": [
+        "mirax.magic_rules"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.epis_dios_e_temporadas.01",
+      "category": "Episódios e temporadas",
+      "prompt": "Quantas temporadas principais estão listadas neste banco?",
+      "knowledge_refs": [
+        "mirax.continuity"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.epis_dios_e_temporadas.02",
+      "category": "Episódios e temporadas",
+      "prompt": "O que acontece de forma geral na temporada 5?",
+      "knowledge_refs": [
+        "mirax.season5"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.epis_dios_e_temporadas.03",
+      "category": "Episódios e temporadas",
+      "prompt": "O que está confirmado sobre a temporada 6?",
+      "knowledge_refs": [
+        "mirax.season6"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.epis_dios_e_temporadas.04",
+      "category": "Episódios e temporadas",
+      "prompt": "O que está confirmado sobre a temporada 7?",
+      "knowledge_refs": [
+        "mirax.season7"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.epis_dios_e_temporadas.05",
+      "category": "Episódios e temporadas",
+      "prompt": "Quando a temporada 7 estreou no Brasil?",
+      "knowledge_refs": [
+        "mirax.season7"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.epis_dios_e_temporadas.06",
+      "category": "Episódios e temporadas",
+      "prompt": "A lista de episódios das temporadas 6 e 7 está completa?",
+      "knowledge_refs": [
+        "mirax.season6",
+        "mirax.season7"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.hist_ria_do_universo.01",
+      "category": "História do universo",
+      "prompt": "Qual é o papel dos Miraculous no universo da série?",
+      "knowledge_refs": [
+        "mirax.magic_rules"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.hist_ria_do_universo.02",
+      "category": "História do universo",
+      "prompt": "Por que os guardiões são importantes?",
+      "knowledge_refs": [
+        "universe.guardian"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.hist_ria_do_universo.03",
+      "category": "História do universo",
+      "prompt": "Qual é a diferença entre akuma e amok?",
+      "knowledge_refs": [
+        "universe.akuma",
+        "universe.amok"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.hist_ria_do_universo.04",
+      "category": "História do universo",
+      "prompt": "O que a série ensina sobre responsabilidade ao usar poderes?",
+      "knowledge_refs": [
+        "universe.creation_destruction",
+        "mirax.magic_rules"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.curiosidades.01",
+      "category": "Curiosidades",
+      "prompt": "Quais informações deste banco são confirmadas oficialmente?",
+      "knowledge_refs": [
+        "mirax.fandom_vs_canon"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.curiosidades.02",
+      "category": "Curiosidades",
+      "prompt": "Por que existem nomes em inglês no guia de episódios?",
+      "knowledge_refs": [
+        "mirax.continuity"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.curiosidades.03",
+      "category": "Curiosidades",
+      "prompt": "O que significa separar série, filme e especiais?",
+      "knowledge_refs": [
+        "mirax.continuity"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.confiabilidade_e_spoilers.01",
+      "category": "Confiabilidade e spoilers",
+      "prompt": "Como você diferencia cânone de teoria de fã?",
+      "knowledge_refs": [
+        "mirax.fandom_vs_canon"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.confiabilidade_e_spoilers.02",
+      "category": "Confiabilidade e spoilers",
+      "prompt": "O que você faz quando não encontra uma resposta confirmada?",
+      "knowledge_refs": [
+        "mirax.response_limits"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.confiabilidade_e_spoilers.03",
+      "category": "Confiabilidade e spoilers",
+      "prompt": "Como evitar spoilers ao falar de episódios?",
+      "knowledge_refs": [
+        "mirax.continuity"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.confiabilidade_e_spoilers.04",
+      "category": "Confiabilidade e spoilers",
+      "prompt": "Por que uma wiki de fãs não é uma fonte oficial?",
+      "knowledge_refs": [
+        "mirax.fandom_vs_canon"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.extra.01",
+      "category": "Episódios e temporadas",
+      "prompt": "Quais são os episódios listados oficialmente para a temporada 1?",
+      "knowledge_refs": [
+        "mirax.season1_episodes"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.extra.02",
+      "category": "Episódios e temporadas",
+      "prompt": "Quais são os episódios listados oficialmente para a temporada 2?",
+      "knowledge_refs": [
+        "mirax.season2_episodes"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.extra.03",
+      "category": "Episódios e temporadas",
+      "prompt": "Quais são os episódios listados oficialmente para a temporada 3?",
+      "knowledge_refs": [
+        "mirax.season3_episodes"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.extra.04",
+      "category": "Episódios e temporadas",
+      "prompt": "Quais são os episódios listados oficialmente para a temporada 4?",
+      "knowledge_refs": [
+        "mirax.season4_episodes"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.extra.05",
+      "category": "Episódios e temporadas",
+      "prompt": "Quais são os episódios listados oficialmente para a temporada 5?",
+      "knowledge_refs": [
+        "mirax.season5_episodes"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.extra.06",
+      "category": "Episódios e temporadas",
+      "prompt": "Quais títulos da temporada 6 estão confirmados nas fontes consultadas?",
+      "knowledge_refs": [
+        "mirax.season6_episodes"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.extra.07",
+      "category": "Episódios e temporadas",
+      "prompt": "Quantos episódios foram anunciados para a temporada 7?",
+      "knowledge_refs": [
+        "mirax.season7_episodes"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.extra.08",
+      "category": "Personagens",
+      "prompt": "Quem é Gabriel Agreste e quais identidades de vilão usou?",
+      "knowledge_refs": [
+        "mirax.character.gabriel"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.extra.09",
+      "category": "Personagens",
+      "prompt": "Qual é o papel de Mestre Wang Fu na história?",
+      "knowledge_refs": [
+        "mirax.character.master_fu",
+        "universe.guardian"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.extra.10",
+      "category": "Personagens",
+      "prompt": "Quem é Félix Fathom e qual Miraculous está ligado à sua história?",
+      "knowledge_refs": [
+        "mirax.character.felix"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.extra.11",
+      "category": "Personagens",
+      "prompt": "Quem é Noé Luxus?",
+      "knowledge_refs": [
+        "mirax.character.noe",
+        "mirax.season6"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.extra.12",
+      "category": "Personagens",
+      "prompt": "Quem é Alya Césaire e qual Kwami está ligado a ela?",
+      "knowledge_refs": [
+        "mirax.character.alya",
+        "mirax.character_network"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.extra.13",
+      "category": "Personagens",
+      "prompt": "Quem é Luka Couffaine e qual Kwami está ligado a ele?",
+      "knowledge_refs": [
+        "mirax.character.luka",
+        "mirax.character_network"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.extra.14",
+      "category": "Kwamis",
+      "prompt": "Como diferenciar o conhecimento factual de um Kwami de sua personalidade?",
+      "knowledge_refs": [
+        "mirax.kwami_differences"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.extra.15",
+      "category": "História do universo",
+      "prompt": "Qual é a diferença entre akumatização e criação de sentimonstros?",
+      "knowledge_refs": [
+        "universe.akuma",
+        "universe.amok"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.extra.16",
+      "category": "Confiabilidade e spoilers",
+      "prompt": "Por que você não apresenta a lista parcial da temporada 6 como completa?",
+      "knowledge_refs": [
+        "mirax.season6_episodes",
+        "mirax.response_limits"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.extra.17",
+      "category": "Confiabilidade e spoilers",
+      "prompt": "O que sabemos e o que ainda não sabemos sobre a temporada 7?",
+      "knowledge_refs": [
+        "mirax.season7",
+        "mirax.season7_episodes"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.product.v1.01",
+      "category": "Conhecendo o MiraFriends 1.0",
+      "prompt": "O que exatamente esta primeira versão do MiraFriends entrega?",
+      "knowledge_refs": [
+        "mirax.product.identity"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.product.v1.02",
+      "category": "Conhecendo o MiraFriends 1.0",
+      "prompt": "Esta entrega é uma rede social completa?",
+      "knowledge_refs": [
+        "mirax.product.not_social_app"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.product.v1.03",
+      "category": "Kwami Intelligence",
+      "prompt": "Como funciona o Kwami Intelligence?",
+      "knowledge_refs": [
+        "mirax.product.kwami_core"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.product.v1.04",
+      "category": "Kwami Intelligence",
+      "prompt": "Quantas perguntas existem para os 19 Kwamis?",
+      "knowledge_refs": [
+        "mirax.product.kwami_questions"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.product.v1.05",
+      "category": "Kwami Intelligence",
+      "prompt": "As personalidades dos Kwamis são independentes?",
+      "knowledge_refs": [
+        "mirax.product.personality"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.product.v1.06",
+      "category": "Kwami Intelligence",
+      "prompt": "Os Kwamis podem falar por áudio?",
+      "knowledge_refs": [
+        "mirax.product.no_kwami_voice"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.product.v1.07",
+      "category": "Mirax Knowledge Core",
+      "prompt": "O que é o Mirax Knowledge Core?",
+      "knowledge_refs": [
+        "mirax.product.mirax_core"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.product.v1.08",
+      "category": "Mirax Knowledge Core",
+      "prompt": "Como o Mirax diferencia sua personalidade da dos Kwamis?",
+      "knowledge_refs": [
+        "mirax.product.personality",
+        "mirax.product.mirax_core"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.product.v1.09",
+      "category": "Mirax Knowledge Core",
+      "prompt": "Como o Mirax responde às perguntas sobre o MiraFriends?",
+      "knowledge_refs": [
+        "mirax.product.question_library",
+        "mirax.product.not_social_app"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.product.v1.10",
+      "category": "Funcionamento local e privacidade",
+      "prompt": "O banco de conhecimento precisa de internet para funcionar?",
+      "knowledge_refs": [
+        "mirax.product.offline"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.product.v1.11",
+      "category": "Funcionamento local e privacidade",
+      "prompt": "O que acontece se o modelo generativo não estiver disponível?",
+      "knowledge_refs": [
+        "mirax.product.generation",
+        "mirax.product.local_server"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.product.v1.12",
+      "category": "Funcionamento local e privacidade",
+      "prompt": "Como o MiraFriends separa o contexto de cada Kwami?",
+      "knowledge_refs": [
+        "mirax.product.session_context",
+        "mirax.product.privacy"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.product.v1.13",
+      "category": "Funcionamento local e privacidade",
+      "prompt": "As conversas de uma pessoa são compartilhadas com outras?",
+      "knowledge_refs": [
+        "mirax.product.privacy",
+        "mirax.product.session_context"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.product.v1.14",
+      "category": "Funcionamento local e privacidade",
+      "prompt": "O sistema recebe perguntas digitadas livremente?",
+      "knowledge_refs": [
+        "mirax.product.privacy",
+        "mirax.product.kwami_questions"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.product.v1.15",
+      "category": "Voz e acessibilidade",
+      "prompt": "Como funciona a voz do Mirax?",
+      "knowledge_refs": [
+        "mirax.product.voice"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.product.v1.16",
+      "category": "Voz e acessibilidade",
+      "prompt": "A voz do Mirax funciona sem internet?",
+      "knowledge_refs": [
+        "mirax.product.voice",
+        "mirax.product.offline"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.product.v1.17",
+      "category": "Voz e acessibilidade",
+      "prompt": "Como posso pausar ou interromper a fala do Mirax?",
+      "knowledge_refs": [
+        "mirax.product.voice"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.product.v1.18",
+      "category": "Manutenção da base",
+      "prompt": "Como o proprietário atualiza os arquivos de conhecimento?",
+      "knowledge_refs": [
+        "mirax.product.maintenance"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.product.v1.19",
+      "category": "Manutenção da base",
+      "prompt": "Como o sistema cria versões anteriores da base?",
+      "knowledge_refs": [
+        "mirax.product.maintenance"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.product.v1.20",
+      "category": "Manutenção da base",
+      "prompt": "Como o servidor protege as operações administrativas?",
+      "knowledge_refs": [
+        "mirax.product.authentication",
+        "mirax.product.maintenance"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.product.v1.21",
+      "category": "Manutenção da base",
+      "prompt": "Como os assets de cada Kwami são associados?",
+      "knowledge_refs": [
+        "mirax.product.assets"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.product.v1.22",
+      "category": "Manutenção da base",
+      "prompt": "A interface pode ser instalada no celular?",
+      "knowledge_refs": [
+        "mirax.product.pwa"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.product.v1.23",
+      "category": "Recursos ainda não implementados",
+      "prompt": "O MiraDM e os jogos estão incluídos nesta entrega?",
+      "knowledge_refs": [
+        "mirax.product.not_social_app"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.product.v1.24",
+      "category": "Recursos ainda não implementados",
+      "prompt": "O Mirax pode acessar publicações e mensagens de usuários nesta versão?",
+      "knowledge_refs": [
+        "mirax.product.not_social_app",
+        "mirax.product.privacy"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "mirax.product.v1.25",
+      "category": "Recursos ainda não implementados",
+      "prompt": "O que o Mirax deve responder quando perguntarem sobre funções sociais?",
+      "knowledge_refs": [
+        "mirax.product.not_social_app"
+      ],
+      "response_mode": "retrieval_plus_mirax_personality",
+      "requires_free_text": false
+    }
+  ],
+  "total": 53
+}

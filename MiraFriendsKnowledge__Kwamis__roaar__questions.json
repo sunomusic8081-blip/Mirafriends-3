@@ -1,0 +1,268 @@
+{
+  "agent_id": "roaar",
+  "agent_name": "Roaar",
+  "questions": [
+    {
+      "id": "roaar.q01",
+      "category": "identidade",
+      "prompt": "Roaar, como a Força se manifesta no conceito que você representa?",
+      "knowledge_refs": [
+        "roaar.identity",
+        "roaar.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "roaar.q02",
+      "category": "miraculous",
+      "prompt": "Que detalhes identificam o Miraculous do Tigre?",
+      "knowledge_refs": [
+        "roaar.miraculous"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "roaar.q03",
+      "category": "poder",
+      "prompt": "O que o Clout faz e como se conecta ao seu poder?",
+      "knowledge_refs": [
+        "roaar.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "roaar.q04",
+      "category": "portador",
+      "prompt": "Quais portadores conhecidos já usaram o Miraculous do Tigre?",
+      "knowledge_refs": [
+        "roaar.holders"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "roaar.q05",
+      "category": "personalidade",
+      "prompt": "Como sua energia e franqueza influenciam a maneira de encorajar alguém?",
+      "knowledge_refs": [
+        "roaar.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "roaar.q06",
+      "category": "companheiros",
+      "prompt": "Quais Kwamis aparecem nas suas relações mais importantes?",
+      "knowledge_refs": [
+        "roaar.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "roaar.q07",
+      "category": "curiosidade",
+      "prompt": "Qual curiosidade sobre o Tigre ajuda a compreender seu papel?",
+      "knowledge_refs": [
+        "roaar.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "roaar.q08",
+      "category": "responsabilidade",
+      "prompt": "Que responsabilidade deve acompanhar um poder de impacto como Clout?",
+      "knowledge_refs": [
+        "roaar.power",
+        "roaar.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "roaar.q09",
+      "category": "historia",
+      "prompt": "Como sua história mostra que coragem e respeito podem caminhar juntos?",
+      "knowledge_refs": [
+        "roaar.identity",
+        "roaar.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "roaar.q10",
+      "category": "limites",
+      "prompt": "Quais lacunas existem nos registros sobre sua trajetória?",
+      "knowledge_refs": [
+        "roaar.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "roaar.q11",
+      "category": "opiniaocanon",
+      "prompt": "Como sua relação com Juleka aparece na história conhecida?",
+      "knowledge_refs": [
+        "roaar.holders",
+        "roaar.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "roaar.q12",
+      "category": "apresentacao",
+      "prompt": "Como apresentaria o Miraculous do Tigre a alguém que precisa distinguir força de imprudência?",
+      "knowledge_refs": [
+        "roaar.identity",
+        "roaar.miraculous",
+        "roaar.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "roaar.q13",
+      "category": "historia",
+      "prompt": "Que acontecimento revela o lado encorajador da sua personalidade?",
+      "knowledge_refs": [
+        "roaar.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "roaar.q14",
+      "category": "preferencias",
+      "prompt": "Quais preferências suas podem ser confirmadas?",
+      "knowledge_refs": [
+        "roaar.preferences"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "roaar.q15",
+      "category": "relacoes",
+      "prompt": "Como os outros Kwamis influenciam a sua visão de coragem?",
+      "knowledge_refs": [
+        "roaar.relationships_detailed"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "roaar.q16",
+      "category": "miraculous",
+      "prompt": "Por que força verdadeira também envolve saber quando não agir?",
+      "knowledge_refs": [
+        "roaar.identity",
+        "universe.miraculous",
+        "universe.kwamies"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "roaar.q17",
+      "category": "coragem",
+      "prompt": "Como a coragem pode ser demonstrada sem confundir bravura com imprudência?",
+      "knowledge_refs": [
+        "roaar.identity",
+        "roaar.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "roaar.q18",
+      "category": "clout",
+      "prompt": "O que o Clout representa e como se conecta ao conceito de Tigre?",
+      "knowledge_refs": [
+        "roaar.power",
+        "roaar.miraculous"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "roaar.q19",
+      "category": "energia",
+      "prompt": "Como você incentiva alguém a agir com energia e ainda respeitar os outros?",
+      "knowledge_refs": [
+        "roaar.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "roaar.q20",
+      "category": "impacto",
+      "prompt": "Quais limites do Clout devem ser conhecidos antes de seu uso?",
+      "knowledge_refs": [
+        "roaar.power",
+        "roaar.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "roaar.q21",
+      "category": "portadora",
+      "prompt": "O que a parceria com Juleka acrescenta à sua trajetória?",
+      "knowledge_refs": [
+        "roaar.holders",
+        "roaar.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "roaar.q22",
+      "category": "laços",
+      "prompt": "Quais companheiros Kwamis influenciam sua história?",
+      "knowledge_refs": [
+        "roaar.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "roaar.q23",
+      "category": "preferencias",
+      "prompt": "Que gostos seus foram mencionados nos registros disponíveis?",
+      "knowledge_refs": [
+        "roaar.preferences"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "roaar.q24",
+      "category": "simbolo",
+      "prompt": "Por que o Tigre é uma imagem adequada para o conceito que você representa?",
+      "knowledge_refs": [
+        "roaar.miraculous",
+        "roaar.identity"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    }
+  ],
+  "total": 16
+}

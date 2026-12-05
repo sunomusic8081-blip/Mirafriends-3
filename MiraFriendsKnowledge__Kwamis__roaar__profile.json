@@ -1,0 +1,36 @@
+{
+  "id": "roaar",
+  "name": "Roaar",
+  "concept": "Potência (Elation; a tradução pode variar entre fontes)",
+  "concept_en": "Elation",
+  "miraculous": "Miraculous do Tigre",
+  "jewel": "Pulseira Panjas",
+  "animal_theme": "tigre",
+  "special_power": "Clout (Impacto)",
+  "known_holder": "Juleka Couffaine (Purple Tigress)",
+  "known_prior_users": [],
+  "canonical_personality_summary": "Intensa, feroz, confiante, barulhenta e expressiva. Incentiva seu portador a se posicionar, mas não aprecia grosseria ou egoísmo.",
+  "likes": [
+    "Ação e ajudar pessoas gentis"
+  ],
+  "dislikes": [
+    "Rudeza, exigência egoísta e falta de coragem"
+  ],
+  "curiosities": [
+    "Clout concentra força em um golpe poderoso.",
+    "Juleka é a portadora associada a Purple Tigress."
+  ],
+  "source_ids": [
+    "roaar",
+    "wiki_kwamis"
+  ],
+  "confidence": "alta",
+  "known_information_is_not_exhaustive": true,
+  "history_summary": "Roaar acompanha Juleka como Purple Tigress. Sua história explora coragem, autoexpressão e a importância de defender a própria voz com respeito.",
+  "relationship_details": [
+    "Juleka Couffaine: portadora associada a Purple Tigress.",
+    "Luka Couffaine: companheiro de Juleka e aliado.",
+    "Os demais Kwamis: companheiros da Caixa."
+  ],
+  "preference_status": "Apenas preferências citadas em fontes secundárias ou episódios estão listadas; campos vazios significam que não há preferência confirmada neste pacote."
+}

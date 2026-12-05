@@ -1,0 +1,304 @@
+{
+  "schema_version": "1.0.0",
+  "agent_id": "mirax",
+  "scope": "Estado factual dos módulos do MiraFriends 1.0 reconstruído; módulos parciais não devem ser descritos como totalmente completos.",
+  "audit_status": "implementation_snapshot_2026-12-05",
+  "status_policy": {
+    "verified": "Só usar quando comprovado no código do aplicativo e/ou servidor e, quando necessário, testado.",
+    "partial": "Descrever apenas o que foi comprovado e declarar o que falta.",
+    "not_implemented": "Informar claramente que não existe na versão auditada.",
+    "pending_audit": "Não afirmar que a função existe; solicitar auditoria dos arquivos reais."
+  },
+  "required_sources": [
+    "capability-catalog.json",
+    "servidor e interface desta entrega"
+  ],
+  "modules": [
+    {
+      "id": "account_access",
+      "label": "Cadastro, login e autenticação",
+      "status": "implemented",
+      "verified_facts": [
+        "Cadastro username/senha; sessão JWT PostgreSQL; OWNER inicial por chave; recuperação por código."
+      ],
+      "required_evidence": [
+        "inspeção do código relacionado no aplicativo e no servidor",
+        "teste do fluxo real quando aplicável"
+      ],
+      "notes": "Cobertura inicial desta reconstrução. Consulte FEATURE_MATRIX.md e teste após configurar infraestrutura."
+    },
+    {
+      "id": "profiles",
+      "label": "Perfis e identidade do portador",
+      "status": "partial",
+      "verified_facts": [
+        "Perfil, bio, avatar/banner por IDs de mídia, privacidade e estatísticas básicas; não há verificação automatizada completa."
+      ],
+      "required_evidence": [
+        "inspeção do código relacionado no aplicativo e no servidor",
+        "teste do fluxo real quando aplicável"
+      ],
+      "notes": "Cobertura inicial desta reconstrução. Consulte FEATURE_MATRIX.md e teste após configurar infraestrutura."
+    },
+    {
+      "id": "miraculous",
+      "label": "Seleção e gerenciamento de Miraculous",
+      "status": "partial",
+      "verified_facts": [
+        "Catálogo dos 19, vínculo único por portador e criação de Miraculous customizado."
+      ],
+      "required_evidence": [
+        "inspeção do código relacionado no aplicativo e no servidor",
+        "teste do fluxo real quando aplicável"
+      ],
+      "notes": "Cobertura inicial desta reconstrução. Consulte FEATURE_MATRIX.md e teste após configurar infraestrutura."
+    },
+    {
+      "id": "posts",
+      "label": "Publicações",
+      "status": "partial",
+      "verified_facts": [
+        "Feed, publicação textual e vídeo por mídia, reação, salvar e edição/exclusão."
+      ],
+      "required_evidence": [
+        "inspeção do código relacionado no aplicativo e no servidor",
+        "teste do fluxo real quando aplicável"
+      ],
+      "notes": "Cobertura inicial desta reconstrução. Consulte FEATURE_MATRIX.md e teste após configurar infraestrutura."
+    },
+    {
+      "id": "comments",
+      "label": "Comentários e respostas",
+      "status": "partial",
+      "verified_facts": [
+        "Comentários, respostas, edição e exclusão; menções automáticas do Mirax ainda não integradas."
+      ],
+      "required_evidence": [
+        "inspeção do código relacionado no aplicativo e no servidor",
+        "teste do fluxo real quando aplicável"
+      ],
+      "notes": "Cobertura inicial desta reconstrução. Consulte FEATURE_MATRIX.md e teste após configurar infraestrutura."
+    },
+    {
+      "id": "stories",
+      "label": "MiraStorys",
+      "status": "partial",
+      "verified_facts": [
+        "Stories com expiração de 24 horas, visualização e reação; uploads dependem de S3."
+      ],
+      "required_evidence": [
+        "inspeção do código relacionado no aplicativo e no servidor",
+        "teste do fluxo real quando aplicável"
+      ],
+      "notes": "Cobertura inicial desta reconstrução. Consulte FEATURE_MATRIX.md e teste após configurar infraestrutura."
+    },
+    {
+      "id": "followers",
+      "label": "Seguidores",
+      "status": "partial",
+      "verified_facts": [
+        "Seguir, deixar de seguir e solicitação para perfis privados."
+      ],
+      "required_evidence": [
+        "inspeção do código relacionado no aplicativo e no servidor",
+        "teste do fluxo real quando aplicável"
+      ],
+      "notes": "Cobertura inicial desta reconstrução. Consulte FEATURE_MATRIX.md e teste após configurar infraestrutura."
+    },
+    {
+      "id": "friendships",
+      "label": "Amizades e solicitações",
+      "status": "partial",
+      "verified_facts": [
+        "Solicitações, aceitar/recusar, lista de amigos e remoção."
+      ],
+      "required_evidence": [
+        "inspeção do código relacionado no aplicativo e no servidor",
+        "teste do fluxo real quando aplicável"
+      ],
+      "notes": "Cobertura inicial desta reconstrução. Consulte FEATURE_MATRIX.md e teste após configurar infraestrutura."
+    },
+    {
+      "id": "miradm",
+      "label": "MiraDM e mensagens privadas",
+      "status": "partial",
+      "verified_facts": [
+        "Conversas diretas e grupos, mensagens persistidas, edição/exclusão, recibos e eventos de digitação; anexos dependem de S3."
+      ],
+      "required_evidence": [
+        "inspeção do código relacionado no aplicativo e no servidor",
+        "teste do fluxo real quando aplicável"
+      ],
+      "notes": "Cobertura inicial desta reconstrução. Consulte FEATURE_MATRIX.md e teste após configurar infraestrutura."
+    },
+    {
+      "id": "groups",
+      "label": "Grupos e conversas em grupo",
+      "status": "partial",
+      "verified_facts": [
+        "Conversas em grupo, participantes e mensagens em tempo real."
+      ],
+      "required_evidence": [
+        "inspeção do código relacionado no aplicativo e no servidor",
+        "teste do fluxo real quando aplicável"
+      ],
+      "notes": "Cobertura inicial desta reconstrução. Consulte FEATURE_MATRIX.md e teste após configurar infraestrutura."
+    },
+    {
+      "id": "miragames",
+      "label": "MiraGames",
+      "status": "partial",
+      "verified_facts": [
+        "Seis cenas Three.js e backend de lobby, jogadores, prontos, início, eventos, heartbeat e placares; multiplayer avançado ainda é limitado."
+      ],
+      "required_evidence": [
+        "inspeção do código relacionado no aplicativo e no servidor",
+        "teste do fluxo real quando aplicável"
+      ],
+      "notes": "Cobertura inicial desta reconstrução. Consulte FEATURE_MATRIX.md e teste após configurar infraestrutura."
+    },
+    {
+      "id": "kwami_system",
+      "label": "Sistema de interação com Kwamis",
+      "status": "partial",
+      "verified_facts": [
+        "19 personalidades, perguntas, consulta estruturada, conversa em texto, presença, nascimento após três dias e alimentação em ciclo de 48h."
+      ],
+      "required_evidence": [
+        "inspeção do código relacionado no aplicativo e no servidor",
+        "teste do fluxo real quando aplicável"
+      ],
+      "notes": "Cobertura inicial desta reconstrução. Consulte FEATURE_MATRIX.md e teste após configurar infraestrutura."
+    },
+    {
+      "id": "calls",
+      "label": "Chamadas de áudio/vídeo",
+      "status": "partial",
+      "verified_facts": [
+        "Criação e aceite de chamadas, sinalização Socket.IO e configuração ICE; requer permissões de dispositivo e TURN para redes restritivas."
+      ],
+      "required_evidence": [
+        "inspeção do código relacionado no aplicativo e no servidor",
+        "teste do fluxo real quando aplicável"
+      ],
+      "notes": "Cobertura inicial desta reconstrução. Consulte FEATURE_MATRIX.md e teste após configurar infraestrutura."
+    },
+    {
+      "id": "notifications",
+      "label": "Notificações",
+      "status": "partial",
+      "verified_facts": [
+        "Notificações persistentes, leitura e subscrição/envio Web Push quando VAPID está configurado."
+      ],
+      "required_evidence": [
+        "inspeção do código relacionado no aplicativo e no servidor",
+        "teste do fluxo real quando aplicável"
+      ],
+      "notes": "Cobertura inicial desta reconstrução. Consulte FEATURE_MATRIX.md e teste após configurar infraestrutura."
+    },
+    {
+      "id": "miraevents",
+      "label": "MiraEvents",
+      "status": "partial",
+      "verified_facts": [
+        "Criar, editar, excluir e participar de eventos."
+      ],
+      "required_evidence": [
+        "inspeção do código relacionado no aplicativo e no servidor",
+        "teste do fluxo real quando aplicável"
+      ],
+      "notes": "Cobertura inicial desta reconstrução. Consulte FEATURE_MATRIX.md e teste após configurar infraestrutura."
+    },
+    {
+      "id": "miravideos",
+      "label": "MiraVideos",
+      "status": "partial",
+      "verified_facts": [
+        "Publicação do tipo vídeo e URL de mídia; processamento/transcodificação dedicada não incluída."
+      ],
+      "required_evidence": [
+        "inspeção do código relacionado no aplicativo e no servidor",
+        "teste do fluxo real quando aplicável"
+      ],
+      "notes": "Cobertura inicial desta reconstrução. Consulte FEATURE_MATRIX.md e teste após configurar infraestrutura."
+    },
+    {
+      "id": "teams",
+      "label": "Equipes",
+      "status": "partial",
+      "verified_facts": [
+        "Criar equipe, participantes iniciais e sinal com confirmação."
+      ],
+      "required_evidence": [
+        "inspeção do código relacionado no aplicativo e no servidor",
+        "teste do fluxo real quando aplicável"
+      ],
+      "notes": "Cobertura inicial desta reconstrução. Consulte FEATURE_MATRIX.md e teste após configurar infraestrutura."
+    },
+    {
+      "id": "settings",
+      "label": "Configurações",
+      "status": "partial",
+      "verified_facts": [
+        "Preferências, push, contas oficiais, backup criptografado e exclusão da conta."
+      ],
+      "required_evidence": [
+        "inspeção do código relacionado no aplicativo e no servidor",
+        "teste do fluxo real quando aplicável"
+      ],
+      "notes": "Cobertura inicial desta reconstrução. Consulte FEATURE_MATRIX.md e teste após configurar infraestrutura."
+    },
+    {
+      "id": "privacy",
+      "label": "Privacidade e permissões",
+      "status": "partial",
+      "verified_facts": [
+        "Autorização de sessão e visibilidade por perfil/publicação; bloqueio e revisão completa por tipo de recurso ainda precisam expansão."
+      ],
+      "required_evidence": [
+        "inspeção do código relacionado no aplicativo e no servidor",
+        "teste do fluxo real quando aplicável"
+      ],
+      "notes": "Cobertura inicial desta reconstrução. Consulte FEATURE_MATRIX.md e teste após configurar infraestrutura."
+    },
+    {
+      "id": "backup",
+      "label": "Backup e restauração",
+      "status": "partial",
+      "verified_facts": [
+        "Exportação `.mirafriends` cifrada AES-GCM no cliente e armazenamento do ciphertext; restauração transacional completa de todos os dados ainda limitada."
+      ],
+      "required_evidence": [
+        "inspeção do código relacionado no aplicativo e no servidor",
+        "teste do fluxo real quando aplicável"
+      ],
+      "notes": "Cobertura inicial desta reconstrução. Consulte FEATURE_MATRIX.md e teste após configurar infraestrutura."
+    },
+    {
+      "id": "administration",
+      "label": "Administração e perfil oficial do Mirax",
+      "status": "partial",
+      "verified_facts": [
+        "MiraADM protegido por OWNER + chave adicional, gestão básica de status, denúncias, auditoria e contas oficiais. Não é painel de operações completo para todo módulo."
+      ],
+      "required_evidence": [
+        "inspeção do código relacionado no aplicativo e no servidor",
+        "teste do fluxo real quando aplicável"
+      ],
+      "notes": "Cobertura inicial desta reconstrução. Consulte FEATURE_MATRIX.md e teste após configurar infraestrutura."
+    },
+    {
+      "id": "backend_api",
+      "label": "API, servidor e persistência de dados",
+      "status": "partial",
+      "verified_facts": [
+        "Express, PostgreSQL, JWT, Socket.IO, migração e APIs dos módulos. Testes de ponta a ponta precisam serviços de staging."
+      ],
+      "required_evidence": [
+        "inspeção do código relacionado no aplicativo e no servidor",
+        "teste do fluxo real quando aplicável"
+      ],
+      "notes": "Cobertura inicial desta reconstrução. Consulte FEATURE_MATRIX.md e teste após configurar infraestrutura."
+    }
+  ]
+}

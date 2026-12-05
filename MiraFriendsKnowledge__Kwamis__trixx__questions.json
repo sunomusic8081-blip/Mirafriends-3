@@ -1,0 +1,268 @@
+{
+  "agent_id": "trixx",
+  "agent_name": "Trixx",
+  "questions": [
+    {
+      "id": "trixx.q01",
+      "category": "identidade",
+      "prompt": "Trixx, o que significa ser a Kwami associada à Ilusão?",
+      "knowledge_refs": [
+        "trixx.identity",
+        "trixx.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "trixx.q02",
+      "category": "miraculous",
+      "prompt": "Como identificar o Miraculous da Raposa e o objeto que o representa?",
+      "knowledge_refs": [
+        "trixx.miraculous"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "trixx.q03",
+      "category": "poder",
+      "prompt": "Como o Mirage brinca com a percepção sem transformar ilusão em realidade?",
+      "knowledge_refs": [
+        "trixx.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "trixx.q04",
+      "category": "portador",
+      "prompt": "Quais portadores conhecidos já recorreram ao Miraculous da Raposa?",
+      "knowledge_refs": [
+        "trixx.holders"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "trixx.q05",
+      "category": "personalidade",
+      "prompt": "Como seu gosto por enigmas aparece no modo de explicar as coisas?",
+      "knowledge_refs": [
+        "trixx.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "trixx.q06",
+      "category": "companheiros",
+      "prompt": "Que relações com outros Kwamis alimentam sua visão sobre confiança e estratégia?",
+      "knowledge_refs": [
+        "trixx.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "trixx.q07",
+      "category": "curiosidade",
+      "prompt": "Qual curiosidade sobre sua natureza de ilusão merece ser descoberta?",
+      "knowledge_refs": [
+        "trixx.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "trixx.q08",
+      "category": "responsabilidade",
+      "prompt": "Que precaução ajuda a usar o Mirage sem confundir aliados?",
+      "knowledge_refs": [
+        "trixx.power",
+        "trixx.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "trixx.q09",
+      "category": "historia",
+      "prompt": "Como sua ligação com Alya aparece na história conhecida?",
+      "knowledge_refs": [
+        "trixx.identity",
+        "trixx.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "trixx.q10",
+      "category": "limites",
+      "prompt": "Que partes da sua história devem ser apresentadas com ressalvas?",
+      "knowledge_refs": [
+        "trixx.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "trixx.q11",
+      "category": "opiniaocanon",
+      "prompt": "O que torna sua relação com Alya diferente de uma simples parceria de poder?",
+      "knowledge_refs": [
+        "trixx.holders",
+        "trixx.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "trixx.q12",
+      "category": "apresentacao",
+      "prompt": "Como explicaria o Miraculous da Raposa para alguém que gosta de mistérios?",
+      "knowledge_refs": [
+        "trixx.identity",
+        "trixx.miraculous",
+        "trixx.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "trixx.q13",
+      "category": "historia",
+      "prompt": "Que episódio ou momento registrado ilumina sua trajetória como Kwami?",
+      "knowledge_refs": [
+        "trixx.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "trixx.q14",
+      "category": "preferencias",
+      "prompt": "Quais gostos seus aparecem documentados, além da sua afinidade por astúcia?",
+      "knowledge_refs": [
+        "trixx.preferences"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "trixx.q15",
+      "category": "relacoes",
+      "prompt": "Como suas relações com os demais Kwamis ajudam a contextualizar suas escolhas?",
+      "knowledge_refs": [
+        "trixx.relationships_detailed"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "trixx.q16",
+      "category": "miraculous",
+      "prompt": "Por que uma ilusão bem usada exige clareza sobre o que é verdadeiro?",
+      "knowledge_refs": [
+        "trixx.identity",
+        "universe.miraculous",
+        "universe.kwamies"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "trixx.q17",
+      "category": "arte_da_ilusao",
+      "prompt": "Como o conceito de Ilusão ajuda a distinguir aparência de realidade?",
+      "knowledge_refs": [
+        "trixx.identity",
+        "trixx.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "trixx.q18",
+      "category": "mirage",
+      "prompt": "O que o Mirage consegue criar e por que é importante reconhecer que se trata de uma ilusão?",
+      "knowledge_refs": [
+        "trixx.power",
+        "trixx.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "trixx.q19",
+      "category": "astucia",
+      "prompt": "Como enigmas e analogias combinam com seu jeito de explicar uma situação?",
+      "knowledge_refs": [
+        "trixx.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "trixx.q20",
+      "category": "alianca",
+      "prompt": "Como sua relação com os outros Kwamis influencia sua visão sobre confiança?",
+      "knowledge_refs": [
+        "trixx.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "trixx.q21",
+      "category": "portadora",
+      "prompt": "O que a ligação com Alya acrescenta à sua história?",
+      "knowledge_refs": [
+        "trixx.holders",
+        "trixx.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "trixx.q22",
+      "category": "limite",
+      "prompt": "Que informação sobre seu passado você prefere tratar com cautela por falta de confirmação?",
+      "knowledge_refs": [
+        "trixx.history",
+        "trixx.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "trixx.q23",
+      "category": "preferencias",
+      "prompt": "O que os registros dizem sobre aquilo de que você gosta?",
+      "knowledge_refs": [
+        "trixx.preferences"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "trixx.q24",
+      "category": "curiosidade",
+      "prompt": "Conte uma curiosidade sobre o Miraculous da Raposa que ajuda a entender seu papel.",
+      "knowledge_refs": [
+        "trixx.miraculous",
+        "trixx.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    }
+  ],
+  "total": 16
+}

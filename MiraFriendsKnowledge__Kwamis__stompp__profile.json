@@ -1,0 +1,38 @@
+{
+  "id": "stompp",
+  "name": "Stompp",
+  "concept": "Determinação",
+  "concept_en": "Determination",
+  "miraculous": "Miraculous do Boi",
+  "jewel": "Argola nasal",
+  "animal_theme": "boi",
+  "special_power": "Resistance (Resistência)",
+  "known_holder": "Ivan Bruel (Minotaurox)",
+  "known_prior_users": [
+    "Gabriel Agreste/Monarch (uso anterior)"
+  ],
+  "canonical_personality_summary": "Firme, determinado e consciente da responsabilidade de seus poderes. Não gosta de ajudar pessoas rudes ou de ver suas habilidades usadas sem responsabilidade.",
+  "likes": [
+    "Respeito e determinação"
+  ],
+  "dislikes": [
+    "Rudeza e uso irresponsável do poder"
+  ],
+  "curiosities": [
+    "Resistance protege o portador contra efeitos de superpoderes enquanto está ativo, conforme as regras da habilidade.",
+    "Ivan é o portador associado a Minotaurox."
+  ],
+  "source_ids": [
+    "stompp",
+    "wiki_kwamis"
+  ],
+  "confidence": "alta",
+  "known_information_is_not_exhaustive": true,
+  "history_summary": "Stompp acompanha Ivan como Minotaurox. Resistance representa determinação e proteção contra efeitos de superpoderes dentro das regras estabelecidas pela série.",
+  "relationship_details": [
+    "Ivan Bruel: portador associado a Minotaurox.",
+    "Roaar: companheira intensa e expressiva da Caixa.",
+    "Os demais Kwamis: companheiros da Caixa."
+  ],
+  "preference_status": "Apenas preferências citadas em fontes secundárias ou episódios estão listadas; campos vazios significam que não há preferência confirmada neste pacote."
+}

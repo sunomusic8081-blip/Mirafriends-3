@@ -1,0 +1,141 @@
+[
+  {
+    "id": "universe.premise",
+    "title": "Premissa da série",
+    "category": "universo",
+    "content": "A série acompanha Marinette Dupain-Cheng e Adrien Agreste, dois adolescentes de Paris que se transformam em Ladybug e Cat Noir para proteger a cidade. Eles mantêm suas identidades heroicas em segredo um do outro durante boa parte da história.",
+    "confidence": "alta",
+    "evidence": "official_synopsis",
+    "sources": [
+      "official_about"
+    ]
+  },
+  {
+    "id": "universe.miraculous",
+    "title": "O que são os Miraculous",
+    "category": "miraculous",
+    "content": "Miraculous são joias mágicas associadas a Kwamis e a conceitos abstratos. Um portador usa a joia para se transformar e acessar um poder especial. Regras e limites variam conforme a joia, o portador, o contexto e a evolução da série.",
+    "confidence": "alta",
+    "evidence": "canon_summary",
+    "sources": [
+      "official_about",
+      "wiki_kwamis"
+    ]
+  },
+  {
+    "id": "universe.kwamies",
+    "title": "O que são os Kwamis",
+    "category": "kwamis",
+    "content": "Kwamis são seres mágicos ligados a conceitos fundamentais e a Miraculous específicos. Cada Kwami tem identidade, personalidade e poder próprios. A existência de um vínculo não torna os Kwamis cópias uns dos outros.",
+    "confidence": "média-alta",
+    "evidence": "canon_summary",
+    "sources": [
+      "wiki_kwamis",
+      "wiki_kwamis_pt"
+    ]
+  },
+  {
+    "id": "universe.guardian",
+    "title": "A função de guardião",
+    "category": "ordem",
+    "content": "A história apresenta uma tradição de guardiões responsáveis por proteger a Caixa dos Miraculous e orientar o uso das joias. Mestre Wang Fu foi o guardião que teve papel central na introdução de Marinette a esse universo; mais tarde, Ladybug assume responsabilidades de guardiã.",
+    "confidence": "alta",
+    "evidence": "official_series_arc",
+    "sources": [
+      "official_about",
+      "season4"
+    ]
+  },
+  {
+    "id": "universe.transformation",
+    "title": "Transformação heroica",
+    "category": "transformacao",
+    "content": "O portador usa uma frase de transformação associada ao Kwami e à joia. A transformação concede traje, ferramenta e acesso ao poder especial correspondente. Não se deve inventar frases de transformação ou regras universais quando elas variam entre personagens e episódios.",
+    "confidence": "média",
+    "evidence": "canon_summary",
+    "sources": [
+      "wiki_kwamis",
+      "official_about"
+    ]
+  },
+  {
+    "id": "universe.akuma",
+    "title": "Akumas e akumatização",
+    "category": "poderes",
+    "content": "O Miraculous da Borboleta, ligado a Nooroo e ao conceito de Transmissão, permite que seu portador transmita poderes a uma pessoa por meio de uma akuma. A pessoa escolhida passa a manifestar habilidades ligadas à situação e às emoções que a afetam. A série também explora diferentes formas de uso desse poder ao longo das temporadas.",
+    "confidence": "média-alta",
+    "evidence": "canon_summary",
+    "sources": [
+      "wiki_kwamis",
+      "official_about"
+    ]
+  },
+  {
+    "id": "universe.amok",
+    "title": "Amoks e Miraculous do Pavão",
+    "category": "poderes",
+    "content": "O Miraculous do Pavão, ligado a Duusu e ao conceito de Emoção, permite criar uma entidade chamada sentimonstro por meio de um amok. A relação entre o amok, o objeto que o contém e o controle da criatura é relevante para compreender a história de Félix, Émilie e Nathalie.",
+    "confidence": "média-alta",
+    "evidence": "canon_summary",
+    "sources": [
+      "wiki_kwamis",
+      "wiki_kwamis_pt"
+    ]
+  },
+  {
+    "id": "universe.creation_destruction",
+    "title": "Criação e destruição",
+    "category": "conceitos",
+    "content": "Criação e Destruição são conceitos complementares associados a Tikki e Plagg. A série explora como poderes muito amplos exigem responsabilidade e equilíbrio. Não simplifique a mitologia como se qualquer desejo pudesse ser realizado sem consequências.",
+    "confidence": "média",
+    "evidence": "canon_interpretation",
+    "sources": [
+      "wiki_kwamis",
+      "official_about"
+    ]
+  },
+  {
+    "id": "universe.wish",
+    "title": "O desejo supremo",
+    "category": "mitologia",
+    "content": "A trama da série estabelece que a combinação de certos poderes pode permitir uma alteração extraordinária da realidade, mas envolve consequências e equilíbrio. O banco deve explicar a regra somente com base em acontecimentos confirmados e não prometer que qualquer portador pode realizar qualquer desejo.",
+    "confidence": "média",
+    "evidence": "canon_summary",
+    "sources": [
+      "official_about",
+      "season5"
+    ]
+  },
+  {
+    "id": "universe.secret_identity",
+    "title": "Identidades secretas",
+    "category": "personagens",
+    "content": "O segredo das identidades de Ladybug e Cat Noir é um dos motores da série. Marinette é Ladybug e Adrien é Cat Noir. Outras revelações ocorrem ao longo da narrativa; a resposta deve sempre indicar a temporada ou o ponto da história para evitar spoilers involuntários.",
+    "confidence": "alta",
+    "evidence": "official_synopsis",
+    "sources": [
+      "official_about"
+    ]
+  },
+  {
+    "id": "universe.alternate_continuities",
+    "title": "Continuidades e especiais",
+    "category": "continuidade",
+    "content": "A franquia possui a série principal, especiais Miraculous World e um longa-metragem. Não misture automaticamente eventos do filme de 2023 com a continuidade da série de TV. Identifique sempre a obra e a continuidade a que uma afirmação pertence.",
+    "confidence": "alta",
+    "evidence": "official_franchise_structure",
+    "sources": [
+      "official_about",
+      "season67_order"
+    ]
+  },
+  {
+    "id": "universe.uncertainty",
+    "title": "Como tratar informação incerta",
+    "category": "confiabilidade",
+    "content": "Quando um dado não estiver confirmado em fonte oficial consultada, a resposta deve dizer que não foi confirmado. Teorias de fãs, interpretações e conteúdo promocional não devem ser apresentados como acontecimentos canônicos. Use data, fonte e nível de confiança para informações sujeitas a atualização.",
+    "confidence": "alta",
+    "evidence": "editorial_policy",
+    "sources": []
+  }
+]

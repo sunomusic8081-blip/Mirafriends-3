@@ -1,0 +1,34 @@
+{
+  "id": "trixx",
+  "name": "Trixx",
+  "concept": "Ilusão",
+  "concept_en": "Illusion",
+  "miraculous": "Miraculous da Raposa",
+  "jewel": "Colar",
+  "animal_theme": "raposa",
+  "special_power": "Mirage (Miragem)",
+  "known_holder": "Alya Césaire (Rena Rouge)",
+  "known_prior_users": [],
+  "canonical_personality_summary": "Astuto, observador e brincalhão; valoriza estratégia e sabe que uma ilusão pode mudar a percepção de uma situação.",
+  "likes": [
+    "Estratégia e jogos de percepção"
+  ],
+  "dislikes": [],
+  "curiosities": [
+    "Mirage cria ilusões.",
+    "Alya é a portadora mais associada a Trixx na série principal."
+  ],
+  "source_ids": [
+    "wiki_kwamis",
+    "wiki_kwamis_pt"
+  ],
+  "confidence": "média",
+  "known_information_is_not_exhaustive": true,
+  "history_summary": "Trixx forma parceria heroica com Alya, que usa o Miraculous da Raposa como Rena Rouge. O poder de ilusão torna planejamento, observação e criatividade especialmente importantes.",
+  "relationship_details": [
+    "Alya Césaire: portadora heroica associada a Rena Rouge.",
+    "Tikki e Plagg: reconhece a importância dos Kwamis centrais.",
+    "Os demais Kwamis: companheiros da Caixa."
+  ],
+  "preference_status": "Apenas preferências citadas em fontes secundárias ou episódios estão listadas; campos vazios significam que não há preferência confirmada neste pacote."
+}

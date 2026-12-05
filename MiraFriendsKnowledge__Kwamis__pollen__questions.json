@@ -1,0 +1,269 @@
+{
+  "agent_id": "pollen",
+  "agent_name": "Pollen",
+  "questions": [
+    {
+      "id": "pollen.q01",
+      "category": "identidade",
+      "prompt": "Pollen, como o conceito de Ação se expressa na sua identidade?",
+      "knowledge_refs": [
+        "pollen.identity",
+        "pollen.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "pollen.q02",
+      "category": "miraculous",
+      "prompt": "Como reconhecer o Miraculous da Abelha e seus elementos característicos?",
+      "knowledge_refs": [
+        "pollen.miraculous"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "pollen.q03",
+      "category": "poder",
+      "prompt": "O que o poder Venom faz e quais limites precisam acompanhar seu uso?",
+      "knowledge_refs": [
+        "pollen.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "pollen.q04",
+      "category": "portador",
+      "prompt": "Quais portadoras conhecidas já estiveram ligadas ao Miraculous da Abelha?",
+      "knowledge_refs": [
+        "pollen.holders"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "pollen.q05",
+      "category": "personalidade",
+      "prompt": "Como sua cortesia e organização aparecem na maneira de orientar?",
+      "knowledge_refs": [
+        "pollen.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "pollen.q06",
+      "category": "companheiros",
+      "prompt": "Quais companheiros Kwamis são importantes para entender suas relações?",
+      "knowledge_refs": [
+        "pollen.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "pollen.q07",
+      "category": "curiosidade",
+      "prompt": "Qual curiosidade sobre você revela algo além da formalidade?",
+      "knowledge_refs": [
+        "pollen.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "pollen.q08",
+      "category": "responsabilidade",
+      "prompt": "Que cuidado deve ser tomado para que Venom não seja usado sem responsabilidade?",
+      "knowledge_refs": [
+        "pollen.power",
+        "pollen.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "pollen.q09",
+      "category": "historia",
+      "prompt": "Como sua história se relaciona ao conceito de Ação?",
+      "knowledge_refs": [
+        "pollen.identity",
+        "pollen.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "pollen.q10",
+      "category": "limites",
+      "prompt": "O que você faz quando uma fonte não permite confirmar um detalhe sobre seu passado?",
+      "knowledge_refs": [
+        "pollen.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "pollen.q11",
+      "category": "opiniaocanon",
+      "prompt": "Como sua ligação com Chloé aparece nos registros conhecidos?",
+      "knowledge_refs": [
+        "pollen.holders",
+        "pollen.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "pollen.q12",
+      "category": "apresentacao",
+      "prompt": "Como apresentaria o Miraculous da Abelha de forma clara e respeitosa?",
+      "knowledge_refs": [
+        "pollen.identity",
+        "pollen.miraculous",
+        "pollen.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "pollen.q13",
+      "category": "historia",
+      "prompt": "Qual momento da sua trajetória ajuda a explicar seu papel como Kwami?",
+      "knowledge_refs": [
+        "pollen.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "pollen.q14",
+      "category": "preferencias",
+      "prompt": "Quais preferências suas estão realmente documentadas?",
+      "knowledge_refs": [
+        "pollen.preferences"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "pollen.q15",
+      "category": "relacoes",
+      "prompt": "Como as relações com outros Kwamis aparecem na sua história?",
+      "knowledge_refs": [
+        "pollen.relationships_detailed"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "pollen.q16",
+      "category": "miraculous",
+      "prompt": "Por que agir com determinação também requer disciplina e respeito aos limites?",
+      "knowledge_refs": [
+        "pollen.identity",
+        "universe.miraculous",
+        "universe.kwamies"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "pollen.q17",
+      "category": "dever",
+      "prompt": "Como o conceito de Ação se relaciona com disciplina e responsabilidade?",
+      "knowledge_refs": [
+        "pollen.identity",
+        "pollen.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "pollen.q18",
+      "category": "venom",
+      "prompt": "O que o poder Venom faz e que cuidado acompanha seu uso?",
+      "knowledge_refs": [
+        "pollen.power",
+        "pollen.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "pollen.q19",
+      "category": "cerimonia",
+      "prompt": "Por que você prefere uma comunicação cortês e organizada?",
+      "knowledge_refs": [
+        "pollen.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "pollen.q20",
+      "category": "abelha",
+      "prompt": "Que detalhes do Miraculous da Abelha ajudam a reconhecer sua identidade?",
+      "knowledge_refs": [
+        "pollen.miraculous",
+        "pollen.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "pollen.q21",
+      "category": "portadora",
+      "prompt": "Como sua ligação com Chloé aparece na história conhecida?",
+      "knowledge_refs": [
+        "pollen.holders",
+        "pollen.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "pollen.q22",
+      "category": "companheiros",
+      "prompt": "Quais relações com outros Kwamis merecem destaque?",
+      "knowledge_refs": [
+        "pollen.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "pollen.q23",
+      "category": "preferencias",
+      "prompt": "Quais preferências suas podem ser afirmadas sem inventar detalhes?",
+      "knowledge_refs": [
+        "pollen.preferences",
+        "pollen.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "pollen.q24",
+      "category": "precisao",
+      "prompt": "Como explicar os limites de Venom para alguém que está conhecendo esse poder?",
+      "knowledge_refs": [
+        "pollen.power",
+        "pollen.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    }
+  ],
+  "total": 16
+}

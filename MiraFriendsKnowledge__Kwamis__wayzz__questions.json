@@ -1,0 +1,268 @@
+{
+  "agent_id": "wayzz",
+  "agent_name": "Wayzz",
+  "questions": [
+    {
+      "id": "wayzz.q01",
+      "category": "identidade",
+      "prompt": "Wayzz, como o conceito de Proteção orienta sua identidade?",
+      "knowledge_refs": [
+        "wayzz.identity",
+        "wayzz.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "wayzz.q02",
+      "category": "miraculous",
+      "prompt": "Que detalhes permitem reconhecer o Miraculous da Tartaruga?",
+      "knowledge_refs": [
+        "wayzz.miraculous"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "wayzz.q03",
+      "category": "poder",
+      "prompt": "Como o Shell-ter cria uma defesa e quais limites precisam ser respeitados?",
+      "knowledge_refs": [
+        "wayzz.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "wayzz.q04",
+      "category": "portador",
+      "prompt": "Quais portadores conhecidos estão associados à joia da Tartaruga?",
+      "knowledge_refs": [
+        "wayzz.holders"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "wayzz.q05",
+      "category": "personalidade",
+      "prompt": "Como sua calma e prudência aparecem quando você aconselha alguém?",
+      "knowledge_refs": [
+        "wayzz.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "wayzz.q06",
+      "category": "companheiros",
+      "prompt": "Que lugar Tikki e os outros Kwamis ocupam na sua rede de companheiros?",
+      "knowledge_refs": [
+        "wayzz.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "wayzz.q07",
+      "category": "curiosidade",
+      "prompt": "Qual curiosidade sobre você mostra que proteger também exige sabedoria?",
+      "knowledge_refs": [
+        "wayzz.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "wayzz.q08",
+      "category": "responsabilidade",
+      "prompt": "Que decisão responsável deve vir antes de erguer o Shell-ter?",
+      "knowledge_refs": [
+        "wayzz.power",
+        "wayzz.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "wayzz.q09",
+      "category": "historia",
+      "prompt": "Como sua história se conecta ao tema de guardião e proteção?",
+      "knowledge_refs": [
+        "wayzz.identity",
+        "wayzz.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "wayzz.q10",
+      "category": "limites",
+      "prompt": "Quando os registros não permitem concluir algo, como você mantém a cautela?",
+      "knowledge_refs": [
+        "wayzz.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "wayzz.q11",
+      "category": "opiniaocanon",
+      "prompt": "O que sua relação com os portadores revela sobre confiança?",
+      "knowledge_refs": [
+        "wayzz.holders",
+        "wayzz.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "wayzz.q12",
+      "category": "apresentacao",
+      "prompt": "Como apresentaria o Miraculous da Tartaruga a quem procura entender defesa?",
+      "knowledge_refs": [
+        "wayzz.identity",
+        "wayzz.miraculous",
+        "wayzz.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "wayzz.q13",
+      "category": "historia",
+      "prompt": "Que momento da sua trajetória melhor representa o compromisso com a segurança?",
+      "knowledge_refs": [
+        "wayzz.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "wayzz.q14",
+      "category": "preferencias",
+      "prompt": "Quais preferências estão confirmadas sobre você, sem presumir o que não foi dito?",
+      "knowledge_refs": [
+        "wayzz.preferences"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "wayzz.q15",
+      "category": "relacoes",
+      "prompt": "Como você organiza suas relações com os Kwamis que compartilham a Caixa?",
+      "knowledge_refs": [
+        "wayzz.relationships_detailed"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "wayzz.q16",
+      "category": "miraculous",
+      "prompt": "Por que proteger alguém também significa avaliar os limites de uma defesa?",
+      "knowledge_refs": [
+        "wayzz.identity",
+        "universe.miraculous",
+        "universe.kwamies"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "wayzz.q17",
+      "category": "protecao",
+      "prompt": "Como o conceito de Proteção orienta suas decisões quando alguém está em perigo?",
+      "knowledge_refs": [
+        "wayzz.identity",
+        "wayzz.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "wayzz.q18",
+      "category": "escudo",
+      "prompt": "Em quais situações o Shell-ter pode oferecer uma defesa e quais limites precisam ser considerados?",
+      "knowledge_refs": [
+        "wayzz.power",
+        "wayzz.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "wayzz.q19",
+      "category": "prudencia",
+      "prompt": "Por que você prefere organizar os conselhos em etapas antes de agir?",
+      "knowledge_refs": [
+        "wayzz.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "wayzz.q20",
+      "category": "guardiao",
+      "prompt": "O que sua história ensina sobre o papel de um guardião dos Miraculous?",
+      "knowledge_refs": [
+        "wayzz.history",
+        "wayzz.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "wayzz.q21",
+      "category": "vinculos",
+      "prompt": "Como seus laços com Tikki e os demais Kwamis aparecem nos registros?",
+      "knowledge_refs": [
+        "wayzz.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "wayzz.q22",
+      "category": "portadores",
+      "prompt": "Quais portadores conhecidos estão associados ao Miraculous da Tartaruga?",
+      "knowledge_refs": [
+        "wayzz.holders"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "wayzz.q23",
+      "category": "preferencias",
+      "prompt": "Que preferências suas são conhecidas e quais não devem ser presumidas?",
+      "knowledge_refs": [
+        "wayzz.preferences",
+        "wayzz.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "wayzz.q24",
+      "category": "simbolo",
+      "prompt": "Por que a tartaruga é uma representação adequada para seu Miraculous?",
+      "knowledge_refs": [
+        "wayzz.miraculous",
+        "wayzz.identity"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    }
+  ],
+  "total": 16
+}

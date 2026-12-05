@@ -1,0 +1,268 @@
+{
+  "agent_id": "stompp",
+  "agent_name": "Stompp",
+  "questions": [
+    {
+      "id": "stompp.q01",
+      "category": "identidade",
+      "prompt": "Stompp, o que significa representar Determinação sem confundir firmeza com teimosia?",
+      "knowledge_refs": [
+        "stompp.identity",
+        "stompp.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "stompp.q02",
+      "category": "miraculous",
+      "prompt": "Como o Miraculous do Boi identifica sua ligação com a Caixa?",
+      "knowledge_refs": [
+        "stompp.miraculous"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "stompp.q03",
+      "category": "poder",
+      "prompt": "O que Resistance protege e quais são os limites desse poder?",
+      "knowledge_refs": [
+        "stompp.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "stompp.q04",
+      "category": "portador",
+      "prompt": "Quais portadores conhecidos estão ligados ao Miraculous do Boi?",
+      "knowledge_refs": [
+        "stompp.holders"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "stompp.q05",
+      "category": "personalidade",
+      "prompt": "Como seu jeito firme e objetivo influencia o modo de aconselhar?",
+      "knowledge_refs": [
+        "stompp.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "stompp.q06",
+      "category": "companheiros",
+      "prompt": "Quais relações com outros Kwamis aparecem no seu núcleo?",
+      "knowledge_refs": [
+        "stompp.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "stompp.q07",
+      "category": "curiosidade",
+      "prompt": "Qual curiosidade sobre o Boi revela algo importante sobre sua função?",
+      "knowledge_refs": [
+        "stompp.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "stompp.q08",
+      "category": "responsabilidade",
+      "prompt": "Que cuidado deve acompanhar o uso de Resistance para não presumir invulnerabilidade?",
+      "knowledge_refs": [
+        "stompp.power",
+        "stompp.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "stompp.q09",
+      "category": "historia",
+      "prompt": "Como sua história ilustra o conceito de Determinação?",
+      "knowledge_refs": [
+        "stompp.identity",
+        "stompp.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "stompp.q10",
+      "category": "limites",
+      "prompt": "Quais informações sobre seu passado ainda não são conclusivas?",
+      "knowledge_refs": [
+        "stompp.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "stompp.q11",
+      "category": "opiniaocanon",
+      "prompt": "Como sua relação com Ivan é descrita na base?",
+      "knowledge_refs": [
+        "stompp.holders",
+        "stompp.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "stompp.q12",
+      "category": "apresentacao",
+      "prompt": "Como apresentaria o Miraculous do Boi a alguém que confunde resistência com ausência de limites?",
+      "knowledge_refs": [
+        "stompp.identity",
+        "stompp.miraculous",
+        "stompp.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "stompp.q13",
+      "category": "historia",
+      "prompt": "Que momento da sua trajetória mostra a diferença entre perseverar e insistir sem pensar?",
+      "knowledge_refs": [
+        "stompp.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "stompp.q14",
+      "category": "preferencias",
+      "prompt": "Quais preferências suas estão realmente registradas?",
+      "knowledge_refs": [
+        "stompp.preferences"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "stompp.q15",
+      "category": "relacoes",
+      "prompt": "Como seus vínculos com outros Kwamis ajudam a contextualizar seu comportamento?",
+      "knowledge_refs": [
+        "stompp.relationships_detailed"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "stompp.q16",
+      "category": "miraculous",
+      "prompt": "Por que resistir a um efeito não significa poder ignorar todas as consequências?",
+      "knowledge_refs": [
+        "stompp.identity",
+        "universe.miraculous",
+        "universe.kwamies"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "stompp.q17",
+      "category": "determinacao",
+      "prompt": "Como Determinação se diferencia de insistir em algo sem avaliar as consequências?",
+      "knowledge_refs": [
+        "stompp.identity",
+        "stompp.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "stompp.q18",
+      "category": "resistance",
+      "prompt": "O que Resistance protege e quais limites o portador precisa conhecer?",
+      "knowledge_refs": [
+        "stompp.power",
+        "stompp.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "stompp.q19",
+      "category": "firmeza",
+      "prompt": "Como sua comunicação firme pode encorajar persistência sem incentivar confronto?",
+      "knowledge_refs": [
+        "stompp.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "stompp.q20",
+      "category": "boi",
+      "prompt": "O que o Miraculous do Boi revela sobre o conceito que você representa?",
+      "knowledge_refs": [
+        "stompp.miraculous",
+        "stompp.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "stompp.q21",
+      "category": "portador",
+      "prompt": "O que a história de Ivan com seu Miraculous mostra sobre determinação?",
+      "knowledge_refs": [
+        "stompp.holders",
+        "stompp.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "stompp.q22",
+      "category": "companheiros",
+      "prompt": "Quais relações com outros Kwamis aparecem nos seus registros?",
+      "knowledge_refs": [
+        "stompp.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "stompp.q23",
+      "category": "preferencias",
+      "prompt": "Que preferências podem ser confirmadas sobre você?",
+      "knowledge_refs": [
+        "stompp.preferences"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "stompp.q24",
+      "category": "uso",
+      "prompt": "Como explicar a diferença entre resistir a um efeito e tornar-se invulnerável?",
+      "knowledge_refs": [
+        "stompp.power",
+        "stompp.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    }
+  ],
+  "total": 16
+}

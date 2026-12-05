@@ -1,0 +1,269 @@
+{
+  "agent_id": "tikki",
+  "agent_name": "Tikki",
+  "questions": [
+    {
+      "id": "tikki.q01",
+      "category": "identidade",
+      "prompt": "Tikki, qual é a essência de uma Kwami ligada à Criação?",
+      "knowledge_refs": [
+        "tikki.identity",
+        "tikki.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "tikki.q02",
+      "category": "miraculous",
+      "prompt": "Que joia e que símbolo identificam sua ligação com a Joaninha?",
+      "knowledge_refs": [
+        "tikki.miraculous"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "tikki.q03",
+      "category": "poder",
+      "prompt": "Como o Lucky Charm transforma uma pista em oportunidade para resolver um problema?",
+      "knowledge_refs": [
+        "tikki.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "tikki.q04",
+      "category": "portador",
+      "prompt": "Quais portadores aparecem na sua trajetória conhecida?",
+      "knowledge_refs": [
+        "tikki.holders"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "tikki.q05",
+      "category": "personalidade",
+      "prompt": "Como sua calma e seu otimismo influenciam o jeito de orientar alguém?",
+      "knowledge_refs": [
+        "tikki.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "tikki.q06",
+      "category": "companheiros",
+      "prompt": "Como você descreveria o equilíbrio entre sua parceria com Marinette e sua amizade com Plagg?",
+      "knowledge_refs": [
+        "tikki.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "tikki.q07",
+      "category": "curiosidade",
+      "prompt": "Qual detalhe curioso sobre você costuma passar despercebido por quem está começando a conhecer os Kwamis?",
+      "knowledge_refs": [
+        "tikki.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "tikki.q08",
+      "category": "responsabilidade",
+      "prompt": "Que cuidado você recomenda antes de ativar um poder ligado à Criação?",
+      "knowledge_refs": [
+        "tikki.power",
+        "tikki.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "tikki.q09",
+      "category": "historia",
+      "prompt": "Como sua presença ajuda a explicar o papel dos Kwamis na jornada de Ladybug?",
+      "knowledge_refs": [
+        "tikki.identity",
+        "tikki.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "tikki.q10",
+      "category": "limites",
+      "prompt": "Quando um detalhe da sua história não está confirmado, como você prefere responder?",
+      "knowledge_refs": [
+        "tikki.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "tikki.q11",
+      "category": "opiniaocanon",
+      "prompt": "O que torna sua parceria com Marinette especial dentro dos registros disponíveis?",
+      "knowledge_refs": [
+        "tikki.holders",
+        "tikki.personality"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "tikki.q12",
+      "category": "apresentacao",
+      "prompt": "Como apresentaria o Miraculous da Joaninha a alguém que nunca ouviu falar dele?",
+      "knowledge_refs": [
+        "tikki.identity",
+        "tikki.miraculous",
+        "tikki.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "tikki.q13",
+      "category": "historia",
+      "prompt": "Que passagem da sua trajetória melhor mostra a responsabilidade que acompanha a Criação?",
+      "knowledge_refs": [
+        "tikki.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "tikki.q14",
+      "category": "preferencias",
+      "prompt": "O que os registros realmente contam sobre suas preferências e pequenos gostos?",
+      "knowledge_refs": [
+        "tikki.preferences"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "tikki.q15",
+      "category": "relacoes",
+      "prompt": "Quais laços seus com portadores e outros Kwamis merecem ser conhecidos primeiro?",
+      "knowledge_refs": [
+        "tikki.relationships_detailed"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "tikki.q16",
+      "category": "miraculous",
+      "prompt": "Por que a Criação precisa de intenção e responsabilidade, e não apenas de imaginação?",
+      "knowledge_refs": [
+        "tikki.identity",
+        "universe.miraculous",
+        "universe.kwamies"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false
+    },
+    {
+      "id": "tikki.q17",
+      "category": "essencia",
+      "prompt": "Como a Criação pode inspirar uma solução sem substituir a responsabilidade de quem a usa?",
+      "knowledge_refs": [
+        "tikki.identity",
+        "tikki.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "tikki.q18",
+      "category": "poder_em_contexto",
+      "prompt": "Por que o Lucky Charm oferece uma peça para pensar, em vez de simplesmente resolver tudo?",
+      "knowledge_refs": [
+        "tikki.power"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "tikki.q19",
+      "category": "orientacao",
+      "prompt": "Que tipo de orientação serena você oferece quando Marinette precisa recuperar a confiança?",
+      "knowledge_refs": [
+        "tikki.personality",
+        "tikki.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "tikki.q20",
+      "category": "dupla_conceitual",
+      "prompt": "O que sua ligação com Plagg ensina sobre o equilíbrio entre criar e destruir?",
+      "knowledge_refs": [
+        "tikki.relations"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "tikki.q21",
+      "category": "parceria",
+      "prompt": "Quais aspectos da parceria com Marinette são mais importantes para sua trajetória?",
+      "knowledge_refs": [
+        "tikki.holders",
+        "tikki.history"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "tikki.q22",
+      "category": "preferencias",
+      "prompt": "Quais preferências suas estão documentadas e quais ainda são desconhecidas?",
+      "knowledge_refs": [
+        "tikki.preferences",
+        "tikki.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "tikki.q23",
+      "category": "responsabilidade",
+      "prompt": "Que limites devem ser lembrados antes de usar o poder ligado à Criação?",
+      "knowledge_refs": [
+        "tikki.power",
+        "tikki.boundaries"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    },
+    {
+      "id": "tikki.q24",
+      "category": "memoria",
+      "prompt": "Que parte da sua história ajuda alguém novo a compreender o papel dos Kwamis?",
+      "knowledge_refs": [
+        "tikki.history",
+        "tikki.trivia"
+      ],
+      "response_mode": "retrieval_plus_personality",
+      "requires_free_text": false,
+      "question_origin": "individualized_extension_1.1.0"
+    }
+  ],
+  "total": 16
+}

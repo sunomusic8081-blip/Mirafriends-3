@@ -1,0 +1,683 @@
+[
+  {
+    "id": "mirax.world",
+    "title": "Panorama do universo",
+    "category": "universo",
+    "content": "Miraculous: Tales of Ladybug & Cat Noir acompanha Marinette e Adrien, adolescentes que protegem Paris como Ladybug e Cat Noir enquanto lidam com amizades, escola, identidades secretas e ameaças mágicas.",
+    "sources": [
+      "official_about"
+    ],
+    "confidence": "alta"
+  },
+  {
+    "id": "mirax.19kwamis",
+    "title": "Os 19 Kwamis da Caixa Chinesa",
+    "category": "kwamis",
+    "content": "Os 19 Kwamis deste pacote são Tikki, Plagg, Trixx, Wayzz, Nooroo, Duusu, Pollen, Sass, Mullo, Kaalki, Xuppu, Daizzi, Roaar, Fluff, Longg, Stompp, Ziggy, Barkk e Orikko. Gimmi e Liiri pertencem a contextos distintos e não integram esta lista de 19.",
+    "sources": [
+      "wiki_kwamis",
+      "wiki_kwamis_pt"
+    ],
+    "confidence": "média-alta"
+  },
+  {
+    "id": "mirax.character_network",
+    "title": "Relações principais",
+    "category": "personagens",
+    "content": "Marinette é Ladybug e está ligada a Tikki; Adrien é Cat Noir e está ligado a Plagg. Alya é associada a Trixx, Nino a Wayzz, Luka a Sass, Kagami a Longg, Zoé a Pollen, Rose a Daizzi, Juleka a Roaar, Alix a Fluff, Sabrina a Barkk, Kim a Xuppu, Ivan a Stompp, Nathaniel a Ziggy, Marc a Orikko e Max a Kaalki. Alguns personagens e joias têm portadores temporários ou históricos também.",
+    "sources": [
+      "wiki_kwamis",
+      "tikki",
+      "sass",
+      "pollen",
+      "roaar",
+      "daizzi",
+      "mullo",
+      "longg",
+      "fluff",
+      "xuppu",
+      "orikko",
+      "barkk",
+      "stompp",
+      "ziggy"
+    ],
+    "confidence": "média"
+  },
+  {
+    "id": "mirax.magic_rules",
+    "title": "Regras gerais de poder",
+    "category": "poderes",
+    "content": "Os poderes derivam dos conceitos associados aos Kwamis e são ativados por portadores de Miraculous. As regras específicas, limites, duração, ferramentas e exceções podem mudar de acordo com a joia e o arco narrativo. Não generalize limitações de um Miraculous para todos os outros.",
+    "sources": [
+      "wiki_kwamis"
+    ],
+    "confidence": "média"
+  },
+  {
+    "id": "mirax.continuity",
+    "title": "Continuidade e spoilers",
+    "category": "continuidade",
+    "content": "A série principal, os especiais Miraculous World e o filme não devem ser tratados automaticamente como uma única continuidade. Sempre identifique a obra. O banco de temporadas 6 e 7 está parcialmente atualizado e inclui lacunas explícitas.",
+    "sources": [
+      "official_about",
+      "season6_news",
+      "season7_dates"
+    ],
+    "confidence": "alta"
+  },
+  {
+    "id": "mirax.season7",
+    "title": "Temporada 7 — situação em 4 de dezembro de 2026",
+    "category": "temporadas",
+    "content": "O site oficial anunciou a estreia da temporada 7 no Brasil em 30 de outubro de 2026, na França em 1º de novembro, no Disney Channel de Europa/Oriente Médio/África em 14 de novembro, na América Latina e Estados Unidos em 20 de novembro, e no Disney+ em 21 de novembro de 2026. A temporada foi anunciada com 26 episódios. O resumo oficial apresenta Ladybug como guardiã e líder de uma nova equipe, diante de uma nova ameaça. Este pacote ainda não contém o guia completo de episódios da temporada 7.",
+    "sources": [
+      "season7_dates",
+      "official_about",
+      "season67_order"
+    ],
+    "confidence": "alta"
+  },
+  {
+    "id": "mirax.season6",
+    "title": "Temporada 6 — resumo e cobertura",
+    "category": "temporadas",
+    "content": "A temporada 6 foi anunciada com 26 episódios. O comunicado oficial de 2026 destaca Noé Luxus, filho de Audrey Bourgeois, e menciona os títulos Noé, Grendiaper, Vampigami, A Fairy Good Night e Lady Chaos. O comunicado também descreve um conflito que ultrapassa as akumatizações tradicionais. A lista completa de episódios não está incorporada neste pacote.",
+    "sources": [
+      "season6_news",
+      "season6_launch",
+      "season67_order"
+    ],
+    "confidence": "alta"
+  },
+  {
+    "id": "mirax.season5",
+    "title": "Temporada 5",
+    "category": "temporadas",
+    "content": "A temporada 5 apresenta a ascensão de Monarch, mudanças no relacionamento entre os protagonistas e arcos ligados aos conceitos dos Miraculous. O guia oficial consultado lista 27 episódios, incluindo Action.",
+    "sources": [
+      "season5"
+    ],
+    "confidence": "alta"
+  },
+  {
+    "id": "mirax.fandom_vs_canon",
+    "title": "Cânone, teoria e fonte secundária",
+    "category": "confiabilidade",
+    "content": "O site oficial é a primeira referência para sinopses, anúncios e guias oficiais. Wikis de fãs são úteis para organizar dados por personagem, joia, poder e aparições, mas são fontes secundárias editáveis. Uma teoria não se torna cânone por aparecer em uma wiki ou comunidade.",
+    "sources": [
+      "official_about",
+      "wiki_kwamis"
+    ],
+    "confidence": "alta"
+  },
+  {
+    "id": "mirax.response_limits",
+    "title": "O que fazer quando faltar informação",
+    "category": "confiabilidade",
+    "content": "Responder que a informação não está confirmada ou que a base ainda não possui dados suficientes. Não completar lacunas da temporada 6 ou 7 com palpites. Não inventar nomes de portadores atuais quando a fonte oficial não os identifica.",
+    "sources": [],
+    "confidence": "alta"
+  },
+  {
+    "id": "mirax.kwami_differences",
+    "title": "Personalidades individuais dos Kwamis",
+    "category": "kwamis",
+    "content": "Cada Kwami tem perfil próprio. O banco guarda personalidades separadas e o Mirax pode explicar suas características factuais, mas não deve assumir a personalidade de nenhum deles.",
+    "sources": [
+      "wiki_kwamis",
+      "wiki_kwamis_pt"
+    ],
+    "confidence": "alta"
+  },
+  {
+    "id": "mirax.season1_episodes",
+    "title": "Lista de episódios — temporada 1",
+    "category": "episodios",
+    "content": "A temporada 1 tem 26 episódios no guia oficial consultado. Títulos: Stormy Weather; Evillustrator; Lady Wifi; Princess Fragrance; Dark Cupid; Mr. Pigeon; Pixelator; Copycat; The Bubbler; Simon Says; Rogercop; The Gamer; Animan; Darkblade; The Pharaoh; Timebreaker; Horrificator; The Puppeteer; The Mime; Guitar Villain; Reflekta; Ladybug & Cat Noir (Origins – Part 1); Stoneheart (Origins – Part 2); Antibug; Kung Food; Volpina. Os títulos são mantidos em inglês conforme a listagem oficial consultada.",
+    "sources": [
+      "season1"
+    ],
+    "confidence": "alta",
+    "coverage": "complete_official_list"
+  },
+  {
+    "id": "mirax.season2_episodes",
+    "title": "Lista de episódios — temporada 2",
+    "category": "episodios",
+    "content": "A temporada 2 tem 26 episódios no guia oficial consultado. Títulos: The Collector; Prime Queen; Glaciator; Despair Bear; Troublemaker; Gigantitan; Riposte; Befana; The Frightningale; Gorizilla; Robostus; The Sapotis; The Dark Owl; Syren; Zombizou; Captain Hardrock; Frozer; Style Queen (The Queens’ Battle – Part 1); Queen Wasp (The Queens’ Battle – Part 2); Reverser; Anansi; Malediktator; Sandboy; Catalyst (Heroes’ Day – Part 1); Mayura (Heroes’ Day – Part 2); Santa Claws. Os títulos são mantidos em inglês conforme a listagem oficial consultada.",
+    "sources": [
+      "season2"
+    ],
+    "confidence": "alta",
+    "coverage": "complete_official_list"
+  },
+  {
+    "id": "mirax.season3_episodes",
+    "title": "Lista de episódios — temporada 3",
+    "category": "episodios",
+    "content": "A temporada 3 tem 26 episódios no guia oficial consultado. Títulos: Chameleon; Animaestro; Bakerix; Backwarder; Reflekdoll; Weredead; Silencer; Oni-Chan; Miraculer; Oblivio; Desperada; Chris Master; Startrain; Kwamibuster; Feast; Gamer 2.0; Stormy Weather 2; Ikari Gozen; Timetagger; Party Crasher; The Puppeteer 2; Cat Blanc; Félix; Ladybug; Heart Hunter (The Battle of the Miraculous – Part 1); Miracle Queen (The Battle of the Miraculous – Part 2). Os títulos são mantidos em inglês conforme a listagem oficial consultada.",
+    "sources": [
+      "season3"
+    ],
+    "confidence": "alta",
+    "coverage": "complete_official_list"
+  },
+  {
+    "id": "mirax.season4_episodes",
+    "title": "Lista de episódios — temporada 4",
+    "category": "episodios",
+    "content": "A temporada 4 tem 26 episódios no guia oficial consultado. Títulos: Truth; Lies; Gang of Secrets; Mr Pigeon 72; Psycomedian; Furious Fu; Sole Crusher; Queen Banana; Gabriel Agreste; Mega Leech; Guiltrip; Crocoduel; Optigami; Sentibubbler; Glaciator 2; Hack-San; Rocketear; Wishmaker; Simpleman; Qilin; Dearest Family; Ephemeral; Kuro Neko; Penalteam; Risk (Shadow Moth’s Final Attack – Part 1); Strikeback (Shadow Moth’s Final Attack – Part 2). Os títulos são mantidos em inglês conforme a listagem oficial consultada.",
+    "sources": [
+      "season4"
+    ],
+    "confidence": "alta",
+    "coverage": "complete_official_list"
+  },
+  {
+    "id": "mirax.season5_episodes",
+    "title": "Lista de episódios — temporada 5",
+    "category": "episodios",
+    "content": "A temporada 5 tem 27 episódios no guia oficial consultado. Títulos: Evolution; Multiplication; Destruction; Jubilation; Illusion; Determination; Passion; Reunion; Elation; Transmission (The Kwamis’ choice – Part 1); Deflagration (The Kwamis’ choice – Part 2); Perfection; Migration; Derision; Intuition; Protection; Adoration; Emotion; Pretension; Revelation; Confrontation; Collusion; Revolution; Representation; Conformation (The final day – Part 1); Re-Creation (The final day – Part 2); Action. Os títulos são mantidos em inglês conforme a listagem oficial consultada.",
+    "sources": [
+      "season5"
+    ],
+    "confidence": "alta",
+    "coverage": "complete_official_list"
+  },
+  {
+    "id": "mirax.season6_episodes",
+    "title": "Títulos confirmados consultados — temporada 6",
+    "category": "episodios",
+    "content": "Apenas estes títulos aparecem no comunicado oficial consultado: Noé; Grendiaper; Vampigami; A Fairy Good Night; Lady Chaos. Esta é uma lista parcial e não deve ser apresentada como guia completo.",
+    "sources": [
+      "season6_news",
+      "season6_launch",
+      "season67_order"
+    ],
+    "confidence": "alta",
+    "coverage": "partial"
+  },
+  {
+    "id": "mirax.season7_episodes",
+    "title": "Temporada 7 — número de episódios e estado do guia",
+    "category": "episodios",
+    "content": "A temporada 7 foi anunciada com 26 episódios. A lista completa de títulos não está incluída nesta versão. Não inventar nomes de episódios.",
+    "sources": [
+      "season7_dates",
+      "season67_order"
+    ],
+    "confidence": "alta",
+    "coverage": "partial"
+  },
+  {
+    "id": "mirax.character.marinette",
+    "title": "Marinette Dupain-Cheng",
+    "category": "personagens",
+    "content": "Marinette Dupain-Cheng. Outros nomes: Ladybug, Multimouse, Scarabella em contexto específico. Papel: Protagonista; portadora do Miraculous da Joaninha e guardiã em parte importante da série. Relações: Adrien Agreste; Tikki; Alya Césaire; Mestre Wang Fu.",
+    "sources": [
+      "official_about"
+    ],
+    "confidence": "alta"
+  },
+  {
+    "id": "mirax.character.adrien",
+    "title": "Adrien Agreste",
+    "category": "personagens",
+    "content": "Adrien Agreste. Outros nomes: Cat Noir, Chat Noir. Papel: Protagonista; portador do Miraculous do Gato. Relações: Marinette Dupain-Cheng; Plagg; Gabriel Agreste.",
+    "sources": [
+      "official_about"
+    ],
+    "confidence": "alta"
+  },
+  {
+    "id": "mirax.character.alya",
+    "title": "Alya Césaire",
+    "category": "personagens",
+    "content": "Alya Césaire. Outros nomes: Rena Rouge, Rena Furtive em contexto específico. Papel: Amiga de Marinette e portadora conhecida do Miraculous da Raposa. Relações: Marinette Dupain-Cheng; Trixx.",
+    "sources": [
+      "wiki_kwamis"
+    ],
+    "confidence": "média"
+  },
+  {
+    "id": "mirax.character.nino",
+    "title": "Nino Lahiffe",
+    "category": "personagens",
+    "content": "Nino Lahiffe. Outros nomes: Carapace. Papel: Amigo de Adrien e portador conhecido do Miraculous da Tartaruga. Relações: Adrien Agreste; Wayzz.",
+    "sources": [
+      "wiki_kwamis"
+    ],
+    "confidence": "média"
+  },
+  {
+    "id": "mirax.character.luka",
+    "title": "Luka Couffaine",
+    "category": "personagens",
+    "content": "Luka Couffaine. Outros nomes: Viperion. Papel: Músico e portador conhecido do Miraculous da Cobra. Relações: Juleka Couffaine; Sass.",
+    "sources": [
+      "sass"
+    ],
+    "confidence": "média"
+  },
+  {
+    "id": "mirax.character.kagami",
+    "title": "Kagami Tsurugi",
+    "category": "personagens",
+    "content": "Kagami Tsurugi. Outros nomes: Ryuko. Papel: Esgrimista e portadora conhecida do Miraculous do Dragão. Relações: Adrien Agreste; Marinette Dupain-Cheng; Longg.",
+    "sources": [
+      "longg"
+    ],
+    "confidence": "média"
+  },
+  {
+    "id": "mirax.character.zoe",
+    "title": "Zoé Lee",
+    "category": "personagens",
+    "content": "Zoé Lee. Outros nomes: Vesperia. Papel: Portadora conhecida do Miraculous da Abelha. Relações: Chloé Bourgeois; Pollen.",
+    "sources": [
+      "pollen"
+    ],
+    "confidence": "média"
+  },
+  {
+    "id": "mirax.character.rose",
+    "title": "Rose Lavillant",
+    "category": "personagens",
+    "content": "Rose Lavillant. Outros nomes: Pigella. Papel: Portadora conhecida do Miraculous do Porco. Relações: Daizzi; Juleka Couffaine.",
+    "sources": [
+      "daizzi"
+    ],
+    "confidence": "média"
+  },
+  {
+    "id": "mirax.character.juleka",
+    "title": "Juleka Couffaine",
+    "category": "personagens",
+    "content": "Juleka Couffaine. Outros nomes: Purple Tigress. Papel: Portadora conhecida do Miraculous do Tigre. Relações: Luka Couffaine; Roaar.",
+    "sources": [
+      "roaar"
+    ],
+    "confidence": "média"
+  },
+  {
+    "id": "mirax.character.alix",
+    "title": "Alix Kubdel",
+    "category": "personagens",
+    "content": "Alix Kubdel. Outros nomes: Bunnyx. Papel: Portadora do Miraculous do Coelho e personagem associada a viagens temporais. Relações: Fluff.",
+    "sources": [
+      "fluff"
+    ],
+    "confidence": "média"
+  },
+  {
+    "id": "mirax.character.sabrina",
+    "title": "Sabrina Raincomprix",
+    "category": "personagens",
+    "content": "Sabrina Raincomprix. Outros nomes: Miss Hound. Papel: Portadora conhecida do Miraculous do Cão. Relações: Barkk; Chloé Bourgeois.",
+    "sources": [
+      "barkk",
+      "dog_miraculous"
+    ],
+    "confidence": "média"
+  },
+  {
+    "id": "mirax.character.kim",
+    "title": "Kim Lê Chiến",
+    "category": "personagens",
+    "content": "Kim Lê Chiến. Outros nomes: King Monkey. Papel: Portador conhecido do Miraculous do Macaco. Relações: Xuppu.",
+    "sources": [
+      "xuppu"
+    ],
+    "confidence": "média"
+  },
+  {
+    "id": "mirax.character.ivan",
+    "title": "Ivan Bruel",
+    "category": "personagens",
+    "content": "Ivan Bruel. Outros nomes: Minotaurox. Papel: Portador conhecido do Miraculous do Boi. Relações: Stompp.",
+    "sources": [
+      "stompp"
+    ],
+    "confidence": "média"
+  },
+  {
+    "id": "mirax.character.nathaniel",
+    "title": "Nathaniel Kurtzberg",
+    "category": "personagens",
+    "content": "Nathaniel Kurtzberg. Outros nomes: Caprikid. Papel: Portador conhecido do Miraculous da Cabra. Relações: Ziggy.",
+    "sources": [
+      "ziggy",
+      "genesis"
+    ],
+    "confidence": "média"
+  },
+  {
+    "id": "mirax.character.marc",
+    "title": "Marc Anciel",
+    "category": "personagens",
+    "content": "Marc Anciel. Outros nomes: Rooster Bold. Papel: Portador conhecido do Miraculous do Galo. Relações: Orikko.",
+    "sources": [
+      "orikko"
+    ],
+    "confidence": "média"
+  },
+  {
+    "id": "mirax.character.max",
+    "title": "Max Kanté",
+    "category": "personagens",
+    "content": "Max Kanté. Outros nomes: Pegasus. Papel: Portador conhecido do Miraculous do Cavalo. Relações: Kaalki.",
+    "sources": [
+      "wiki_kwamis"
+    ],
+    "confidence": "média"
+  },
+  {
+    "id": "mirax.character.felix",
+    "title": "Félix Fathom",
+    "category": "personagens",
+    "content": "Félix Fathom. Outros nomes: Argos. Papel: Personagem importante na trama do Miraculous do Pavão. Relações: Duusu; Adrien Agreste.",
+    "sources": [
+      "wiki_kwamis"
+    ],
+    "confidence": "média"
+  },
+  {
+    "id": "mirax.character.gabriel",
+    "title": "Gabriel Agreste",
+    "category": "personagens",
+    "content": "Gabriel Agreste. Outros nomes: Hawk Moth, Shadow Moth, Monarch. Papel: Antagonista central de arcos importantes; antigo portador da Borboleta e usuário de outros Miraculous. Relações: Adrien Agreste; Nooroo; Duusu.",
+    "sources": [
+      "official_about",
+      "season5"
+    ],
+    "confidence": "alta"
+  },
+  {
+    "id": "mirax.character.master_fu",
+    "title": "Mestre Wang Fu",
+    "category": "personagens",
+    "content": "Mestre Wang Fu. Outros nomes: Guardião. Papel: Antigo guardião da Caixa dos Miraculous e mentor de Marinette e Adrien. Relações: Wayzz; Tikki; Plagg.",
+    "sources": [
+      "official_about"
+    ],
+    "confidence": "alta"
+  },
+  {
+    "id": "mirax.character.noe",
+    "title": "Noé Luxus",
+    "category": "personagens",
+    "content": "Noé Luxus. Outros nomes: não registrados. Papel: Personagem introduzido na temporada 6; o site oficial o apresenta como filho de Audrey Bourgeois e associado a uma ameaça emergente. Relações: Audrey Bourgeois.",
+    "sources": [
+      "season6_news"
+    ],
+    "confidence": "alta"
+  },
+  {
+    "id": "mirax.product.identity",
+    "title": "MiraFriends 1.0 — ecossistema integrado",
+    "category": "produto",
+    "content": "MiraFriends 1.0 é um aplicativo web progressivo com frontend React/TypeScript/Vite e backend Node.js/Express/PostgreSQL. O produto integra módulos sociais, MiraDM, MiraGames, Kwamis, Mirax e MiraADM sob uma única conta e sessão. A versão web está preparada para Render, mas publicação e serviços externos precisam ser configurados pelo proprietário.",
+    "sources": [
+      "MiraFriends 1.0 build specification",
+      "MiraFriends 1.0 implementation matrix"
+    ],
+    "confidence": "alta",
+    "updated_at": "2026-12-05",
+    "related_ids": []
+  },
+  {
+    "id": "mirax.product.kwami_core",
+    "title": "Kwami Intelligence",
+    "category": "produto",
+    "content": "O Kwami Intelligence contém 19 núcleos independentes. Cada um mantém perfil, personalidade, conhecimento, perguntas e exemplos próprios. A consulta de um Kwami não deve carregar os documentos privados de personalidade ou os fatos exclusivos de outro Kwami.",
+    "sources": [
+      "this_build"
+    ],
+    "confidence": "alta",
+    "updated_at": "2026-12-05",
+    "related_ids": []
+  },
+  {
+    "id": "mirax.product.kwami_questions",
+    "title": "Perguntas dos Kwamis",
+    "category": "produto",
+    "content": "A base possui 24 perguntas predefinidas e individualizadas para cada um dos 19 Kwamis, totalizando 456 perguntas. A interface não oferece campo de texto livre: a pessoa escolhe categoria e pergunta.",
+    "sources": [
+      "this_build"
+    ],
+    "confidence": "alta",
+    "updated_at": "2026-12-05",
+    "related_ids": []
+  },
+  {
+    "id": "mirax.product.mirax_core",
+    "title": "Mirax Knowledge Core",
+    "category": "produto",
+    "content": "O Mirax é um agente separado dos Kwamis. Ele possui personalidade própria e consulta a base compartilhada de Miraculous e seus registros exclusivos. A base inicial tem 53 perguntas originais sobre Miraculous, além das perguntas adicionadas sobre o funcionamento deste subsistema MiraFriends 1.0.",
+    "sources": [
+      "this_build"
+    ],
+    "confidence": "alta",
+    "updated_at": "2026-12-05",
+    "related_ids": []
+  },
+  {
+    "id": "mirax.product.local_server",
+    "title": "Servidor e persistência",
+    "category": "produto",
+    "content": "O backend usa Express, PostgreSQL, JWT e Socket.IO. Ele expõe rotas por módulos e grava contas, sessões, publicações, comentários, mensagens, eventos, partidas, notificações, estados de Kwami e preferências no banco. Os arquivos de conhecimento são JSON versionáveis. O servidor aplica a migração PostgreSQL no startup.",
+    "sources": [
+      "MiraFriends 1.0 build specification",
+      "MiraFriends 1.0 implementation matrix"
+    ],
+    "confidence": "alta",
+    "updated_at": "2026-12-05",
+    "related_ids": []
+  },
+  {
+    "id": "mirax.product.offline",
+    "title": "Funcionamento offline e conectividade",
+    "category": "produto",
+    "content": "O frontend é uma PWA com cache da shell e dos assets visitados. Dados sociais, login sincronizado, mensagens, chamadas e operações no PostgreSQL exigem conexão com a API. A busca estruturada local depende de os dados JSON estarem disponíveis para o backend; a PWA armazenada em cache não substitui o servidor. Não existe modelo generativo de IA embarcado neste pacote.",
+    "sources": [
+      "MiraFriends 1.0 build specification",
+      "MiraFriends 1.0 implementation matrix"
+    ],
+    "confidence": "alta",
+    "updated_at": "2026-12-05",
+    "related_ids": []
+  },
+  {
+    "id": "mirax.product.generation",
+    "title": "Modelo generativo opcional",
+    "category": "produto",
+    "content": "A geração por modelo é opcional e independente da base. Pode ser conectada por endpoint compatível com OpenAI Chat Completions, incluindo um servidor local compatível. Sem endpoint configurado, o sistema usa recuperação de fatos e construção estruturada de resposta. A configuração de um endpoint não prova que o modelo está instalado ou funcionando offline.",
+    "sources": [
+      "this_build"
+    ],
+    "confidence": "alta",
+    "updated_at": "2026-12-05",
+    "related_ids": []
+  },
+  {
+    "id": "mirax.product.personality",
+    "title": "Personalidades individuais",
+    "category": "produto",
+    "content": "As personalidades dos 19 Kwamis estão em arquivos individuais. Alterar a configuração de um Kwami não exige alterar os demais. Mirax possui configuração própria e não copia a personalidade de nenhum Kwami.",
+    "sources": [
+      "this_build"
+    ],
+    "confidence": "alta",
+    "updated_at": "2026-12-05",
+    "related_ids": []
+  },
+  {
+    "id": "mirax.product.voice",
+    "title": "Voz do Mirax",
+    "category": "produto",
+    "content": "O Mirax pode reproduzir a resposta textual pela API de síntese de fala do navegador/dispositivo. O texto exibido e o texto enviado ao TTS são os mesmos. A disponibilidade de vozes, pausa e funcionamento offline depende do navegador e das vozes instaladas; não há voz própria gravada ou modelo TTS dedicado incluído.",
+    "sources": [
+      "MiraFriends 1.0 build specification",
+      "MiraFriends 1.0 implementation matrix"
+    ],
+    "confidence": "alta",
+    "updated_at": "2026-12-05",
+    "related_ids": []
+  },
+  {
+    "id": "mirax.product.no_kwami_voice",
+    "title": "Voz dos Kwamis",
+    "category": "produto",
+    "content": "Os Kwamis não possuem síntese de voz, reprodução automática nem controles de áudio. Suas respostas são exclusivamente textuais, conforme a regra de produto desta versão.",
+    "sources": [
+      "this_build"
+    ],
+    "confidence": "alta",
+    "updated_at": "2026-12-05",
+    "related_ids": []
+  },
+  {
+    "id": "mirax.product.session_context",
+    "title": "Sessões e histórico",
+    "category": "produto",
+    "content": "A autenticação usa sessão JWT persistida no PostgreSQL e a interface guarda o token de acesso localmente. Conversas de MiraDM, conversas textuais de Kwami e contexto do Mirax possuem persistência em tabelas próprias. O Socket.IO autentica com a sessão. Não compartilhe dados privados entre contas.",
+    "sources": [
+      "MiraFriends 1.0 build specification",
+      "MiraFriends 1.0 implementation matrix"
+    ],
+    "confidence": "alta",
+    "updated_at": "2026-12-05",
+    "related_ids": []
+  },
+  {
+    "id": "mirax.product.privacy",
+    "title": "Privacidade e permissões",
+    "category": "produto",
+    "content": "As rotas autenticadas verificam a sessão no backend. O feed tem visibilidade pública, amigos e privada em consultas básicas; perfis podem ser públicos ou privados. MiraADM exige conta OWNER e chave administrativa adicional, além de registrar auditoria. A revisão de privacidade por recurso, bloqueio e E2E de mensagens ainda requer expansão.",
+    "sources": [
+      "MiraFriends 1.0 build specification",
+      "MiraFriends 1.0 implementation matrix"
+    ],
+    "confidence": "alta",
+    "updated_at": "2026-12-05",
+    "related_ids": []
+  },
+  {
+    "id": "mirax.product.assets",
+    "title": "Assets originais",
+    "category": "produto",
+    "content": "O pacote visual mantém os assets fornecidos do MiraFriends: símbolos, imagens dos Kwamis, wallpapers, elementos de decoração, ícones e imagens de PWA. Os arquivos estão achatados na raiz do frontend, e o mapa de assets os associa aos 19 Miraculous.",
+    "sources": [
+      "MiraFriends 1.0 build specification",
+      "MiraFriends 1.0 implementation matrix"
+    ],
+    "confidence": "alta",
+    "updated_at": "2026-12-05",
+    "related_ids": []
+  },
+  {
+    "id": "mirax.product.maintenance",
+    "title": "Manutenção e atualização do conhecimento",
+    "category": "produto",
+    "content": "Os arquivos JSON de conhecimento podem ser versionados no repositório e recarregados pelo serviço. A atualização diretamente por UI de importação administrativa não foi incluída nesta reconstrução; alterações de arquivo exigem publicar uma nova versão do backend. A API inclui endpoint de reload, sem upload arbitrário de arquivos.",
+    "sources": [
+      "MiraFriends 1.0 build specification",
+      "MiraFriends 1.0 implementation matrix"
+    ],
+    "confidence": "alta",
+    "updated_at": "2026-12-05",
+    "related_ids": []
+  },
+  {
+    "id": "mirax.product.authentication",
+    "title": "Autenticação de usuários",
+    "category": "produto",
+    "content": "O cadastro básico usa nome de usuário e senha, sem exigir e-mail. A primeira conta exige MF_OWNER_SETUP_KEY e recebe OWNER; demais cadastros recebem USER. Senhas são protegidas com Argon2id, sessões expiram e podem ser revogadas. Recuperação de senha usa um código de recuperação exibido uma única vez no cadastro.",
+    "sources": [
+      "MiraFriends 1.0 build specification",
+      "MiraFriends 1.0 implementation matrix"
+    ],
+    "confidence": "alta",
+    "updated_at": "2026-12-05",
+    "related_ids": []
+  },
+  {
+    "id": "mirax.product.not_social_app",
+    "title": "Limites conhecidos do ecossistema",
+    "category": "produto",
+    "content": "A reconstrução inclui rotas e interface para os módulos sociais, mensagens, jogos, chamadas, eventos, equipes, notificações, Kwamis, Mirax e MiraADM. Algumas experiências dependem de serviços externos ou suporte do navegador: upload requer armazenamento S3 persistente; push requer VAPID; chamadas confiáveis precisam TURN; TTS depende das vozes do dispositivo; multiplayer 3D completo com simulação determinística e aplicativo nativo não estão incluídos. Não afirme que um recurso dependente está ativo antes de configurar e testar.",
+    "sources": [
+      "MiraFriends 1.0 build specification",
+      "MiraFriends 1.0 implementation matrix"
+    ],
+    "confidence": "alta",
+    "updated_at": "2026-12-05",
+    "related_ids": []
+  },
+  {
+    "id": "mirax.product.pwa",
+    "title": "PWA e instalação",
+    "category": "produto",
+    "content": "O frontend usa Vite e um service worker para cache da shell, manifesto e assets estáticos. Pode ser instalado como PWA em navegadores compatíveis. O modo offline não substitui a API e o PostgreSQL para operações sociais e em tempo real.",
+    "sources": [
+      "MiraFriends 1.0 build specification",
+      "MiraFriends 1.0 implementation matrix"
+    ],
+    "confidence": "alta",
+    "updated_at": "2026-12-05",
+    "related_ids": []
+  },
+  {
+    "id": "mirax.product.question_library",
+    "title": "Biblioteca de perguntas",
+    "category": "produto",
+    "content": "A base possui 24 perguntas predefinidas para cada um dos 19 Kwamis (456 no total) e 78 perguntas iniciais para o Mirax. A consulta por perguntas predefinidas é independente de conversas textuais individuais dos Kwamis. O Mirax Knowledge Core mantém personalidade separada.",
+    "sources": [
+      "MiraFriends 1.0 build specification",
+      "MiraFriends 1.0 implementation matrix"
+    ],
+    "confidence": "alta",
+    "updated_at": "2026-12-05",
+    "related_ids": []
+  },
+  {
+    "id": "mirax.product.miradm",
+    "title": "MiraADM e proprietário",
+    "category": "mirafriends",
+    "content": "MiraADM é acessível por rota privada, mas a URL sozinha não concede acesso. O backend exige sessão de usuário com papel OWNER e uma chave administrativa separada. A interface atual permite consultar contagens, pesquisar a lista de contas, alterar status de contas comuns, consultar denúncias e registrar auditoria.",
+    "sources": [
+      "MiraFriends 1.0 implementation matrix"
+    ],
+    "confidence": "alta"
+  },
+  {
+    "id": "mirax.product.dependencies",
+    "title": "Serviços externos necessários",
+    "category": "infraestrutura",
+    "content": "A implantação pública necessita DATABASE_URL PostgreSQL, JWT_SECRET, MF_OWNER_SETUP_KEY, MF_ADMIN_ACCESS_KEY e CORS_ORIGINS. Uploads persistentes exigem S3 compatível. Web Push requer chaves VAPID. Chamadas em redes restritivas exigem TURN. Essas credenciais não devem ser expostas no frontend.",
+    "sources": [
+      "MiraFriends 1.0 deployment guide"
+    ],
+    "confidence": "alta"
+  },
+  {
+    "id": "mirax.product.games",
+    "title": "MiraGames e jogos 3D",
+    "category": "jogos",
+    "content": "A central oferece seis títulos com cenários 3D Three.js, movimentação e objetivos de exploração/coleta. O backend oferece salas, participantes, status pronto, início, eventos, heartbeat e placares. A versão atual é uma base jogável inicial e não equivale a seis jogos narrativos extensos ou multiplayer de física completamente sincronizada.",
+    "sources": [
+      "MiraFriends 1.0 implementation matrix"
+    ],
+    "confidence": "alta"
+  },
+  {
+    "id": "mirax.product.media",
+    "title": "Upload e armazenamento",
+    "category": "armazenamento",
+    "content": "O endpoint de upload valida tipos MIME e envia arquivos para armazenamento persistente S3 compatível. Sem variáveis de S3 configuradas o endpoint retorna indisponível, e não usa o disco efêmero do host como se fosse armazenamento permanente.",
+    "sources": [
+      "MiraFriends 1.0 deployment guide"
+    ],
+    "confidence": "alta"
+  }
+]

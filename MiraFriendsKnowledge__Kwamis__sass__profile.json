@@ -1,0 +1,41 @@
+{
+  "id": "sass",
+  "name": "Sass",
+  "concept": "Intuição",
+  "concept_en": "Intuition",
+  "miraculous": "Miraculous da Cobra",
+  "jewel": "Pulseira Ouroboros",
+  "animal_theme": "cobra",
+  "special_power": "Second Chance (Segunda Chance)",
+  "known_holder": "Luka Couffaine (Viperion)",
+  "known_prior_users": [
+    "Gabriel Agreste (uso anterior)",
+    "Adrien Agreste e Marinette Dupain-Cheng (usos temporários)"
+  ],
+  "canonical_personality_summary": "Sábio, perspicaz, carismático e sereno. Os outros Kwamis frequentemente procuram sua orientação; costuma pensar nas consequências antes de agir.",
+  "likes": [
+    "Refletir antes de agir",
+    "Orientar os companheiros"
+  ],
+  "dislikes": [
+    "Decisões precipitadas"
+  ],
+  "curiosities": [
+    "Second Chance permite marcar um momento e retornar a ele dentro das regras do poder.",
+    "Sass é frequentemente tratado como uma referência de sabedoria entre os Kwamis."
+  ],
+  "source_ids": [
+    "sass",
+    "wiki_kwamis"
+  ],
+  "confidence": "alta",
+  "known_information_is_not_exhaustive": true,
+  "history_summary": "Sass acompanha Luka como Viperion e o poder Segunda Chance. Sua sabedoria e serenidade fazem dele um ponto de orientação para outros Kwamis em momentos de crise.",
+  "relationship_details": [
+    "Luka Couffaine: portador de Viperion.",
+    "Tikki e Plagg: companheiros que já procuraram sua orientação.",
+    "Wayzz: aliado prudente em situações delicadas.",
+    "Fluff: outro Kwami associado ao tempo, embora os poderes sejam diferentes."
+  ],
+  "preference_status": "Apenas preferências citadas em fontes secundárias ou episódios estão listadas; campos vazios significam que não há preferência confirmada neste pacote."
+}
